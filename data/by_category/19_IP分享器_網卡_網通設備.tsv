@@ -1,4 +1,4 @@
-# 19 IP分享器｜網卡｜網通設備  (報價日期 2026/11/28 13:50)
+# 19 IP分享器｜網卡｜網通設備  (報價日期 2026/11/29 12:40)
 # price	id	flags	name
 
 ## 智慧家庭 (Tapo T110 T100 須搭配 Tapo 智慧網關)
@@ -17,7 +17,7 @@
 1990	14	熱賣	TP-LINK 智慧家庭安全組 T110+T100+H200
 2799	15	熱賣	TP-LINK 智慧家庭安全燈光組 T110+T100+H200+L920-5
 4990	16	酷幣500	｛TP-LINK Tapo H500｝ 智慧網關 (可擴2.5 HDD/SSD本地儲存/無須接線簡單安裝/AI 偵測)
-1799	17		｛TP-LINK Tapo D210｝ 視訊門鈴 (電池續航六個月/2K/160度視角/全彩夜視/IP65防水防塵)
+2199	17		｛TP-LINK Tapo D210｝ 視訊門鈴 (電池續航六個月/2K/160度視角/全彩夜視/IP65防水防塵)
 3499	18	酷幣200	｛TP-LINK Tapo D235｝視訊門鈴(電池續航210天/2K/180度視角/全彩夜視/IP66防水防塵)
 
 ## 電力線網路(HomePlug)
@@ -63,7 +63,7 @@
 1439	55		｛TP-LINK TL-SG1005P｝【5埠】1Gb(含4埠 PoE+)65W總供電/PoE埠最高30W供電
 1699	56		｛TP-LINK TL-SG116｝【16埠】1Gb交換器/鐵殼/桌上型/壁掛兩用
 1899	57		｛TP-LINK TL-SG1016D｝【16埠】1Gb 交換器/鐵殼/桌上型/壁掛兩用
-2399	58	熱賣	｛TP-LINK TL-SG1024D｝【24埠】1Gb 交換器/鐵殼/桌上型/可機架裝載
+2499	58	熱賣	｛TP-LINK TL-SG1024D｝【24埠】1Gb 交換器/鐵殼/桌上型/可機架裝載
 3999	59		｛TP-LINK ER605｝【5埠】VPN 有線路由器/1Gb/鐵殼/Omada雲端管理
 5680	60		｛TP-LINK TL-SG2210P｝【10埠】8*1Gb PoE+(總功率61W)/2*1Gb SFP/鐵殼
 399	61		｛MERCUSYS水星 MS108G｝【8埠】1Gb 交換器/塑膠殼/桌上型
@@ -84,10 +84,10 @@
 1375	76	熱賣	｛ZyXEL合勤 GS1200-8｝【8埠】1Gb交換器/網頁式管理型/鐵殼/桌上、壁掛兩用
 1850	77		｛ZyXEL合勤 GS1200-10｝【10埠】1Gb交換器/網頁式管理型/鐵殼/桌上、壁掛兩用
 1390	78		｛ZyXEL合勤 GS1005HP｝【5埠】1Gb PoE+/4埠 PoE+每埠最高30W/總功率60W
-2150	79		｛ZyXEL合勤 GS1008HP｝【8埠】1Gb PoE+/8埠 PoE+每埠最高30W/總功率60W
+2122(原2150)	79	價格異動 下殺	｛ZyXEL合勤 GS1008HP｝【8埠】1Gb PoE+/8埠 PoE+每埠最高30W/總功率60W
 2399	80		｛ZyXEL合勤 GS1100-16｝【16埠】1Gb 交換器/鐵殼/可壁掛、機架裝載/三年保固
 2511	81		｛ZyXEL合勤 GS1100-16S｝【16埠】1Gb 交換器/鐵殼/可壁掛、機架裝載/三年保固
-2788	82		｛ZyXEL合勤 GS1100-24ES｝【24埠】1Gb 交換器/鐵殼/可壁掛、機架裝載/三年保固
+2712(原2788)	82	價格異動 下殺	｛ZyXEL合勤 GS1100-24ES｝【24埠】1Gb 交換器/鐵殼/可壁掛、機架裝載/三年保固
 
 ## 2.5Gb/10Gb 交換器
 1399	84		｛TP-LINK TL-SG105-M2｝【5埠】2.5Gb 桌上型交換器 / 鐵殼 / 可壁掛兩用
@@ -111,10 +111,10 @@
 459	102		｛TP-LINK TL-WA855RE｝300M/插座供電/AP模式/無線網卡模式/Wi-Fi訊號延伸器,三合一
 699	103		｛TP-LINK RE315｝AC1200/Wi-Fi 5/2天線/單埠100M/AP模式/Wi-Fi訊號延伸器
 1399	104	熱賣	｛TP-LINK RE505X｝AX1500/Wi-Fi 6/2天線/1Gb/AP模式/Wi-Fi訊號延伸器
-1599	105		｛TP-LINK RE705X｝AX3000/Wi-Fi 6/2天線/1Gb/AP模式/Wi-Fi訊號延伸器
+1799	105		｛TP-LINK RE705X｝AX3000/Wi-Fi 6/2天線/1Gb/AP模式/Wi-Fi訊號延伸器
 1999	106		｛TP-LINK RE235BE｝BE3600/Wi-Fi 7/2天線/2.5Gb/AP模式/Wi-Fi訊號延伸器
 3999	107		｛TP-LINK RE655BE｝BE11000/Wi-Fi 7/4天線/2.5Gb/AP模式/Wi-Fi訊號延伸器
-1499	108		｛MERCUSYS水星 ME25BE｝BE3600/Wi-Fi 7/2天線/1Gb/Wi-Fi訊號延伸器/一鍵設定)
+1399(原1499)	108	價格異動 下殺	｛MERCUSYS水星 ME25BE｝BE3600/Wi-Fi 7/2天線/1Gb/Wi-Fi訊號延伸器/一鍵設定)
 
 ## 4G＆5G LTE 無線路由器/SIM卡
 3499	110		｛TP-LINK M7450｝AC1200/4G LTE 行動WIFI分享，內含3000mAh電池方便攜帶
@@ -146,18 +146,18 @@
 
 ## Wi-Fi 6 雙頻 / 三頻 系列無線路由器/AP基地台
 1199	135	熱賣	｛TP-LINK Archer AX12｝AX1500/Wi-Fi 6/4*天線/3*1Gb/App簡單設定/入門首選
-1999	136		｛TP-LINK Archer AX23｝AX1800/Wi-Fi 6/4*天線/4*1Gb/支援OneMesh
+1599(原1999)	136	價格異動 下殺	｛TP-LINK Archer AX23｝AX1800/Wi-Fi 6/4*天線/4*1Gb/支援OneMesh
 1999	137	熱賣 酷幣100	｛TP-LINK Archer AX53｝AX3000/Wi-Fi 6/4*高功率天線/4*1Gb/支援OneMesh
 3199	138	熱賣	｛TP-LINK EAP610｝AX1800/Wi-Fi 6/吸頂式/1Gb*1/支援PoE/Omada 雲端管理
-1599	139	酷幣200	｛MERCUSYS水星 MR80X｝AX3000/Wi-Fi 6/4*天線/3*1Gb/中文APP
-2099(原2290)	140	價格異動 下殺	｛華碩 RT-AX1800S｝AX1800/Wi-Fi 6/4*高功率天線/4*1Gb▼下殺到 11/30 23:59
+1299(原1599)	139	價格異動 下殺 酷幣200	｛MERCUSYS水星 MR80X｝AX3000/Wi-Fi 6/4*天線/3*1Gb/中文APP
+2099(原2399)	140	價格異動 下殺	｛華碩 RT-AX1800S｝AX1800/Wi-Fi 6/4*高功率天線/4*1Gb▼下殺到 11/30 23:59
 2399	141		｛華碩 RT-AX1800HP｝AX1800/Wi-Fi 6/4*高功率大天線/4*1Gb/三年換新
 2799	142		｛華碩 RT-AX3000S｝1.3GHz雙核心/AX3000/雙頻/4*天線/4*1Gb/三年換新[內洽驚喜價]
 3411	143	熱賣	｛ZyXEL合勤 NWA50AX｝AX1800/1Gb PoE/手機APP 雲端管理/台灣製造
 4211	144	熱賣	｛ZyXEL合勤 NWA50AX PRO｝AX3000/2.5Gb PoE/手機APP 雲端管理/台灣製造
 3890	145		｛ZyXEL合勤 NWA90AX｝AX1800/1Gb PoE/手機APP 雲端管理/企業級資安防護
 5290	146		｛ZyXEL合勤 NWA90AX PRO｝AX3000/2.5Gb PoE/手機APP 雲端管理/企業級資安防護
-5990	147		｛ZyXEL合勤 USG Lite 60AX｝AX6000/2*2.5Gb/4*1Gb/支援防火牆/內建基礎資安防禦
+5927(原5990)	147	價格異動 下殺	｛ZyXEL合勤 USG Lite 60AX｝AX6000/2*2.5Gb/4*1Gb/支援防火牆/內建基礎資安防禦
 7990	149		｛MSI RadiX AXE6600｝AXE6600/1*2.5Gb/4*1Gb/三年保固 到府收送
 
 ## Wi-Fi 6E＆7 三頻 系列無線路由器/AP基地台
@@ -171,27 +171,27 @@
 5599	158	熱賣	｛TP-LINK Archer BE550｝BE9300/Wi-Fi 7/三頻/320MHz頻道/5*2.5Gb/高通晶片
 6999	159		｛TP-LINK Archer BE600｝BE9700/Wi-Fi 7/三頻/320MHz頻道/1*10Gb+4*2.5Gb
 12999	160	熱賣	｛TP-LINK Archer BE805｝BE19000/Wi-Fi 7/三頻/320MHz頻道/2*10Gb/4*1Gb
-2999	162		｛TP-LINK Archer GE230｝BE3600/Wi-Fi 7/雙頻/3*1Gb/1*2.5Gb/遊戲加速技術
-6111	163	熱賣 下殺	｛TP-LINK Archer GE550｝BE9300/Wi-Fi 7/三頻/2*5Gb/3*2.5Gb/遊戲加速技術▼下殺到 11/30 23:59
-16999	164	酷幣2500	｛TP-LINK Archer GE800｝BE19000/Wi-Fi 7/三頻/8*隱藏天線/2*10Gb/遊戲加速技術
+3299	162		｛TP-LINK Archer GE230｝BE3600/Wi-Fi 7/雙頻/3*1Gb/1*2.5Gb/遊戲加速技術
+6111(原6999)	163	熱賣 價格異動 下殺	｛TP-LINK Archer GE550｝BE9300/Wi-Fi 7/三頻/2*5Gb/3*2.5Gb/遊戲加速技術▼下殺到 11/30 23:59
+16999	164	熱賣 酷幣2500	｛TP-LINK Archer GE800｝BE19000/Wi-Fi 7/三頻/8*隱藏天線/2*10Gb/遊戲加速技術
 1799	165		｛MERCUSYS水星 MR27BE｝BE3600/雙頻/Wi-Fi 7/4*天線/2*2.5Gb
 3990	166		｛MERCUSYS水星 MR47BE｝BE9300/三頻/Wi-Fi 7/6*天線/4*2.5Gb
-3799	167		｛華碩 TUF Gaming BE3600｝Wi-Fi 7/雙頻/4*天線/4*1Gb/1*2.5Gb-[內洽驚喜價]
+4399	167		｛華碩 TUF Gaming BE3600｝Wi-Fi 7/雙頻/4*天線/4*1Gb/1*2.5Gb-[內洽驚喜價]
 7999	168	熱賣	｛華碩 TUF Gaming BE9400｝Wi-Fi 7/三頻/6*天線/USB3.0*1/4*2.5Gb-[內洽驚喜價]
-2890	169		｛華碩 RT-BE58 GO｝BE3600/Wi-Fi 7/雙頻 1*2.5Gb/1*1Gb/三年換新
+3299	169		｛華碩 RT-BE58 GO｝BE3600/Wi-Fi 7/雙頻 1*2.5Gb/1*1Gb/三年換新
 2890	170		｛華碩 RT-BE3600S｝BE3600/Wi-Fi 7雙頻/1*2.5Gb/3*1Gb/三年換新-[內洽驚喜價]
 2999(原3290)	171	價格異動 下殺	｛華碩 RT-BE3600HP｝BE3600/Wi-Fi 7/雙頻/1*2.5Gb/4*1Gb/三年換新▼下殺到 11/30 23:59
-3699	172		｛華碩 RT-BE58U｝BE3600/Wi-Fi 7/雙頻/1*2.5Gb/4*1Gb/三年換新
+3999	172		｛華碩 RT-BE58U｝BE3600/Wi-Fi 7/雙頻/1*2.5Gb/4*1Gb/三年換新
 4099	173		｛華碩 PRT-BE5000｝BE5000/Wi-Fi 7/5*隱藏天線/雙頻/2*2.5Gb/3*1Gb/三年換新
 4999	174		｛華碩 RT-BE82U｝BE6500/Wi-Fi 7/雙頻/4*2.5Gb/三年換新-[內洽驚喜價]
-7199	175		｛華碩 RT-BE86U｝BE6800/Wi-Fi 7/雙頻/3*2.5Gb/10Gb/三年換新
+7999	175		｛華碩 RT-BE86U｝BE6800/Wi-Fi 7/雙頻/3*2.5Gb/10Gb/三年換新
 9999	176		｛華碩 RT-BE88U｝BE7200/Wi-Fi 7/雙頻/4*2.5Gb/4*1Gb/1*10Gb RJ45&SFP+
 8699	177		｛華碩 RT-BE92U｝BE9700/Wi-Fi 7/三頻/4*2.5Gb/10Gb/三年換新-[內洽驚喜價]
 12999	178		｛華碩 ROG STRIX GS-BE18000｝Wi-Fi 7/三頻/8*隱藏天線/7*2.5Gb-[內洽驚喜價]
 23990	179		｛華碩 ROG Rapture GT-BE25000｝Wi-Fi 7/四頻/8*天線/4*2.5Gb/雙10Gb[內洽驚喜價]
 25888	180		｛華碩 ROG Rapture GT-BE25000 Edition 20｝Wi-Fi 7/四頻/8*天線/4*2.5Gb/雙10Gb
 27990	181	酷幣500	｛華碩 ROG Rapture GT-BE19000AI｝Wi-Fi 7/三頻/8*天線/4*2.5Gb/雙10Gb
-3881	182		｛ZyXEL合勤 NWA50BE｝BE5100/2.5Gb PoE/手機APP 雲端管理/台灣製造
+3912	182		｛ZyXEL合勤 NWA50BE｝BE5100/2.5Gb PoE/手機APP 雲端管理/台灣製造
 4691	183		｛ZyXEL合勤 NWA50BE PRO ｝BE6500/2.5Gb PoE/手機APP 雲端管理/台灣製造
 5190	184		｛ZyXEL合勤 NWA90BE｝BE5100/2.5Gb PoE/企業級安全防護台灣製造
 5690	185		｛ZyXEL合勤 NWA90BE PRO｝BE6500 2.5Gb PoE/企業級安全防護/台灣製造
