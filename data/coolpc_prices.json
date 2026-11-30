@@ -1522,13 +1522,10 @@
       },
       {
        "id": 15,
-       "name": "｛微星 Claw A8+ BZ2EM 012TW｝Ryzen Z2 Extreme / 24G / 1TB / Radeon / Wi-Fi 7▼下殺到 11/29 23:59",
-       "price": 29999,
-       "list_price": 34999,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "name": "｛微星 Claw A8+ BZ2EM 012TW｝Ryzen Z2 Extreme / 24G / 1TB / Radeon / Wi-Fi 7",
+       "price": 34999,
+       "list_price": null,
+       "flags": []
       }
      ]
     },
@@ -3895,13 +3892,10 @@
       },
       {
        "id": 401,
-       "name": "微星 Prestige 16 AI+ Ultra X7-358H/32G/1T/16吋 金｛C3MG-233TW｝▼下殺到 11/29 23:59",
-       "price": 64999,
-       "list_price": 69900,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "name": "微星 Prestige 16 AI+ Ultra X7-358H/32G/1T/16吋 金｛C3MG-233TW｝",
+       "price": 69900,
+       "list_price": null,
+       "flags": []
       },
       {
        "id": 402,
@@ -3917,23 +3911,17 @@
      "items": [
       {
        "id": 404,
-       "name": "微星 Katana 15 i7-14650HX/RTX5060/16G/1T/15.6吋 黑｛B14WFK-1071TW｝▼下殺到 11/29 23:59",
-       "price": 49999,
-       "list_price": 54900,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "name": "微星 Katana 15 i7-14650HX/RTX5060/16G/1T/15.6吋 黑｛B14WFK-1071TW｝",
+       "price": 54900,
+       "list_price": null,
+       "flags": []
       },
       {
        "id": 405,
-       "name": "微星 Katana 15 i7-14650HX/RTX5070/16G/1T/15.6吋 黑｛B14WGK-1070TW｝▼下殺到 11/29 23:59",
-       "price": 54999,
-       "list_price": 59900,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "name": "微星 Katana 15 i7-14650HX/RTX5070/16G/1T/15.6吋 黑｛B14WGK-1070TW｝",
+       "price": 59900,
+       "list_price": null,
+       "flags": []
       },
       {
        "id": 406,
@@ -3951,13 +3939,10 @@
       },
       {
        "id": 409,
-       "name": "微星 Cyborg 15 i5-13420H/RTX5050/8G/512G/15.6吋 黑｛C13WE-200TW｝▼下殺到 11/29 23:59",
-       "price": 34999,
-       "list_price": 39900,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "name": "微星 Cyborg 15 i5-13420H/RTX5050/8G/512G/15.6吋 黑｛C13WE-200TW｝",
+       "price": 39900,
+       "list_price": null,
+       "flags": []
       },
       {
        "id": 410,
@@ -4123,13 +4108,10 @@
       },
       {
        "id": 432,
-       "name": "微星 Cyborg 17 i7-13620H/RTX5060/16G/512G/17.3吋 黑｛B13WFKG-411TW｝▼下殺到 11/29 23:59",
-       "price": 39999,
-       "list_price": 46900,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "name": "微星 Cyborg 17 i7-13620H/RTX5060/16G/512G/17.3吋 黑｛B13WFKG-411TW｝",
+       "price": 46900,
+       "list_price": null,
+       "flags": []
       },
       {
        "id": 433,
@@ -23309,12 +23291,10 @@
       },
       {
        "id": 658,
-       "name": "｛三星 Odyssey G8 S32HG802SC｝〈2H1P1C/OLED/240Hz/HDR500/DP 2.1〉可升降旋轉▼下殺到 11/29 23:59",
+       "name": "｛三星 Odyssey G8 S32HG802SC｝〈2H1P1C/OLED/240Hz/HDR500/DP 2.1〉可升降旋轉",
        "price": 25900,
        "list_price": null,
-       "flags": [
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "id": 659,
@@ -23689,11 +23669,11 @@
       },
       {
        "id": 716,
-       "name": "｛三星 Odyssey G8 S34DG852SC｝〈2H1P/OLED/曲面/1800R/175Hz/含喇叭〉智慧螢幕▼下殺到 11/29 23:59",
+       "name": "｛三星 Odyssey G8 S34DG852SC｝〈2H1P/OLED/曲面/1800R/175Hz/含喇叭〉智慧螢幕",
        "price": 22900,
        "list_price": null,
        "flags": [
-        "下殺"
+        "酷幣1000"
        ]
       },
       {
@@ -23842,11 +23822,12 @@
       },
       {
        "id": 742,
-       "name": "｛三星 Smart M7 S43FM703UC-FollowMe Pro｝〈2H1C/VA/含喇叭/HDR10/白色〉移動式智慧聯網螢幕組",
-       "price": 17600,
-       "list_price": null,
+       "name": "｛三星 Smart M7 S43FM703UC-FollowMe Pro｝〈2H1C/VA/含喇叭/HDR10/白色〉移動式智慧聯網螢幕組▼下殺到 12/6 23:59",
+       "price": 15900,
+       "list_price": 17600,
        "flags": [
-        "酷幣1000"
+        "價格異動",
+        "下殺"
        ]
       }
      ]
@@ -24141,13 +24122,10 @@
       },
       {
        "id": 790,
-       "name": "｛AOC 16T20｝〈15.6吋/1H2C/IPS/含喇叭〉▼下殺到 11/29 23:59",
-       "price": 1999,
-       "list_price": 2388,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "name": "｛AOC 16T20｝〈15.6吋/1H2C/IPS/含喇叭〉",
+       "price": 2388,
+       "list_price": null,
+       "flags": []
       },
       {
        "id": 791,
