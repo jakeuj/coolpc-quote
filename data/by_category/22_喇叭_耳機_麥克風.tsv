@@ -1,4 +1,4 @@
-# 22 喇叭｜耳機｜麥克風  (報價日期 2026/12/1 10:28)
+# 22 喇叭｜耳機｜麥克風  (報價日期 2026/12/1 18:32)
 # price	id	flags	name
 
 ## 【促銷強打活動】
@@ -81,17 +81,17 @@
 790	78	熱賣	｛Creative Pebble USB｝ 桌上型喇叭(白)/有線/4.4W/USB供電
 990	79	熱賣	｛Creative Pebble Se｝ 桌上型喇叭(黑)/有線Typ-c/4.4W/Rgb
 990	80	熱賣	｛Creative Pebble Se｝ 桌上型喇叭(白)/有線Typ-c/4.4W/Rgb
-890	81	熱賣	｛Creative Pebble V2｝ 桌上型喇叭(黑)/有線/總功率 16W/Usb-c供電
+1090	81	熱賣	｛Creative Pebble V2｝ 桌上型喇叭(黑)/有線/總功率 16W/Usb-c供電
 1290	82	熱賣	｛Creative Pebble V3｝ 藍牙喇叭(黑)/無線-藍牙/總功率 16W/Usb-c供電
 1290	83	熱賣	｛Creative Pebble V3｝ 藍牙喇叭(白)/無線-藍牙/總功率 16W/Usb-c供電
 2890	84	熱賣	｛Creative Pebble X｝ 藍牙喇叭/有線-藍芽/總功率 15W/Rgb
-3990	85	熱賣	｛Creative Pebble X Plus｝ 藍牙喇叭/有線-藍芽/總功率 15W/Rgb/附重低音
+4390	85	熱賣	｛Creative Pebble X Plus｝ 藍牙喇叭/有線-藍芽/總功率 15W/Rgb/附重低音
 2490	86	熱賣	｛Creative T60｝ 藍牙喇叭/藍牙5.0/30W RMS/附Usb-c線/Clear Dialog和Surround技術
 1890	87	熱賣	｛Creative GS3 Soundbar｝ 喇叭(黑)/USB-C供電/藍芽5.4/Rgb/24W RMS
 1890	88	熱賣	｛Creative GS3 Soundbar｝ 喇叭(白)/USB-C供電/藍芽5.4/Rgb/24W RMS
-2990	89	熱賣	｛Creative GS5 Soundbar｝ 喇叭(黑)/USB-C供電/藍芽5.3/Rgb/60W RMS/附遙控器
+3290	89	熱賣	｛Creative GS5 Soundbar｝ 喇叭(黑)/USB-C供電/藍芽5.3/Rgb/60W RMS/附遙控器
 1490	90	熱賣	｛Creative Stage SE Mini｝ 喇叭/USB-C供電/藍牙5.3/22W RMS(限網單)
-1490	91	熱賣	｛Creative Stage Air V2 Soundbar｝ 喇叭/藍牙5.3/Usb供電/AUX輸入端口/內置電池支援6小時
+1790	91	熱賣	｛Creative Stage Air V2 Soundbar｝ 喇叭/藍牙5.3/Usb供電/AUX輸入端口/內置電池支援6小時
 
 ## 華碩 ROG ROG/TUF 耳麥 喇叭
 17900	94	熱賣	｛ 華碩 ROG Gjallar Soundbar｝ 喇叭/USB-C/光纖/AUX/藍牙杜比全景聲
@@ -157,11 +157,11 @@
 2490	157		｛Vivo Buds Pro｝ 真無線藍牙耳機(白色)/55dB智慧主動降噪/超長續航/AI通話降噪
 
 ## Cherry 耳機
-1690	159		｛Cherry HW2.2｝ 三模耳機(春沙白)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪
-1890	160		｛Cherry HW2.2｝ 三模耳機(夏花粉)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪
-1690	161		｛Cherry HW2.2｝ 三模耳機(秋夜黑)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪
-1890	162		｛Cherry HW2.2｝ 三模耳機(東晴藍)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪
-3590	163		｛Cherry XTRFY H3W｝ 無線耳機(黑)/2.4g/藍牙/53MM單體/全指向麥克風/降噪
+1590(原1690)	159	價格異動 下殺	｛Cherry HW2.2｝ 三模耳機(春沙白)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪
+1590(原1890)	160	價格異動 下殺	｛Cherry HW2.2｝ 三模耳機(夏花粉)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪
+1590(原1690)	161	價格異動 下殺	｛Cherry HW2.2｝ 三模耳機(秋夜黑)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪
+1590(原1890)	162	價格異動 下殺	｛Cherry HW2.2｝ 三模耳機(東晴藍)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪
+2890(原3590)	163	價格異動 下殺	｛Cherry XTRFY H3W｝ 無線耳機(黑)/2.4g/藍牙/53MM單體/全指向麥克風/降噪
 
 ## Gigastone 耳機
 399	165		｛Gigastone Hi-Fi TM1｝真無線耳機(黑)/藍牙5.4/IPX4防水/高續航/支援語音助理
