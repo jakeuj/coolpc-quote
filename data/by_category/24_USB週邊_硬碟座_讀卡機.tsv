@@ -1,4 +1,4 @@
-# 24 USB週邊｜硬碟座｜讀卡機  (報價日期 2026/11/30 15:22)
+# 24 USB週邊｜硬碟座｜讀卡機  (報價日期 2026/12/1 10:28)
 # price	id	flags	name
 
 ## 高速 M.2外接盒
@@ -6,7 +6,7 @@
 999	5		｛華碩 ESD-A1A 塵霧灰｝Cobble / 雙模 / IP55 / USB-C to C
 1290	6		｛華碩 ESD-T1A｝TUF Gaming A1 / 雙模 / USB-C to C
 1590	8		｛華碩 ESD-S1C Lite｝ROG Strix Arion Lite / NVMe / USB-C to C
-1411(原1790)	10	價格異動 下殺	｛華碩 ESD-S1C 黑｝ROG Strix Arion / NVMe / 附雙USB線▼下殺到 11/30 23:59
+1790	10		｛華碩 ESD-S1C 黑｝ROG Strix Arion / NVMe / 附雙USB線
 1890	12		｛華碩 ESD-S1C 白｝ROG Strix Arion / NVMe / 附雙USB線
 699	14		｛CyberSLIM M2E｝NGFF / NVMe / 灰 / 免螺絲 / USB-A to C
 650	15		｛伽利略 M2NVU35｝黑 / 鋁合金 / 免螺絲 / 翻蓋式 / USB-A、C
@@ -21,7 +21,7 @@
 2490	26		｛華碩 ESD-S1W｝ROG Strix Aiolos / 雙模 / USB-C to C
 2250	27		｛伽利略 DMC322B｝【雙槽】雙M.2硬碟外接拷貝機 / USB-A、C
 1850	29		｛銀欣 MS12｝NVMe / 黑 / 20Gb / USB-C to C
-2211(原2790)	31	價格異動 下殺	｛華碩 ESD-P1NL｝ProArt PA40SU / 四段式智慧風扇▼下殺到 11/30 23:59
+2790	31		｛華碩 ESD-P1NL｝ProArt PA40SU / 四段式智慧風扇
 3690	32		｛CyberSLIM M2-U4｝NVMe / 黑 / 免螺絲 / USB-C
 1990	33		｛伽利略 M2NVU4F｝鋁合金 / 散熱風扇 / 翻蓋式 / 免螺絲 / USB-C
 2790	34		｛銀欣 MS12-40G｝NVMe / 黑 / 40Gb / USB-C to C
@@ -93,11 +93,11 @@
 1750	105		｛伽利略 U10HLR｝【10-in-1/USB10G】十合一多功能HUB
 1790	107		｛伽利略 CM073｝【10-in-1/USB10G】十合一多功能HUB
 2100	109		｛伽利略 H1010G｝【10Port/USB10G】USB(6A4C) / 鋁合金 / 專用變壓器
-299(原469)	110	價格異動 下殺	｛3C Pig TC-UJ｝【4Port/USB5G】USB(3A) / RJ-45▼下殺到 11/30 23:59
-349(原499)	111	價格異動 下殺	｛3C Pig TC-UC｝【4Port/USB10G】USB(2A2C)▼下殺到 11/30 23:59
+469	110		｛3C Pig TC-UJ｝【4Port/USB5G】USB(3A) / RJ-45
+499	111		｛3C Pig TC-UC｝【4Port/USB10G】USB(2A2C)
 565	112		｛3C Pig TC-TCUH｝【3Port/USB5G】USB(1A1C) / 4K HDMI*1
-499(原690)	113	價格異動 下殺	｛3C Pig TC-URHC｝【4Port/USB5G】USB(1A1C) / 4K HDMI*1 / RJ45*1▼下殺到 11/30 23:59
-799(原990)	114	價格異動 下殺	｛3C Pig TC-COMBO｝【10-in-1/USB5G】十合一多功能HUB▼下殺到 11/30 23:59
+690	113		｛3C Pig TC-URHC｝【4Port/USB5G】USB(1A1C) / 4K HDMI*1 / RJ45*1
+990	114		｛3C Pig TC-COMBO｝【10-in-1/USB5G】十合一多功能HUB
 699	117		｛Gigastone HUB-P7｝【7Port/USB5G】USB(2A2C) / MicroSD、SD / HDMI
 629	118		｛Gigastone HUB-P870｝【8Port/USB5G】USB(2A2C) / MicroSD / SD / HDMI / RJ-45
 750	119		｛Ktnet T701｝【7Port/USB5G】USB(1A1C) / MicroSD、SD / HDMI / RJ-45
