@@ -1,6 +1,6 @@
 {
  "source": "evaluate.php",
- "quote_date": "2026/12/4 17:19",
+ "quote_date": "2026/12/4 19:12",
  "categories": [
   {
    "id": 1,
@@ -1713,27 +1713,20 @@
       },
       {
        "id": 30,
-       "name": "【維修品】Acer Swift Edge /R7-7735U/16G/512G/16吋/極光銀 ｛SFE16-42-R260｝省$7900",
-       "price": 30000,
-       "list_price": null,
-       "flags": []
-      },
-      {
-       "id": 31,
        "name": "【展示品】Acer Helios Neo Ultra 7-255H/RTX5060/32G/1T/14.5吋/黑｛PHN14-71-74GT｝省$17400",
        "price": 67500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 32,
+       "id": 31,
        "name": "【展示品】Acer Nitro R9-365/RTX5070/32G/1T/16吋/黑｛AN16S-61-R23D｝省$6500",
        "price": 64900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 33,
+       "id": 32,
        "name": "【展示品】Acer Swift Lite Ultra 5-115U/32G/512G/14吋/晨曦粉｛SFL14-54M-56KG｝省$3600",
        "price": 32300,
        "list_price": null,
@@ -1745,7 +1738,7 @@
      "label": "LENOVO 筆電區",
      "items": [
       {
-       "id": 35,
+       "id": 34,
        "name": "【展示品】Lenovo LOQ R7-250/RTX5060/16G/512G/15.3吋/灰｛83TN004BTW｝省1490",
        "price": 45500,
        "list_price": null,
@@ -1757,21 +1750,21 @@
      "label": "華碩 筆電區",
      "items": [
       {
-       "id": 37,
+       "id": 36,
        "name": "【展示品】華碩 Vivobook Core 5 120U/8G/512G/14吋 幻彩白｛X1404VA｝省$211",
        "price": 17900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 38,
+       "id": 37,
        "name": "【展示品】華碩 Vivobook Ultra 5-226V/16G/512G/14吋 玫瑰金 S5406SA 省$3000",
        "price": 31900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 39,
+       "id": 38,
        "name": "【展示品】華碩 Zenbook Ultra 7-258V/32G/1T/16吋 暖煦白｛UX5606SA｝省$1000",
        "price": 58999,
        "list_price": null,
@@ -1783,42 +1776,42 @@
      "label": "NVIDIA RTX Spark N1X",
      "items": [
       {
-       "id": 43,
+       "id": 42,
        "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
        "price": 269999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 45,
+       "id": 44,
        "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
        "price": 269999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 47,
+       "id": 46,
        "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
        "price": 249999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 49,
+       "id": 48,
        "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
        "price": 249999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 51,
+       "id": 50,
        "name": "微星 Prestige N16 Flip AI+ Spark N1X/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
        "price": 269900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 52,
+       "id": 51,
        "name": "Lenovo Yoga Pro 9 Spark N1X/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
        "price": 159990,
        "list_price": null,
@@ -1832,21 +1825,21 @@
      "label": "宏碁 Acer 筆電館-全館刷卡分期零利率(3)",
      "items": [
       {
-       "id": 56,
+       "id": 55,
        "name": "ACER 原廠一年延長保固卡 (Predator & ConceptD系列機種不適用 )",
        "price": 3000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 57,
+       "id": 56,
        "name": "Acer 原廠 140W 氮化鎵USB電源充電器/白色 (COT-966)",
        "price": 2190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 58,
+       "id": 57,
        "name": "Acer AMR100 滑鼠(黑)/無線/1600dpi",
        "price": 490,
        "list_price": null,
@@ -1858,7 +1851,7 @@
      "label": "15吋 Acer宏碁 Aspire 7 系列",
      "items": [
       {
-       "id": 60,
+       "id": 59,
        "name": "Acer Aspire 7 Core 5-210H/RTX3050/16G/512G/15.6吋/黑｛A715-59G-55LN｝",
        "price": 31900,
        "list_price": 32688,
@@ -1868,7 +1861,7 @@
        ]
       },
       {
-       "id": 61,
+       "id": 60,
        "name": "Acer Aspire 7 Core 5-210H/RTX4050/16G/512G/15.6吋/黑｛A715-59G-565X｝",
        "price": 37811,
        "list_price": 38900,
@@ -1883,14 +1876,14 @@
      "label": "14吋 Acer宏碁 Aspire Lite 系列",
      "items": [
       {
-       "id": 63,
+       "id": 62,
        "name": "Acer Aspire Lite Core 5-210H/8G/512G/14吋/銀｛AL14-72P-59YA｝",
        "price": 21900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 64,
+       "id": 63,
        "name": "Acer Aspire Lite Ultra 5-115U/16G/512G/14吋/白｛AL14-53P-52QJ｝",
        "price": 25900,
        "list_price": null,
@@ -1902,14 +1895,14 @@
      "label": "15吋 Acer宏碁 Aspire Lite 系列",
      "items": [
       {
-       "id": 66,
+       "id": 65,
        "name": "Acer Aspire Lite R7-7730U/8G/512G/15.6吋/白｛AL15-49P-R1J4｝",
        "price": 21900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 67,
+       "id": 66,
        "name": "Acer Aspire Lite Core 7-150U/16G/512G/15.6吋/銀｛AL15-53P-706M｝▼下殺到 12/20 23:59",
        "price": 23490,
        "list_price": 23900,
@@ -1919,14 +1912,14 @@
        ]
       },
       {
-       "id": 68,
+       "id": 67,
        "name": "Acer Aspire Lite Ultra 5-125H/16G/512G/15.6吋/銀｛AL15-74P-51ZG｝",
        "price": 25900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 69,
+       "id": 68,
        "name": "Acer Aspire Lite Ultra 5-125H/32G/512G/15.6吋/銀｛AL15-74P-589G｝",
        "price": 31900,
        "list_price": 33900,
@@ -1936,7 +1929,7 @@
        ]
       },
       {
-       "id": 70,
+       "id": 69,
        "name": "Acer Aspire Lite Ultra 5-125H/16G/512G/15.6吋/銀｛AL15-74T-51XV｝〈觸控〉",
        "price": 26900,
        "list_price": 27900,
@@ -1946,21 +1939,21 @@
        ]
       },
       {
-       "id": 71,
+       "id": 70,
        "name": "Acer Aspire Lite Ultra 7-155H/16G/512G/15.6吋/銀｛AL15-74P-712A｝",
        "price": 30888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 72,
+       "id": 71,
        "name": "Acer Aspire Lite Core 5-210H/16G/512G/15.6吋/藍｛AL15-73P-56AE｝",
        "price": 28900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 73,
+       "id": 72,
        "name": "Acer Aspire Lite Ultra 5-226V/16G/512G/15.6吋/銀｛AL15-57P-50AK｝",
        "price": 29900,
        "list_price": null,
@@ -1972,28 +1965,28 @@
      "label": "16吋 Acer宏碁 Aspire Lite 系列",
      "items": [
       {
-       "id": 75,
+       "id": 74,
        "name": "Acer Aspire Lite Ultra 5-125H/16G/512G/16吋/銀｛AL16-74P-5985｝",
        "price": 25900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 76,
+       "id": 75,
        "name": "Acer Aspire Lite Ultra 5-125H/16G/512G/16吋/銀｛AL16-74T-56K4｝〈觸控〉",
        "price": 28900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 77,
+       "id": 76,
        "name": "Acer Aspire Lite Ultra 7-155H/16G/512G/16吋/銀｛AL16-74P-70L5｝",
        "price": 30888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 78,
+       "id": 77,
        "name": "Acer Aspire Lite Ultra 7-155H/16G/512G/16吋/銀｛AL16-71P-74AH｝",
        "price": 35300,
        "list_price": 35900,
@@ -2008,14 +2001,14 @@
      "label": "17吋 Acer宏碁 Aspire Lite 系列",
      "items": [
       {
-       "id": 80,
+       "id": 79,
        "name": "Acer Aspire Lite Core 3-N355/8G/512G/17.3吋/銀｛AL17-31P-363V｝",
        "price": 17900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 81,
+       "id": 80,
        "name": "Acer Aspire Lite Ultra7-155U/16G/512G/17.3吋/銀｛AL17-52P-78QF｝",
        "price": 30900,
        "list_price": null,
@@ -2027,7 +2020,7 @@
      "label": "14吋 Acer宏碁 Aspire Spin 系列",
      "items": [
       {
-       "id": 83,
+       "id": 82,
        "name": "Acer Aspire Spin Ryzen AI 5 330/16G/512G/14吋/銀｛ASP14-61N-R0ZS｝〈觸控翻轉〉",
        "price": 28900,
        "list_price": null,
@@ -2039,14 +2032,14 @@
      "label": "15吋 Acer宏碁 Aspire Spin 系列",
      "items": [
       {
-       "id": 85,
+       "id": 84,
        "name": "Acer Aspire Spin Ryzen AI 5 330/16G/512G/15.3吋/銀｛ASP15-61N-R27Y｝〈觸控翻轉〉",
        "price": 29900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 86,
+       "id": 85,
        "name": "Acer Aspire Spin Ultra 5-125U/16G/512G/15.3吋/銀｛ASP15-51N-57Z5｝〈觸控翻轉〉",
        "price": 31300,
        "list_price": 31900,
@@ -2061,7 +2054,7 @@
      "label": "14吋 Acer宏碁 Aspire Gaming 系列",
      "items": [
       {
-       "id": 88,
+       "id": 87,
        "name": "Acer Aspire Gaming Ultra 5-338H/16G/512G/14吋/黑｛AGM14-71M-57SF｝【極致輕999克】",
        "price": 41111,
        "list_price": null,
@@ -2073,7 +2066,7 @@
      "label": "16吋 Acer宏碁 Aspire Gaming 系列",
      "items": [
       {
-       "id": 90,
+       "id": 89,
        "name": "Acer Aspire Gaming Ultra 5-338H/16G/512G/16吋/黑｛AGM16-71M-54GZ｝",
        "price": 42900,
        "list_price": null,
@@ -2085,7 +2078,7 @@
      "label": "16吋 Acer宏碁 Nitro 電競機",
      "items": [
       {
-       "id": 92,
+       "id": 91,
        "name": "Acer Nitro R9-365/RTX5060/16G/512G/16吋/黑｛AN16S-61-R9JT｝",
        "price": 54900,
        "list_price": 56900,
@@ -2100,7 +2093,7 @@
      "label": "15吋 Acer宏碁 Nitro V 電競機",
      "items": [
       {
-       "id": 94,
+       "id": 93,
        "name": "Acer Nitro V i7-13620H/RTX5060/16G/512G/15.6吋/黑｛ANV15-52-71YL｝",
        "price": 48111,
        "list_price": 48900,
@@ -2110,7 +2103,7 @@
        ]
       },
       {
-       "id": 95,
+       "id": 94,
        "name": "Acer Nitro V Core 5-210H/RTX5050/16G/512G/15.6吋/黑｛ANV15-52-5679｝",
        "price": 43900,
        "list_price": 45900,
@@ -2125,7 +2118,7 @@
      "label": "16吋 Acer宏碁 Nitro V 電競機",
      "items": [
       {
-       "id": 97,
+       "id": 96,
        "name": "Acer Nitro V R5-240/RTX5050/16G/512G/16吋/黑｛ANV16S-41-R14L｝",
        "price": 50900,
        "list_price": 52900,
@@ -2135,7 +2128,7 @@
        ]
       },
       {
-       "id": 98,
+       "id": 97,
        "name": "Acer Nitro V R5-240/RTX5060/16G/512G/16吋/黑｛ANV16S-41-R5FT｝",
        "price": 54900,
        "list_price": 56900,
@@ -2145,21 +2138,21 @@
        ]
       },
       {
-       "id": 99,
+       "id": 98,
        "name": "Acer Nitro V Ryzen AI 7 450/RTX5060/16G/512G/16吋/黑｛ANV16-A71-R0P1｝",
        "price": 58900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 100,
+       "id": 99,
        "name": "Acer Nitro V Ryzen AI 9 465/RTX5070/16G/512G/16吋/黑｛ANV16-A71-R2A2｝",
        "price": 66900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 101,
+       "id": 100,
        "name": "Acer Nitro V C5-205H/RTX3050/16G/512G/16吋/灰｛ANV16-I12-583E｝",
        "price": 34900,
        "list_price": null,
@@ -2171,14 +2164,14 @@
      "label": "14吋 Acer宏碁 Predator Helios Neo 14 電競機〈官網登錄送一年延保〉",
      "items": [
       {
-       "id": 103,
+       "id": 102,
        "name": "Acer Helios Neo Ultra 7-255H/RTX5060/32G/1T/14.5吋/黑｛PHN14-71-74GT｝",
        "price": 86900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 105,
+       "id": 104,
        "name": "Acer Helios Neo Ultra 9-285H/RTX5070/32G/1T/14.5吋/黑｛PHN14-71-96GV｝",
        "price": 89900,
        "list_price": null,
@@ -2192,21 +2185,21 @@
      "label": "16吋 Acer宏碁 Predator Helios Neo 16 電競機〈官網登錄送一年延保〉",
      "items": [
       {
-       "id": 108,
+       "id": 107,
        "name": "Acer Helios Neo Ultra 7-255HX/RTX5060/16G/512G/16吋/黑｛PHN16-73-71BP｝",
        "price": 65900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 110,
+       "id": 109,
        "name": "Acer Helios Neo Ultra 9-275HX/RTX5060/16G/512G/16吋/黑｛PHN16-73-900P｝",
        "price": 67800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 112,
+       "id": 111,
        "name": "Acer Helios Neo Ultra 9-275HX/RTX5070/16G/512G/16吋/黑｛PHN16-73-92G5｝",
        "price": 72800,
        "list_price": null,
@@ -2218,28 +2211,28 @@
      "label": "16吋 Acer宏碁 Predator Helios Neo 16S AI 電競機〈官網登錄送一年延保〉",
      "items": [
       {
-       "id": 115,
+       "id": 114,
        "name": "Acer Helios Neo Ultra 7-255HX/RTX5060/16G/512G/16吋/黑｛PHN16S-71-79XM｝",
        "price": 59900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 117,
+       "id": 116,
        "name": "Acer Helios Neo Ultra 9-275HX/RTX5060/16G/512G/16吋/黑｛PHN16S-71-94UX｝",
        "price": 64900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 118,
+       "id": 117,
        "name": "Acer Helios Neo Ultra 9-275HX/RTX5070/16G/512G/16吋/黑｛PHN16S-71-90J2｝",
        "price": 68900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 119,
+       "id": 118,
        "name": "Acer Helios Neo Ultra 9-275HX/RTX5070Ti/32G/1T/16吋/黑｛PHN16S-71-90TD｝",
        "price": 92900,
        "list_price": null,
@@ -2251,7 +2244,7 @@
      "label": "14吋 Acer宏碁 Swift Blade 系列",
      "items": [
       {
-       "id": 121,
+       "id": 120,
        "name": "Acer Swift Blade Core 5-315/16G/512G/14吋/銀｛SFB14-51M-585Y｝【極致輕960克】",
        "price": 31300,
        "list_price": 31900,
@@ -2266,7 +2259,7 @@
      "label": "14吋 Acer宏碁 Swift Lite 系列",
      "items": [
       {
-       "id": 123,
+       "id": 122,
        "name": "Acer Swift Lite Core 5-315/16G/512G/14吋/灰｛SFL14-57M-55SC｝",
        "price": 27900,
        "list_price": null,
@@ -2278,7 +2271,7 @@
      "label": "16吋 Acer宏碁 Swift Lite 系列",
      "items": [
       {
-       "id": 125,
+       "id": 124,
        "name": "Acer Swift Lite R5-240/16G/512G/16吋/銀｛SFL16-41M-R10R｝",
        "price": 29111,
        "list_price": 30900,
@@ -2288,14 +2281,14 @@
        ]
       },
       {
-       "id": 126,
+       "id": 125,
        "name": "Acer Swift Lite Ultra 5-115U/16G/512G/16吋/銀｛SFL16-51M-5184｝",
        "price": 28900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 127,
+       "id": 126,
        "name": "Acer Swift Lite Ultra 5-115U/16G/512G/16吋/銀｛SFL16-52M-54S8｝",
        "price": 29900,
        "list_price": null,
@@ -2307,28 +2300,28 @@
      "label": "14吋 Acer宏碁 Swift Go 系列",
      "items": [
       {
-       "id": 129,
+       "id": 128,
        "name": "Acer Swift Go AI Ultra 5-226V/16G/512G/14吋/藍｛SFG14-75-542S｝〈IPS面板〉",
        "price": 34900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 130,
+       "id": 129,
        "name": "Acer Swift Go AI Ultra 5-228V/32G/512G/14吋/藍｛SFG14-75-5948｝",
        "price": 39900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 131,
+       "id": 130,
        "name": "Acer Swift Go AI Ultra 5-226V/16G/512G/14吋/藍｛SFG14-75-59DG｝",
        "price": 33900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 132,
+       "id": 131,
        "name": "Acer Swift Go AI Ultra 7-258V/32G/1T/14吋/藍｛SFG14-75-76T1｝",
        "price": 46900,
        "list_price": null,
@@ -2340,14 +2333,14 @@
      "label": "16吋 Acer宏碁 Swift Go 系列",
      "items": [
       {
-       "id": 134,
+       "id": 133,
        "name": "Acer Swift Go AI Ultra 5-228V/32G/512G/16吋/黑｛SFG16-74-58QT｝",
        "price": 43900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 135,
+       "id": 134,
        "name": "Acer Swift Go AI Ultra 7-258V/32G/1T/16吋/黑｛SFG16-74-79T3｝",
        "price": 48900,
        "list_price": null,
@@ -2359,7 +2352,7 @@
      "label": "16吋 Acer宏碁 Swift AI系列",
      "items": [
       {
-       "id": 137,
+       "id": 136,
        "name": "Acer Swift 16 /Ultra X7-358H/32G/1T/16吋/灰｛SF16-71T-72M7｝〈觸控〉",
        "price": 66900,
        "list_price": null,
@@ -2371,7 +2364,7 @@
      "label": "14吋 Acer宏碁 Swift Air 系列",
      "items": [
       {
-       "id": 139,
+       "id": 138,
        "name": "Acer Swift Air Ryzen AI 5 330/16G/512G/14吋/勃根地紅｛SFA14-61M-R30L｝",
        "price": 30300,
        "list_price": 30900,
@@ -2381,14 +2374,14 @@
        ]
       },
       {
-       "id": 140,
+       "id": 139,
        "name": "Acer Swift Air Ultra 5-115U/16G/512G/14吋/銀｛SFA14-52M-516J｝【極致輕999克】",
        "price": 27900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 141,
+       "id": 140,
        "name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/勃根地紅｛SFA14-71M-54EF｝",
        "price": 32900,
        "list_price": 33900,
@@ -2398,7 +2391,7 @@
        ]
       },
       {
-       "id": 142,
+       "id": 141,
        "name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/鳶尾紫｛SFA14-71M-51BC｝▼下殺到 12/6 23:59",
        "price": 32900,
        "list_price": 33900,
@@ -2408,21 +2401,21 @@
        ]
       },
       {
-       "id": 143,
+       "id": 142,
        "name": "Acer Swift Air Ultra 5-125H/32G/512G/14吋/銀｛SFA14-71M-52EM｝",
        "price": 37900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 144,
+       "id": 143,
        "name": "Acer Swift Air Ultra 7-155H/32G/512G/14吋/粉｛SFA14-71M-72Q2｝",
        "price": 42900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 145,
+       "id": 144,
        "name": "Acer Swift Air Ultra 7-155H/32G/512G/14吋/銀｛SFA14-71M-791S｝",
        "price": 41111,
        "list_price": 42900,
@@ -2432,7 +2425,7 @@
        ]
       },
       {
-       "id": 146,
+       "id": 145,
        "name": "Acer Swift Air Ultra 5-228V/32G/512G/14吋/銀｛SFA14-54M-56GN｝【極致輕999克】",
        "price": 35900,
        "list_price": null,
@@ -2444,7 +2437,7 @@
      "label": "16吋 Acer宏碁 Swift Air 系列",
      "items": [
       {
-       "id": 148,
+       "id": 147,
        "name": "Acer Swift Air Ryzen AI 5 330/16G/512G/16吋/銀｛SFA16-61M-R8U8｝【極致輕999克】",
        "price": 33300,
        "list_price": 33900,
@@ -2454,21 +2447,21 @@
        ]
       },
       {
-       "id": 149,
+       "id": 148,
        "name": "Acer Swift Air Ryzen AI 5 330/16G/512G/16吋/白｛SFA16-61M-R3W0｝",
        "price": 34900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 150,
+       "id": 149,
        "name": "Acer Swift Air Ryzen AI 5 330/16G/1T/16吋/銀｛SFA16-61M-R43W｝",
        "price": 35900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 151,
+       "id": 150,
        "name": "Acer Swift Air Ryzen AI 7 350/16G/512G/16吋/銀｛SFA16-61M-R1PN｝【極致輕999克】",
        "price": 34900,
        "list_price": 38900,
@@ -2478,7 +2471,7 @@
        ]
       },
       {
-       "id": 152,
+       "id": 151,
        "name": "Acer Swift Air Ryzen AI 7 350/16G/512G/16吋/白｛SFA16-61M-R7T5｝",
        "price": 39300,
        "list_price": 39900,
@@ -2493,7 +2486,7 @@
      "label": "14吋/16吋 Acer宏碁 Swift Edge 系列 〈頂級超輕量工作生活筆電〉",
      "items": [
       {
-       "id": 154,
+       "id": 153,
        "name": "Acer Swift Edge Ultra 7-355/32G/512G/14吋/極光銀｛SFE14-I51-77SW｝",
        "price": 56900,
        "list_price": 58900,
@@ -2512,7 +2505,7 @@
      "label": "15吋 Lenovo IdeaPad Slim 3 系列",
      "items": [
       {
-       "id": 160,
+       "id": 159,
        "name": "Lenovo IdeaPad 3 i3-1315U/8G/512G/15.6吋/藍｛82X700LATW｝",
        "price": 15990,
        "list_price": null,
@@ -2524,7 +2517,7 @@
      "label": "16吋 Lenovo IdeaPad Slim 3 系列",
      "items": [
       {
-       "id": 163,
+       "id": 162,
        "name": "Lenovo IdeaPad 3 Core 5-320/16G/512G/16吋/灰｛83RS001PTW｝▼下殺到 12/14 23:59",
        "price": 25990,
        "list_price": 29990,
@@ -2534,7 +2527,7 @@
        ]
       },
       {
-       "id": 164,
+       "id": 163,
        "name": "Lenovo IdeaPad 3 Ultra 5-322/16G/512G/16吋/灰｛83US0050TW｝",
        "price": 32300,
        "list_price": 32990,
@@ -2549,7 +2542,7 @@
      "label": "17吋 Lenovo IdeaPad Slim 3 系列",
      "items": [
       {
-       "id": 166,
+       "id": 165,
        "name": "Lenovo IdeaPad 3 Core 5-320/16G/512G/17.3吋/灰｛83VS001TTW｝▼下殺到 12/14 23:59",
        "price": 27990,
        "list_price": 28900,
@@ -2564,7 +2557,7 @@
      "label": "14吋 Lenovo IdeaPad Pro 5 系列",
      "items": [
       {
-       "id": 169,
+       "id": 168,
        "name": "Lenovo IdeaPad Pro 5 Ultra X7-358H/32G/1T/14吋/灰｛83SH000NTW｝",
        "price": 61990,
        "list_price": null,
@@ -2576,14 +2569,14 @@
      "label": "14吋 Lenovo Yoga Slim / Yoga Pro 系列",
      "items": [
       {
-       "id": 172,
+       "id": 171,
        "name": "Lenovo Yoga Slim 7 Ultra 5-325/32G/1T/14吋/貝殼白｛83QK0038TW｝〈觸控〉",
        "price": 64900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 173,
+       "id": 172,
        "name": "Lenovo Yoga Slim 9 Ultra 7-258V/32G/1T/14吋/綠｛83CX0010TW｝〈觸控〉",
        "price": 64500,
        "list_price": null,
@@ -2595,7 +2588,7 @@
      "label": "15吋 Lenovo Yoga Slim / Yoga Pro 系列",
      "items": [
       {
-       "id": 177,
+       "id": 176,
        "name": "Lenovo Yoga Pro 9 Spark N1X(6144)/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
        "price": 159990,
        "list_price": null,
@@ -2607,7 +2600,7 @@
      "label": "15吋 Lenovo LOQ 系列",
      "items": [
       {
-       "id": 181,
+       "id": 180,
        "name": "Lenovo LOQ R5-7535HS/RTX3050/16G/512G/15.6吋/灰｛83S000A9TW｝",
        "price": 29900,
        "list_price": 31990,
@@ -2617,14 +2610,14 @@
        ]
       },
       {
-       "id": 182,
+       "id": 181,
        "name": "Lenovo LOQ R7-170/RTX4050/16G/512G/15.6吋/灰｛83S000DNTW｝",
        "price": 35990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 183,
+       "id": 182,
        "name": "Lenovo LOQ R7-250/RTX5050/16G/512G/15.3吋/灰｛83TN008UTW｝▼下殺到 12/14 23:59",
        "price": 40990,
        "list_price": 42990,
@@ -2634,14 +2627,14 @@
        ]
       },
       {
-       "id": 185,
+       "id": 184,
        "name": "Lenovo LOQ i5-13450HX/RTX4050/16G/512G/15.6吋/灰｛83DV01J3TW｝",
        "price": 35990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 186,
+       "id": 185,
        "name": "Lenovo LOQ i7-13650HX/RTX4050/16G/512G/15.6吋/灰｛83DV01L2TW｝▼下殺到 12/14 23:59",
        "price": 38990,
        "list_price": 41900,
@@ -2656,7 +2649,7 @@
      "label": "15吋 Lenovo Legion 5 系列",
      "items": [
       {
-       "id": 189,
+       "id": 188,
        "name": "Lenovo Legion 5 Ultra 7-356H/RTX5060/32G/1T/15.3吋/黑｛83RW0026TW｝",
        "price": 82900,
        "list_price": 84111,
@@ -2671,7 +2664,7 @@
      "label": "華碩 ASUS 筆電館-全館刷卡分期零利率(3)",
      "items": [
       {
-       "id": 197,
+       "id": 196,
        "name": "華碩 TUF Gaming VP4700 電競後背包 / VP4700 TUF BACKPACK/15_17",
        "price": 1680,
        "list_price": null,
@@ -2680,21 +2673,21 @@
        ]
       },
       {
-       "id": 198,
+       "id": 197,
        "name": "華碩 TUF Gaming VP4700 電競後背包 / VP4700 TUF BACKPACK/15_17【筆電合搭價】",
        "price": 1290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 199,
+       "id": 198,
        "name": "【華碩家用筆記型電腦】ASUS Premium Care 第三年本地延伸保固服務-實體卡片套件",
        "price": 3000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 200,
+       "id": 199,
        "name": "【華碩電競筆記型電腦】ASUS Premium Care 第三年本地延伸保固服務-實體卡片套件",
        "price": 3500,
        "list_price": null,
@@ -2706,49 +2699,49 @@
      "label": "華碩 ROG 二十載淬鍊不凡 / ROG SAGA 特展 / 2026 限量特展",
      "items": [
       {
-       "id": 202,
+       "id": 201,
        "name": "華碩 ROG OMNI 可動公仔-煥彩白",
        "price": 1099,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 203,
+       "id": 202,
        "name": "華碩 ROG OMNI 可動公仔-經典OG(紅)",
        "price": 1099,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 204,
+       "id": 203,
        "name": "華碩 ROG SAGA OMNI Edition 20 公仔 黑透金限量版",
        "price": 1299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 205,
+       "id": 204,
        "name": "華碩 ROG SAGA OMNI Hang Pal 隨身心情公仔(紅)",
        "price": 450,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 206,
+       "id": 205,
        "name": "華碩 ROG OMNI 無懼特攻 冒險漫畫",
        "price": 390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 207,
+       "id": 206,
        "name": "華碩 ROG SLASH 後背包 Edition 20",
        "price": 6490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 208,
+       "id": 207,
        "name": "華碩 ROG SLASH 20吋登機箱 Edition 20",
        "price": 7790,
        "list_price": null,
@@ -2760,7 +2753,7 @@
      "label": "14 吋 華碩 ProArt 系列〈超級電腦 RTX SPARK / N1X〉",
      "items": [
       {
-       "id": 211,
+       "id": 210,
        "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
        "price": 249999,
        "list_price": null,
@@ -2769,7 +2762,7 @@
        ]
       },
       {
-       "id": 214,
+       "id": 213,
        "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
        "price": 249999,
        "list_price": null,
@@ -2783,7 +2776,7 @@
      "label": "16 吋 華碩 ProArt 系列〈超級電腦 RTX SPARK / N1X〉",
      "items": [
       {
-       "id": 219,
+       "id": 218,
        "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
        "price": 269999,
        "list_price": null,
@@ -2792,7 +2785,7 @@
        ]
       },
       {
-       "id": 222,
+       "id": 221,
        "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
        "price": 269999,
        "list_price": null,
@@ -2806,84 +2799,84 @@
      "label": "14 吋 華碩 Zenbook 系列",
      "items": [
       {
-       "id": 226,
+       "id": 225,
        "name": "華碩 Zenbook Qualcomm/16G/512G/14吋 冰岩灰｛UX3407QA-0112G26100 ｝超輕盈",
        "price": 36999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 227,
+       "id": 226,
        "name": "華碩 Zenbook Qualcomm/16G/1T/14吋 冰岩灰｛UX3407QA-0102G26100｝超輕盈",
        "price": 41999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 228,
+       "id": 227,
        "name": "華碩 Zenbook Ryzen AI 5-430/16G/512G/14吋 玉石黑｛UM3406GA-0042K430H｝OLED",
        "price": 36111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 229,
+       "id": 228,
        "name": "華碩 Zenbook Ultra 5-225H/16G/512G/14吋 紳士藍｛UX3405CA-0122B225H｝",
        "price": 38111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 230,
+       "id": 229,
        "name": "華碩 Zenbook Ultra 5-225H/16G/512G/14吋 白霧銀｛UX3405CA-0182S225H｝",
        "price": 38111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 231,
+       "id": 230,
        "name": "華碩 Zenbook Ultra 7-255H/16G/512G/14吋 紳士藍｛UX3405CA-0202B255H｝",
        "price": 42111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 232,
+       "id": 231,
        "name": "華碩 Zenbook Ultra 7-255H/16G/512G/14吋 白霧銀｛UX3405CA-0192S255H｝",
        "price": 42111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 233,
+       "id": 232,
        "name": "華碩 Zenbook Ultra 7-355/16G/512G/14吋 曜岩灰｛UX5406AA-0082G355｝",
        "price": 57999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 234,
+       "id": 233,
        "name": "華碩 Zenbook Ultra 7-355/16G/512G/14吋 暖煦白｛UX5406AA-0092W355｝",
        "price": 57999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 235,
+       "id": 234,
        "name": "華碩 Zenbook Ultra 9-386H/32G/1T/14吋 霧岩灰｛UX5406AA-0042G386H｝32G珍品",
        "price": 76999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 236,
+       "id": 235,
        "name": "華碩 Zenbook Duo Ultra X7-358H/16G/512G/14吋 灰｛UX8407AA-0083I358H｝雙螢幕觸控",
        "price": 84999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 238,
+       "id": 237,
        "name": "華碩 Zenbook Duo Ultra X9-388H/32G/1T/14吋 灰｛UX8407AA-0033I388H｝雙螢幕觸控",
        "price": 109999,
        "list_price": null,
@@ -2897,14 +2890,14 @@
      "label": "16 吋 華碩 Zenbook 系列",
      "items": [
       {
-       "id": 241,
+       "id": 240,
        "name": "華碩 Vivobook Qualcomm/16G/512G/16吋 午夜藍｛X1607QA-0051B26100｝",
        "price": 29999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 242,
+       "id": 241,
        "name": "華碩 Zenbook Qualcomm/16G/512G/16吋 沙暮金｛UX3607QA-0052D26100｝超輕盈",
        "price": 38999,
        "list_price": 39999,
@@ -2914,7 +2907,7 @@
        ]
       },
       {
-       "id": 243,
+       "id": 242,
        "name": "華碩 Zenbook Qualcomm/16G/512G/16吋 冰岩灰｛UX3607QA-0062G26100｝超輕盈",
        "price": 38999,
        "list_price": 39999,
@@ -2929,21 +2922,21 @@
      "label": "14吋 華碩 Vivobook GO / Vivobook 系列",
      "items": [
       {
-       "id": 245,
+       "id": 244,
        "name": "華碩 Vivobook Core 5 120U/8G/512G/14吋 午夜藍｛X1404VA-0381B120U｝",
        "price": 18111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 246,
+       "id": 245,
        "name": "華碩 Vivobook Core 5 120U/8G/512G/14吋 幻彩白｛X1404VA-0421W120U｝",
        "price": 18111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 247,
+       "id": 246,
        "name": "華碩 Vivobook Ultra 5-325/16G/512G/14吋 鉑金色｛X1407AA-0041D325｝鉑金大方",
        "price": 32399,
        "list_price": 32999,
@@ -2953,7 +2946,7 @@
        ]
       },
       {
-       "id": 248,
+       "id": 247,
        "name": "華碩 Vivobook Ultra 5-226V/16G/512G/14吋 迷霧藍｛S5406SA-0068B226V｝超值OLED",
        "price": 34111,
        "list_price": null,
@@ -2962,14 +2955,14 @@
        ]
       },
       {
-       "id": 249,
+       "id": 248,
        "name": "華碩 Vivobook Ultra 5-226V/16G/512G/14吋 玫瑰金｛S5406SA-0078C226V｝超值OLED",
        "price": 34111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 250,
+       "id": 249,
        "name": "華碩 Vivobook Ultra 5-226V/16G/512G/14吋 莓果粉｛S5406SAL-0198F226V｝",
        "price": 31111,
        "list_price": null,
@@ -2978,7 +2971,7 @@
        ]
       },
       {
-       "id": 252,
+       "id": 251,
        "name": "華碩 Vivobook Ultra 7-256V/16G/512G/14吋 迷霧藍｛S5406SA-0108B256V｝超值OLED",
        "price": 37999,
        "list_price": 39999,
@@ -2988,14 +2981,14 @@
        ]
       },
       {
-       "id": 253,
+       "id": 252,
        "name": "華碩 Vivobook Core 7 350/16G/512G/14吋 夜幕灰｛S5452MA-0072G350｝",
        "price": 40999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 254,
+       "id": 253,
        "name": "華碩 Vivobook Core 7 350/16G/512G/14吋 酷玩銀｛S5452MA-0082S350｝",
        "price": 40999,
        "list_price": null,
@@ -3007,7 +3000,7 @@
      "label": "15 吋 華碩 VivoBook GO / VivoBook 系列",
      "items": [
       {
-       "id": 256,
+       "id": 255,
        "name": "華碩 VivoBook R7-7840HS/8G/512G/15吋 午夜藍｛M1502XA-0021B7840HS｝",
        "price": 26999,
        "list_price": null,
@@ -3016,7 +3009,7 @@
        ]
       },
       {
-       "id": 257,
+       "id": 256,
        "name": "華碩 Vivobook Core 3 304/8G/512G/15吋 午夜藍｛X1504MA-0051B304｝",
        "price": 20911,
        "list_price": 21999,
@@ -3026,7 +3019,7 @@
        ]
       },
       {
-       "id": 258,
+       "id": 257,
        "name": "華碩 Vivobook Core 5 320/8G/512G/15吋 午夜藍｛X1504MA-0031B320｝",
        "price": 22911,
        "list_price": 23999,
@@ -3036,7 +3029,7 @@
        ]
       },
       {
-       "id": 259,
+       "id": 258,
        "name": "華碩 Vivobook Core 5 320/8G/512G/15吋 蜜誘金｛X1504MA-0061C320｝",
        "price": 22911,
        "list_price": 23999,
@@ -3046,7 +3039,7 @@
        ]
       },
       {
-       "id": 260,
+       "id": 259,
        "name": "華碩 VivoBook Core 7 350/8G/512G/15吋 午夜藍｛X1504MA-0081B350｝",
        "price": 25911,
        "list_price": null,
@@ -3060,28 +3053,28 @@
      "label": "16 吋 華碩 Vivobook 系列",
      "items": [
       {
-       "id": 262,
+       "id": 261,
        "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 午夜藍｛X1607AA-0031B325｝",
        "price": 38999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 263,
+       "id": 262,
        "name": "華碩 Vivobook Ultra 5-225H/16G/512G/16吋 夜幕灰｛S3607CA-0182G225H｝OLED",
        "price": 37999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 264,
+       "id": 263,
        "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 夜幕灰｛S3607AA-0052G325｝",
        "price": 40999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 265,
+       "id": 264,
        "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 酷玩銀｛S3607AA-0062S325｝",
        "price": 37999,
        "list_price": null,
@@ -3090,49 +3083,49 @@
        ]
       },
       {
-       "id": 266,
+       "id": 265,
        "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 瑰蜜粉｛S3607AA-0072C325｝",
        "price": 40999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 267,
+       "id": 266,
        "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 開心果綠｛S3607AA-0082E325｝",
        "price": 40999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 268,
+       "id": 267,
        "name": "華碩 Vivobook Core 7 350/16G/256G/16吋 夜幕灰｛S5652MA-0072G350｝",
        "price": 35999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 269,
+       "id": 268,
        "name": "華碩 Vivobook Core 7 350/16G/512G/16吋 夜幕灰｛S5652MA-0052G350｝",
        "price": 41999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 270,
+       "id": 269,
        "name": "華碩 Vivobook Core 7 350/16G/512G/16吋 酷玩銀｛S5652MA-0062S350｝",
        "price": 41999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 271,
+       "id": 270,
        "name": "華碩 Vivobook Qualcomm/16G/512G/16吋 夜幕灰｛S3607QA-0042G26100｝",
        "price": 37999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 273,
+       "id": 272,
        "name": "華碩 V16 Core 7 240H/RTX3050/16G/512G/16吋 黑｛V3607VJ-0151K240H｝酷幣8000",
        "price": 47999,
        "list_price": null,
@@ -3146,7 +3139,7 @@
      "label": "17 吋 華碩 Vivobook 系列",
      "items": [
       {
-       "id": 275,
+       "id": 274,
        "name": "華碩 Vivobook Core 3 304/8G/512G/17吋 午夜藍｛X1704MA-0041B304｝",
        "price": 22999,
        "list_price": null,
@@ -3158,7 +3151,7 @@
      "label": "18 吋 華碩 Vivobook 系列",
      "items": [
       {
-       "id": 277,
+       "id": 276,
        "name": "華碩 Vivobook Ryzen AI 7 445/16G/512G/18吋 藍｛M1807GA-0061B445H｝超大尺寸",
        "price": 42999,
        "list_price": null,
@@ -3172,7 +3165,7 @@
      "label": "13 吋 華碩 TUF Gaming / ROG 電競系列",
      "items": [
       {
-       "id": 279,
+       "id": 278,
        "name": "華碩 ROG AMD Ryzen AI MAX+ 395/內顯8060S/64G/1T/13吋 黑｛GZ302EA-0161A395-NBL｝",
        "price": 109999,
        "list_price": null,
@@ -3184,14 +3177,14 @@
      "label": "14 吋 華碩 TUF Gaming / ROG 電競系列",
      "items": [
       {
-       "id": 281,
+       "id": 280,
        "name": "華碩 TUF Ryzen AI MAX+ 388/內顯8060S/32G/1T/14吋 御鐵灰｛FA401EA-0171A388H｝",
        "price": 77999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 283,
+       "id": 282,
        "name": "華碩 ROG Ultra 9-386H/RTX5070Ti/64G/2T/14吋 鉑月銀｛GU405AR-0028H386H-NBLO｝",
        "price": 139999,
        "list_price": null,
@@ -3203,7 +3196,7 @@
      "label": "15 吋 華碩 TUF Gaming 電競系列",
      "items": [
       {
-       "id": 285,
+       "id": 284,
        "name": "華碩 TUF R7-155/RTX3050/16G/512G/15吋 黑｛FA506NCG-0202B155H｝送螢幕護貼",
        "price": 33999,
        "list_price": null,
@@ -3217,7 +3210,7 @@
      "label": "16 吋 華碩 TUF Gaming / ROG / Zephyrus 電競系列",
      "items": [
       {
-       "id": 287,
+       "id": 286,
        "name": "華碩 TUF Core 5 210H/RTX4050/16G/512G/16吋 月影灰｛FX607VU-0103A210H｝",
        "price": 43999,
        "list_price": null,
@@ -3226,14 +3219,14 @@
        ]
       },
       {
-       "id": 289,
+       "id": 288,
        "name": "華碩 TUF Core 5 210H/RTX4050/16G/512G/16吋 灰｛FX607VU-0103A210H｝搭VP4700包包",
        "price": 44999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 291,
+       "id": 290,
        "name": "華碩 TUF i5-14450HX/RTX5050/16G/512G/16吋 御鐵灰｛FX608JHR-0031A14450HX｝",
        "price": 45999,
        "list_price": null,
@@ -3242,14 +3235,14 @@
        ]
       },
       {
-       "id": 292,
+       "id": 291,
        "name": "華碩 TUF i5-14450HX/RTX5050/16G/512G/16吋 極曜黑｛FX610JH-0031D14450HX｝",
        "price": 41999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 293,
+       "id": 292,
        "name": "華碩 TUF Ryzen AI 7-260/RTX5050/16G/512G/16吋 灰｛FA608UHI-0061A260H｝",
        "price": 42999,
        "list_price": null,
@@ -3258,7 +3251,7 @@
        ]
       },
       {
-       "id": 294,
+       "id": 293,
        "name": "華碩 TUF R9-8940HX/RTX5060/16G/512G/16吋 灰｛FA608PMR-0041A8940HX｝好康內洽",
        "price": 54999,
        "list_price": null,
@@ -3267,7 +3260,7 @@
        ]
       },
       {
-       "id": 295,
+       "id": 294,
        "name": "華碩 TUF R9-8940HX/RTX5070/16G/512G/16吋 灰｛FA608PP-0071A8940HX｝好康內洽",
        "price": 59999,
        "list_price": null,
@@ -3276,56 +3269,56 @@
        ]
       },
       {
-       "id": 296,
+       "id": 295,
        "name": "華碩 ROG R9-8940HX/RTX5060/16G/1T/16吋 幻潮黑｛G614PM-0044C8940HX-NBL｝",
        "price": 65999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 297,
+       "id": 296,
        "name": "華碩 ROG R9-8940HX/RTX5070Ti/16G/1T/16吋 幻潮黑｛G614PR-0074C8940HX-NBL｝",
        "price": 78999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 298,
+       "id": 297,
        "name": "華碩 ROG R9-8940HX/RTX5080/16G/1T/16吋 幻潮黑｛G614PW-0034C8940HX-NBL｝",
        "price": 99997,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 299,
+       "id": 298,
        "name": "華碩 ROG Ultra 9-386H/RTX5060/32G/1T/16吋 日蝕灰｛GU606AM-0032I386H-NBLO｝",
        "price": 109999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 300,
+       "id": 299,
        "name": "華碩 ROG Ultra 9-386H/RTX5060/32G/1T/16吋 鉑月銀｛GU606AM-0022H386H-NBLO｝",
        "price": 109999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 301,
+       "id": 300,
        "name": "華碩 ROG Ultra 9-386H/RTX5070Ti/64G/1T/16吋 日蝕灰｛GU606AR-0058I386H-NBLO｝",
        "price": 139999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 302,
+       "id": 301,
        "name": "華碩 ROG Ultra 9-386H/RTX5090/64G/1T/16吋 鉑月銀｛GU606AX-0048H386H-NBLO｝",
        "price": 189999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 303,
+       "id": 302,
        "name": "華碩 ROG Ultra 9-386H/RTX5090/64G/2T/16吋 灰｛GX651AX-0022B386H-NBLO｝12/13止",
        "price": 199999,
        "list_price": null,
@@ -3337,14 +3330,14 @@
      "label": "17 吋 華碩 TUF Gaming / ROG 電競系列",
      "items": [
       {
-       "id": 306,
+       "id": 305,
        "name": "華碩 TUF Core 5 210H/RTX3050/16G/512G/17吋 月影灰｛FX707VJB-0032A210H｝",
        "price": 37999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 307,
+       "id": 306,
        "name": "華碩 TUF R7-170/RTX4050/16G/512G/17吋 灰｛FA707NUQ-0042A170H｝",
        "price": 38999,
        "list_price": null,
@@ -3356,7 +3349,7 @@
      "label": "18 吋 華碩 TUF Gaming / ROG 電競系列",
      "items": [
       {
-       "id": 309,
+       "id": 308,
        "name": "華碩 TUF Ryzen AI 7-260/RTX5050/16G/512G/18吋 灰｛FA808UH-0021A260H｝",
        "price": 49999,
        "list_price": null,
@@ -3365,7 +3358,7 @@
        ]
       },
       {
-       "id": 310,
+       "id": 309,
        "name": "華碩 TUF Ryzen AI 7-260/RTX5060/16G/1T/18吋 御鐵灰｛FA808UM-0031A260H｝",
        "price": 59999,
        "list_price": null,
@@ -3374,35 +3367,35 @@
        ]
       },
       {
-       "id": 311,
+       "id": 310,
        "name": "華碩 ROG R9-8940HX/RTX5070/16G/1T/18吋 幻潮黑｛G814PP-0064C8940HX-NBL｝",
        "price": 75999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 312,
+       "id": 311,
        "name": "華碩 ROG Ultra 9-290HX/RTX5070/16G/1T/18吋 幻潮黑｛G815LP-0071C290HX-NBL｝",
        "price": 81999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 313,
+       "id": 312,
        "name": "華碩 ROG Ultra 9-290HX/RTX5080/16G/1T/18吋 電光綠｛G815LW-0071G290HX-NBLM｝",
        "price": 125999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 314,
+       "id": 313,
        "name": "華碩 ROG Ultra 9-290HX/RTX5090/64G/1T/18吋 闇夜黑｛G835LXG-0171A290HX-NBLM｝",
        "price": 199999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 315,
+       "id": 314,
        "name": "華碩 ROG Ultra 9-290HX/RTX5090/64G/1T/18吋 闇夜黑｛G835LXG-0181A290HX-NBLM｝",
        "price": 199999,
        "list_price": null,
@@ -3411,7 +3404,7 @@
        ]
       },
       {
-       "id": 316,
+       "id": 315,
        "name": "華碩 ROG Ultra 9-290HX/RTX5090/128G/4T/18吋 闇夜黑｛G835LXG-0081A290HX-NBLM｝",
        "price": 245999,
        "list_price": null,
@@ -3427,49 +3420,49 @@
      "label": "14吋 戴爾 DELL 系列",
      "items": [
       {
-       "id": 320,
+       "id": 319,
        "name": "DELL 14 Core 5-120U/8G/512G/14吋 銀河星跡｛DC14250-R1508STW｝",
        "price": 21999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 321,
+       "id": 320,
        "name": "DELL 14 Ultra 7-255U/32G/1T/14吋 銀河星跡｛D14260-R2708STW｝",
        "price": 43999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 322,
+       "id": 321,
        "name": "DELL 14 Core 5-320/16G/512G/14吋 鉑金銀｛D14261-R1508STW｝",
        "price": 38990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 323,
+       "id": 322,
        "name": "DELL 14 Core 7-350/16G/512G/14吋 鉑金銀｛D14261-R1708STW｝",
        "price": 41990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 324,
+       "id": 323,
        "name": "DELL 14S Ryzen AI 7 445/32G/1T/14吋 晨霜藍｛DS14265-R1708BTW｝",
        "price": 68990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 325,
+       "id": 324,
        "name": "DELL 14S Ultra 5-322/16G/1T/14吋 晨霜藍｛DS14260-R1508BTW｝",
        "price": 53900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 326,
+       "id": 325,
        "name": "DELL 14S Ultra 9-386H/32G/1T/14吋 晨霜藍｛DS14260-R1908BTW｝",
        "price": 85990,
        "list_price": null,
@@ -3481,35 +3474,35 @@
      "label": "15吋 戴爾 DELL 系列",
      "items": [
       {
-       "id": 329,
+       "id": 328,
        "name": "DELL 15 R5-220/16G/512G/15.3吋 柏金銀｛D15266-R1508STW｝",
        "price": 36990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 330,
+       "id": 329,
        "name": "DELL 15 R7-250/16G/512G/15.3吋 柏金銀｛D15266-R1708STW｝",
        "price": 39900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 331,
+       "id": 330,
        "name": "DELL 15 Ultra 7-255H/16G/1T/15.6吋 銀河星跡｛D15260-R2808STW｝",
        "price": 49912,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 332,
+       "id": 331,
        "name": "DELL 15 Core 5-320/16G/512G/15.3吋 柏金銀｛D15261-R1508STW｝",
        "price": 38990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 333,
+       "id": 332,
        "name": "DELL 15 Core 7-350/16G/512G/15.3吋 柏金銀｛D15261-R1708STW｝",
        "price": 41990,
        "list_price": null,
@@ -3521,14 +3514,14 @@
      "label": "16吋 戴爾 DELL 系列",
      "items": [
       {
-       "id": 336,
+       "id": 335,
        "name": "DELL 16S Ultra 5-322/16G/1T/16吋 暮靄藍｛DS16260-R1508BTW｝〈觸控〉",
        "price": 65990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 337,
+       "id": 336,
        "name": "DELL 16S Ultra 9-386H/32G/1T/16吋 暮靄藍｛DS16260-R1908BTW｝〈觸控〉",
        "price": 89990,
        "list_price": null,
@@ -3540,7 +3533,7 @@
      "label": "14吋 戴爾 DELL Pro 系列",
      "items": [
       {
-       "id": 340,
+       "id": 339,
        "name": "DELL Pro R5-PRO 230/8G/512G/14吋 灰｛PC14255-2308G512G｝",
        "price": 29999,
        "list_price": 34990,
@@ -3550,28 +3543,28 @@
        ]
       },
       {
-       "id": 341,
+       "id": 340,
        "name": "DELL Pro Ultra 7-265U/16G/512G/14吋 銀｛PC14250-U7616G512G｝",
        "price": 47990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 342,
+       "id": 341,
        "name": "DELL Pro Ryzen AI 7 PRO 450/32G/1T/14吋 灰｛P314265-AI732G1T｝",
        "price": 74990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 343,
+       "id": 342,
        "name": "DELL Pro Ultra 5-335/16G/1T/14吋 灰｛P514260-U516G1T｝",
        "price": 60990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 344,
+       "id": 343,
        "name": "DELL Pro Ultra 7-365/32G/1T/14吋 灰｛P514260-U732G1T｝",
        "price": 77990,
        "list_price": null,
@@ -3583,7 +3576,7 @@
      "label": "16吋 戴爾 DELL Pro 系列",
      "items": [
       {
-       "id": 347,
+       "id": 346,
        "name": "DELL Pro Ultra 5-335/16G/512G/16吋 灰｛P516260-U516G512G｝▼下殺到 12/15 23:59",
        "price": 55912,
        "list_price": 57990,
@@ -3593,7 +3586,7 @@
        ]
       },
       {
-       "id": 348,
+       "id": 347,
        "name": "DELL Pro Ultra 7-365/32G/512G/16吋 灰｛P516260-U732G512G｝▼下殺到 12/15 23:59",
        "price": 72912,
        "list_price": 74990,
@@ -3608,7 +3601,7 @@
      "label": "14吋 戴爾 DELL Pro Essential 系列",
      "items": [
       {
-       "id": 351,
+       "id": 350,
        "name": "DELL Pro Essential Ultra 5-225U/16G/512G/14吋 黑｛PV14260-R1508BTW｝▼下殺到 12/15 23:59",
        "price": 37212,
        "list_price": 37999,
@@ -3623,7 +3616,7 @@
      "label": "15吋 戴爾 DELL Pro Essential 系列",
      "items": [
       {
-       "id": 354,
+       "id": 353,
        "name": "DELL Pro Essential Ultra 5-225H/16G/512G/15.6吋 黑｛PV15260-R1508BTW｝",
        "price": 36999,
        "list_price": 37990,
@@ -3633,7 +3626,7 @@
        ]
       },
       {
-       "id": 355,
+       "id": 354,
        "name": "DELL Pro Essential Core 5-320/16G/512G/15.63吋 暮靄藍｛PV15261-R1508LTW｝",
        "price": 45990,
        "list_price": null,
@@ -3645,7 +3638,7 @@
      "label": "16吋 戴爾 DELL Alienware 系列",
      "items": [
       {
-       "id": 358,
+       "id": 357,
        "name": "DELL Alienware X Ultra 7-270HX+/RTX5060/16G/1T/16吋 靛藍｛AC16251-R1788BTW｝▼下殺到 12/15 23:59",
        "price": 94212,
        "list_price": null,
@@ -3654,7 +3647,7 @@
        ]
       },
       {
-       "id": 359,
+       "id": 358,
        "name": "DELL Alienware X Ultra 9-290HX+/RTX5070/32G/1T/16吋 靛藍｛AC16251-R1968BTW｝",
        "price": 141990,
        "list_price": null,
@@ -3670,21 +3663,21 @@
      "label": "15.6吋 Genuine捷元 系列",
      "items": [
       {
-       "id": 363,
+       "id": 362,
        "name": "Genuine捷元 輕巧可拆卸電池｛15V｝i7-1355U/8G/500G/3年保 黑 J0076616",
        "price": 23999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 365,
+       "id": 364,
        "name": "Genuine捷元｛ZEUS 15H｝i5-13420H/RTX4050/8G/512G/WIN11 PRO/3年保 黑 J0074857",
        "price": 32499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 366,
+       "id": 365,
        "name": "Genuine捷元｛ZEUS 15G｝Core 7-250H/RTX5070/16G/500G 黑 J0076614",
        "price": 48900,
        "list_price": null,
@@ -3696,7 +3689,7 @@
      "label": "16吋 Genuine捷元 系列",
      "items": [
       {
-       "id": 369,
+       "id": 368,
        "name": "Genuine捷元｛16AI Pro｝Ultra 5-226V/16G/512G/16吋 灰 J0071818【Non OS】",
        "price": 29999,
        "list_price": null,
@@ -3708,7 +3701,7 @@
      "label": "18吋 Genuine捷元 系列",
      "items": [
       {
-       "id": 372,
+       "id": 371,
        "name": "Genuine捷元｛ZEUS 18G｝Ultra 9-275HX/RTX 5090/32G/P510 2TB/WIN11 PRO 黑 J0074405",
        "price": 155900,
        "list_price": null,
@@ -3724,7 +3717,7 @@
      "label": "16吋 技嘉 GIGABYTE AERO X16 AI筆電",
      "items": [
       {
-       "id": 375,
+       "id": 374,
        "name": "【技嘉筆電限定 / 僅限1:1搭購】創見JetRam 16GB DDR5-5600 NB",
        "price": 6999,
        "list_price": null,
@@ -3733,7 +3726,7 @@
        ]
       },
       {
-       "id": 376,
+       "id": 375,
        "name": "【技嘉筆電限定 / 僅限1:1搭購】金士頓 NV3 1TB (SNV3S/1000G)",
        "price": 4599,
        "list_price": null,
@@ -3742,7 +3735,7 @@
        ]
       },
       {
-       "id": 377,
+       "id": 376,
        "name": "技嘉 AERO X16 Ryzen AI 7 350/RTX5060/16G/1T/16吋 太空灰｛1VH93TWC94AH｝▼下殺到 12/31 23:59",
        "price": 53999,
        "list_price": 56900,
@@ -3752,7 +3745,7 @@
        ]
       },
       {
-       "id": 378,
+       "id": 377,
        "name": "技嘉 AERO X16 Ryzen AI 7 350/RTX5060/16G/1T/16吋 幻月白｛1VH93TWC94DH｝▼下殺到 12/31 23:59",
        "price": 53999,
        "list_price": 56900,
@@ -3762,21 +3755,21 @@
        ]
       },
       {
-       "id": 379,
+       "id": 378,
        "name": "技嘉 AERO X16 Ryzen AI 7 350/RTX5070/16G/1T/16吋 太空灰｛1WH93TWC94AH｝",
        "price": 65900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 380,
+       "id": 379,
        "name": "技嘉 AERO X16 Ryzen AI 7 350/RTX5070/16G/1T/16吋 幻月白｛1WH93TWC94DH｝",
        "price": 65900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 381,
+       "id": 380,
        "name": "技嘉 AERO X16 Ryzen AI 9 HX 370/RTX5070/32G/1T/16吋 幻月白｛2WHA3TWC64DH｝",
        "price": 69900,
        "list_price": null,
@@ -3790,7 +3783,7 @@
      "label": "16吋 技嘉 GIGABYTE EAGLE",
      "items": [
       {
-       "id": 383,
+       "id": 382,
        "name": "【技嘉筆電限定 / 僅限1:1搭購】創見JetRam 16GB DDR5-5600 NB",
        "price": 6999,
        "list_price": null,
@@ -3799,7 +3792,7 @@
        ]
       },
       {
-       "id": 384,
+       "id": 383,
        "name": "【技嘉筆電限定 / 僅限1:1搭購】金士頓 NV3 1TB (SNV3S/1000G)",
        "price": 4599,
        "list_price": null,
@@ -3808,7 +3801,7 @@
        ]
       },
       {
-       "id": 385,
+       "id": 384,
        "name": "技嘉 EAGLE R5-7533HS/RTX4050/16G/512G/16吋 灰｛9MJR2TWF93SH｝▼下殺到 12/31 23:59",
        "price": 33999,
        "list_price": 37900,
@@ -3823,7 +3816,7 @@
      "label": "16吋 技嘉 GIGABYTE GAMING A16",
      "items": [
       {
-       "id": 387,
+       "id": 386,
        "name": "【技嘉筆電限定 / 僅限1:1搭購】創見JetRam 16GB DDR5-5600 NB",
        "price": 6999,
        "list_price": null,
@@ -3832,7 +3825,7 @@
        ]
       },
       {
-       "id": 388,
+       "id": 387,
        "name": "【技嘉筆電限定 / 僅限1:1搭購】金士頓 NV3 1TB (SNV3S/1000G)",
        "price": 4599,
        "list_price": null,
@@ -3841,7 +3834,7 @@
        ]
       },
       {
-       "id": 389,
+       "id": 388,
        "name": "技嘉 GAMING A16 i5-13420H/RTX5060/16G/512G/16吋 黑｛CVHH3TW893SH｝▼下殺到 12/31 23:59",
        "price": 38999,
        "list_price": 42900,
@@ -3852,21 +3845,21 @@
        ]
       },
       {
-       "id": 390,
+       "id": 389,
        "name": "技嘉 GAMING A16 i7-13620H/RTX5070/16G/512G/16吋 黑｛CWHI3TW893SH｝",
        "price": 51900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 391,
+       "id": 390,
        "name": "技嘉 GAMING A16 Ryzen 7 260/RTX5060/16G/512G/16吋 黑｛3VHK3TW893SH｝",
        "price": 48900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 392,
+       "id": 391,
        "name": "【稀有1T版】技嘉 GAMING A16 Ryzen 7 170/RTX5060/16G/1T/16吋 黑｛5VHP3TW894SH｝",
        "price": 45900,
        "list_price": null,
@@ -3880,7 +3873,7 @@
      "label": "16 吋 技嘉 AORUS MASTER 16",
      "items": [
       {
-       "id": 394,
+       "id": 393,
        "name": "【技嘉筆電限定 / 僅限1:1搭購】創見JetRam 16GB DDR5-5600 NB",
        "price": 6999,
        "list_price": null,
@@ -3889,7 +3882,7 @@
        ]
       },
       {
-       "id": 395,
+       "id": 394,
        "name": "【技嘉筆電限定 / 僅限1:1搭購】金士頓 NV3 1TB (SNV3S/1000G)",
        "price": 4599,
        "list_price": null,
@@ -3898,21 +3891,21 @@
        ]
       },
       {
-       "id": 396,
+       "id": 395,
        "name": "技嘉 AORUS MASTER 16 R9-8940HX/RTX5070Ti/16G/1T/16吋OLED 黑｛8XJJ4TWE94SH｝",
        "price": 78900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 397,
+       "id": 396,
        "name": "技嘉 AORUS MASTER 16 R9-9955HX3D/RTX5080/32G/1T/16吋OLED 黑｛6YJM5TWE64SH｝",
        "price": 119900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 398,
+       "id": 397,
        "name": "技嘉 AORUS MASTER 16 R9-9955HX3D/RTX5090/32G/1T/16吋OLED 黑｛6ZJM6TWE64SH｝",
        "price": 152900,
        "list_price": null,
@@ -3928,7 +3921,7 @@
      "label": "13吋 微星 - 輕薄商務系列 Prestige",
      "items": [
       {
-       "id": 404,
+       "id": 403,
        "name": "微星 Prestige 13 Ultra 7-355/32G/1T/13吋/WIN11 PRO 灰｛A3MG-049TW｝極致輕890g",
        "price": 59900,
        "list_price": null,
@@ -3940,23 +3933,26 @@
      "label": "14吋 微星 - 商務系列 Modern S / Prestige / Commercial / Venture",
      "items": [
       {
-       "id": 406,
+       "id": 405,
        "name": "微星 Commercial 14 C5-120U/16G/512G/14吋/WIN11 Pro 灰｛B1MXG-1005TW ｝",
        "price": 33900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 407,
+       "id": 406,
        "name": "微星 Commercial 14 C7-150U/16G/512G/14吋/WIN11 Pro 灰｛B1MXG-1004TW｝",
-       "price": 36900,
-       "list_price": null,
-       "flags": []
+       "price": 35793,
+       "list_price": 36900,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
-       "id": 408,
+       "id": 407,
        "name": "微星 Modern 14S Core 5-320/16G/512G/14吋 銀｛G3MG-018TW｝",
-       "price": 34300,
+       "price": 33853,
        "list_price": 34900,
        "flags": [
         "價格異動",
@@ -3964,21 +3960,21 @@
        ]
       },
       {
-       "id": 409,
+       "id": 408,
        "name": "微星 Modern 14S AI+ Ultra 5-322/16G/512G/14吋 銀｛G3MG-026TW｝",
        "price": 34900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 410,
+       "id": 409,
        "name": "微星 Prestige 14 Flip AI+ Ultra X7-358H/32G/1T/14吋/WIN11 Pro 黑｛D3MTG-033TW｝",
        "price": 74900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 411,
+       "id": 410,
        "name": "微星 Prestige 14 Flip AI+ Ultra X9-378H/32G/1T/14吋/WIN11 Pro 梵谷特仕版｛The Starry Night-422TWY｝",
        "price": 74900,
        "list_price": null,
@@ -3990,7 +3986,7 @@
      "label": "15吋 微星 - 輕薄商務系列 Modern / Venture Pro",
      "items": [
       {
-       "id": 413,
+       "id": 412,
        "name": "微星 Modern 15 Core 7-150U/16G/1T/15.6吋 灰｛F1MXG-1023TW｝▼下殺到 1/3 23:59",
        "price": 36999,
        "list_price": null,
@@ -3999,7 +3995,7 @@
        ]
       },
       {
-       "id": 414,
+       "id": 413,
        "name": "微星 VenturePro 15 Core 7-240H/16G/512G/RTX5050/15.6吋/WIN11 Pro 灰｛A2RWEG-1246TW｝",
        "price": 52900,
        "list_price": null,
@@ -4011,14 +4007,14 @@
      "label": "16吋 微星 - 輕薄商務系列 Prestige / Modern S",
      "items": [
       {
-       "id": 416,
+       "id": 415,
        "name": "微星 Modern 16S Core 5-320/16G/512G/16吋 灰黑｛G3MG-031TW｝",
        "price": 34900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 417,
+       "id": 416,
        "name": "微星 Modern 16S AI+ Ultra 7-355/16G/1T/16吋 灰｛G3MG-030TW｝",
        "price": 46900,
        "list_price": null,
@@ -4027,7 +4023,7 @@
        ]
       },
       {
-       "id": 418,
+       "id": 417,
        "name": "微星 Prestige 16 AI+ Ultra X7-358H/32G/1T/16吋 金｛C3MG-233TW｝",
        "price": 64999,
        "list_price": 69900,
@@ -4037,7 +4033,7 @@
        ]
       },
       {
-       "id": 419,
+       "id": 418,
        "name": "微星 Prestige N16 Flip AI+ Spark N1X(6144)/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
        "price": 269900,
        "list_price": null,
@@ -4049,35 +4045,38 @@
      "label": "15吋 微星 - 炫彩戰鬥系列 Katana / Cyborg MAX",
      "items": [
       {
-       "id": 421,
+       "id": 420,
        "name": "微星 Katana 15 i7-14650HX/RTX5060/16G/1T/15.6吋 黑｛B14WFK-1071TW｝",
        "price": 54900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 422,
+       "id": 421,
        "name": "微星 Katana 15 i7-14650HX/RTX5070/16G/1T/15.6吋 黑｛B14WGK-1070TW｝",
-       "price": 59900,
+       "price": 58685,
+       "list_price": 59900,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
+       "id": 422,
+       "name": "微星 Katana 15 HX i7-14650HX/RTX5060/16G/512G/15.6吋 黑｛C14WFOK-047TW｝",
+       "price": 56869,
        "list_price": null,
        "flags": []
       },
       {
        "id": 423,
-       "name": "微星 Katana 15 HX i7-14650HX/RTX5060/16G/512G/15.6吋 黑｛C14WFOK-047TW｝",
-       "price": 59900,
-       "list_price": null,
-       "flags": []
-      },
-      {
-       "id": 424,
        "name": "微星 Cyborg 15 i5-13420H/RTX4050/8G/512G/15.6吋 黑｛A13VE-2475TW｝(全黑機身)",
        "price": 32900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 425,
+       "id": 424,
        "name": "微星 Cyborg 15 i5-13420H/RTX5050/8G/512G/15.6吋 黑｛C13WEO-264TW｝▼下殺到 1/3 23:59",
        "price": 39900,
        "list_price": null,
@@ -4086,21 +4085,21 @@
        ]
       },
       {
-       "id": 426,
+       "id": 425,
        "name": "微星 Cyborg 15 i5-13420H/RTX5050/8G/512G/15.6吋 黑｛C13WE-200TW｝",
        "price": 39900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 427,
+       "id": 426,
        "name": "微星 Cyborg 15 i5-13420H/RTX5050/16G/512G/15.6吋 玩具總動員｛C13WE-423TW｝",
        "price": 59900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 428,
+       "id": 427,
        "name": "微星 Cyborg 15 i7-13620H/RTX5060/8G/512G/15.6吋 黑｛C13WFO-288TW｝▼下殺到 1/3 23:59",
        "price": 42900,
        "list_price": null,
@@ -4109,7 +4108,7 @@
        ]
       },
       {
-       "id": 429,
+       "id": 428,
        "name": "微星 Cyborg 15 MAX i7-13620H/RTX5050/16G/512G/15.6吋 灰｛C13WE-054TW｝▼下殺到 1/3 23:59",
        "price": 46999,
        "list_price": 49900,
@@ -4119,7 +4118,7 @@
        ]
       },
       {
-       "id": 430,
+       "id": 429,
        "name": "微星 Cyborg 15 MAX Core 7-240H/RTX5070/16G/512G/15.6吋 灰｛C2WG-006TW｝",
        "price": 61900,
        "list_price": null,
@@ -4133,7 +4132,7 @@
      "label": "16吋 微星 - 極致龍魂系列 Pulse / Crosshair MAX / Stealth / Raider MAX",
      "items": [
       {
-       "id": 432,
+       "id": 431,
        "name": "微星 Crosshair A16 HX R9-8940HX/RTX5060/16G/1T/16吋 黑｛E8WFK-015TW｝",
        "price": 53900,
        "list_price": null,
@@ -4142,7 +4141,7 @@
        ]
       },
       {
-       "id": 433,
+       "id": 432,
        "name": "微星 Crosshair A16 HX R9-8940HX/RTX5070/16G/1T/16吋｛E8WGK-017TW｝",
        "price": 62900,
        "list_price": null,
@@ -4151,35 +4150,38 @@
        ]
       },
       {
-       "id": 434,
+       "id": 433,
        "name": "微星 Crosshair A16 HX MLG R9-8940HX/RTX5070/16G/1T/16吋 魔龍姬｛E8WGK-092TWY｝",
        "price": 79900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 435,
+       "id": 434,
        "name": "微星 Crosshair 16 HX i7-14650HX/RTX5060/16G/1T/16吋 黑｛E14WFK-013TW｝",
-       "price": 59900,
-       "list_price": null,
-       "flags": []
+       "price": 58103,
+       "list_price": 59900,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
-       "id": 436,
+       "id": 435,
        "name": "微星 Crosshair 16 HX i9-14900HX/RTX5060/16G/1T/16吋 黑｛E14WFK-014TW｝",
        "price": 62900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 437,
+       "id": 436,
        "name": "微星 Crosshair 16 HX i7-14650HX/RTX5070/16G/1T/16吋 黑｛E14WGK-002TW｝",
        "price": 64999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 438,
+       "id": 437,
        "name": "微星 Crosshair 16 MAX HX Ultra 9-290HX+/RTX5060/16G/512G/16吋 黑｛E2WFK-024TW｝",
        "price": 62900,
        "list_price": null,
@@ -4188,21 +4190,21 @@
        ]
       },
       {
-       "id": 439,
+       "id": 438,
        "name": "微星 Crosshair 16 MAX HX Ultra 9-290HX+/RTX5070/16G/1T/16吋 黑｛E2WGXK-016TW｝",
        "price": 84900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 440,
+       "id": 439,
        "name": "微星 Stealth 16 AI+ Ultra 9-386H/RTX5060/16G/1T/16吋 黑｛B3WF-005TW｝",
        "price": 89900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 441,
+       "id": 440,
        "name": "微星 Stealth 16 AI+ Ultra 9-386H/RTX5080/32G/1T/16吋 黑｛B3WI-006TW｝",
        "price": 129900,
        "list_price": null,
@@ -4211,14 +4213,14 @@
        ]
       },
       {
-       "id": 442,
+       "id": 441,
        "name": "微星 Raider 16 Ultra 9-275HX/RTX5080/16G/1T/16吋 黑｛B2WI-025TW｝",
        "price": 119000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 443,
+       "id": 442,
        "name": "微星 Raider 16 MAX Ultra 9-290HX+/RTX5080/32G/2T/16吋 黑｛B2WI-028TW｝",
        "price": 144900,
        "list_price": null,
@@ -4232,14 +4234,17 @@
      "label": "17 吋 微星 - 巔峰效能系列 Katana / Cyborg / Crosshair",
      "items": [
       {
-       "id": 445,
+       "id": 444,
        "name": "微星 Cyborg 17 i7-13620H/RTX5050/16G/512G/17.3吋 黑｛B13WEKG-412TW｝",
-       "price": 43900,
-       "list_price": null,
-       "flags": []
+       "price": 41999,
+       "list_price": 43900,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
-       "id": 446,
+       "id": 445,
        "name": "微星 Cyborg 17 i7-13620H/RTX5060/16G/512G/17.3吋 黑｛B13WFKG-411TW｝▼下殺到 1/3 23:59",
        "price": 39999,
        "list_price": 46900,
@@ -4249,16 +4254,16 @@
        ]
       },
       {
-       "id": 447,
+       "id": 446,
        "name": "微星 Cyborg 17 Core 7-240H/RTX5050/16G/512G/17.3吋 黑｛B2RWEKG-425TW｝",
        "price": 41999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 448,
+       "id": 447,
        "name": "微星 Crosshair 17 HX AI Ultra 7-255HX/RTX5060/16G/1T/17.3吋 黑｛D2XWFKG-010TW｝",
-       "price": 64900,
+       "price": 62953,
        "list_price": null,
        "flags": []
       }
@@ -4268,21 +4273,21 @@
      "label": "18 吋 微星 - 極致炫彩系列 Vector/Crosshair/Stealth/Raider/Titan 電競霸主",
      "items": [
       {
-       "id": 450,
+       "id": 449,
        "name": "微星 Crosshair 18 HX AI Ultra 9-275HX/RTX5060/16G/1T/18吋 黑｛A2XWFKG-058TW｝",
        "price": 64900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 451,
+       "id": 450,
        "name": "微星 Crosshair 18 HX AI Ultra 9-275HX/RTX5070/32G/1T/18吋 黑｛A2XWGXKG-085TW｝",
        "price": 89900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 452,
+       "id": 451,
        "name": "微星 Titan 18 HX Ultra 9-290HX+/RTX5090/64G/2T/18吋 黑｛A2WJ-1041TW｝",
        "price": 199900,
        "list_price": null,
@@ -4291,7 +4296,7 @@
        ]
       },
       {
-       "id": 453,
+       "id": 452,
        "name": "微星 Titan 18 HX Ultra 9-290HX+/RTX5090/96G/4T/18吋 天龍座｛A2WJ-1215TW｝",
        "price": 229900,
        "list_price": null,
@@ -4307,14 +4312,14 @@
      "label": "16 吋 LG Gram Pro 最新的處理器，領航著速度的先驅",
      "items": [
       {
-       "id": 456,
+       "id": 455,
        "name": "LG Gram Pro Ultra 7-355/32G/1T/16吋 純淨白｛16Z90U-G.AU87C2｝",
        "price": 100278,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 457,
+       "id": 456,
        "name": "LG Gram Pro Ultra X7-358H/32G/1T/16吋 極光白｛16Z90U-K.AUB7C2｝",
        "price": 110288,
        "list_price": 110389,
@@ -4324,7 +4329,7 @@
        ]
       },
       {
-       "id": 458,
+       "id": 457,
        "name": "LG Gram Pro Ultra X7-358H/32G/1T/16吋 星曜黑｛16Z90U-K.AUB8C2｝",
        "price": 109678,
        "list_price": null,
@@ -4336,7 +4341,7 @@
      "label": "17 吋 LG Gram 高科技奈米碳鎂通過美國軍規測試",
      "items": [
       {
-       "id": 460,
+       "id": 459,
        "name": "LG Gram Pro Ultra 7-355/32G/1T/17吋 曜石黑｛17Z90U-G.AU88C2｝",
        "price": 106500,
        "list_price": null,
@@ -4352,7 +4357,7 @@
      "label": "14 吋 HP OmniBook 3",
      "items": [
       {
-       "id": 465,
+       "id": 464,
        "name": "HP OmniBook 3 U5-325/16G/512G/14吋 冰川銀｛14-hs0018TU｝",
        "price": 39900,
        "list_price": null,
@@ -4364,7 +4369,7 @@
      "label": "16 吋 HP OmniBook 3",
      "items": [
       {
-       "id": 468,
+       "id": 467,
        "name": "HP OmniBook 3 C5-120U/16G/512G/16吋 冰川銀｛16-bu0029TU｝",
        "price": 34900,
        "list_price": null,
@@ -4376,7 +4381,7 @@
      "label": "17 吋 HP OmniBook 3",
      "items": [
       {
-       "id": 471,
+       "id": 470,
        "name": "HP OmniBook 3 AI C5-315/16G/512G/17吋 冰川銀｛17-dg0005TU｝",
        "price": 31900,
        "list_price": 36900,
@@ -4391,7 +4396,7 @@
      "label": "14 吋 HP OmniBook 5 Flip 翻轉觸控筆電",
      "items": [
       {
-       "id": 474,
+       "id": 473,
        "name": "HP OmniBook 5 Flip C5-120U/16G/512G/14吋/翻轉觸控 閨蜜粉｛14-fp0043TU｝",
        "price": 32900,
        "list_price": null,
@@ -4400,7 +4405,7 @@
        ]
       },
       {
-       "id": 475,
+       "id": 474,
        "name": "HP OmniBook 5 Flip C5-120U/16G/512G/14吋/翻轉觸控 冰川銀｛14-fp0044TU｝",
        "price": 32900,
        "list_price": null,
@@ -4409,7 +4414,7 @@
        ]
       },
       {
-       "id": 476,
+       "id": 475,
        "name": "HP OmniBook 5 Flip U5-322/16G/512G/14吋/翻轉觸控 閨蜜粉｛14-km0047TU｝",
        "price": 39999,
        "list_price": null,
@@ -4421,7 +4426,7 @@
      "label": "14 吋 HP OmniBook X FlipNGAI 翻轉觸控系列",
      "items": [
       {
-       "id": 479,
+       "id": 478,
        "name": "HP OmniBook X FlipNGAI U5-325/16G/1T/14吋/翻轉觸控 職人灰｛14-kb0077TU｝",
        "price": 54900,
        "list_price": null,
@@ -4433,7 +4438,7 @@
      "label": "14 吋 HP OmniBook UltraNGAI 觸控系列",
      "items": [
       {
-       "id": 482,
+       "id": 481,
        "name": "HP OmniBook Ultra AI U7-356H/32G/1T/14吋/觸控螢幕 流星金｛14-kd0024TU｝",
        "price": 74900,
        "list_price": null,
@@ -4445,14 +4450,14 @@
      "label": "15吋 HP HyperX OMEN 潮競系列 /Victus 光影系列",
      "items": [
       {
-       "id": 484,
+       "id": 483,
        "name": "HP Victus Gaming i5-14450HX/RTX3050/16G/512G/15.6吋 黑｛15-fa2312TX｝",
        "price": 37999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 485,
+       "id": 484,
        "name": "HP HyperX OMEN i7-14650HX/RTX5060/16G/1T/15.3吋 究極黑｛15-ga0008TX｝",
        "price": 61111,
        "list_price": 61888,
@@ -4462,7 +4467,7 @@
        ]
       },
       {
-       "id": 486,
+       "id": 485,
        "name": "HP HyperX OMEN i7-14650HX/RTX5060/16G/1T/15.3吋 究極黑｛15-ga0006TX｝",
        "price": 69900,
        "list_price": 72900,
@@ -4472,7 +4477,7 @@
        ]
       },
       {
-       "id": 488,
+       "id": 487,
        "name": "HP HyperX OMEN U9-386H/RTX5070/16G/1T/15.3吋 究極黑｛15-ga0166TX｝",
        "price": 79900,
        "list_price": null,
@@ -4484,14 +4489,14 @@
      "label": "16吋 HP HyperX OMEN 潮競系列",
      "items": [
       {
-       "id": 491,
+       "id": 490,
        "name": "HP HyperX OMEN Ryzen AI 7 450/RTX5070/16G/1T/16吋 究極黑｛16-ap1051AX｝",
        "price": 79900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 493,
+       "id": 492,
        "name": "HP HyperX OMEN i9-14900HX/RTX5070/16G/1T/16吋 究極黑｛16-am2090TX｝",
        "price": 79900,
        "list_price": 83900,
@@ -4510,14 +4515,14 @@
      "label": "14 吋 HP惠普 ZBook Firefly 14 系列〈創意行動達人〉",
      "items": [
       {
-       "id": 498,
+       "id": 497,
        "name": "HP ZBook Firefly G11A /R7-PRO 8840HS/8G/512G/14吋 灰｛A8NM6PT｝",
        "price": 35900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 499,
+       "id": 498,
        "name": "【升級延保加價購】HP ZBook Firefly G11A 升級3年保",
        "price": 36899,
        "list_price": null,
@@ -4529,7 +4534,7 @@
      "label": "16 吋 HP惠普 ZBook 8 G1i/G1a 14 系列",
      "items": [
       {
-       "id": 502,
+       "id": 501,
        "name": "HP ZBook 8 G1i 16 特仕版 /Ultra 7-255U/16G+16G/512G/16吋 灰｛BR7K6PT｝~限量再送延保",
        "price": 57900,
        "list_price": null,
@@ -4541,7 +4546,7 @@
      "label": "筆電周邊",
      "items": [
       {
-       "id": 505,
+       "id": 504,
        "name": "3C Pig 第二顆硬碟托架轉接盒+ USB 筆電光碟機(12.7mm)外接盒",
        "price": 390,
        "list_price": null,
@@ -4553,119 +4558,119 @@
      "label": "快速充電器",
      "items": [
       {
-       "id": 507,
+       "id": 506,
        "name": "｛ASUS ROG AC140-01｝140W GaN四孔充電器 1A3C + C to C 充電線",
        "price": 3390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 508,
+       "id": 507,
        "name": "Acer 原廠 140W 氮化鎵USB電源充電器/白色 (COT-966)",
        "price": 2190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 509,
+       "id": 508,
        "name": "台達 45W 筆電變壓器(ADP-45VD BB) / 基本5種筆電接頭 / 一年換新(保固)",
        "price": 299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 510,
+       "id": 509,
        "name": "｛台達 Innergie C6 Duo 63W 萬用充電器｝USB-C*2 / 摺疊版 / PD3.0 / QC3.0 / QC4.0",
        "price": 990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 513,
+       "id": 512,
        "name": "｛Gigastone 33W PD-6330W+CC-7600W｝雙孔充電器 USB(1A1C) + C-C 60W快充線",
        "price": 599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 514,
+       "id": 513,
        "name": "｛Gigastone PD-7451B｝45W GaN三孔充電器 USB(1A2C) / PD3.0 / QC4+ (黑)",
        "price": 549,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 515,
+       "id": 514,
        "name": "｛Gigastone PD-7657B｝65W GaN三孔充電器 USB(1A2C) / PD3.0 / QC4+ (黑)",
        "price": 699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 516,
+       "id": 515,
        "name": "｛Gigastone PD-7650W｝65W GaN三孔充電器 USB(1A2C) / PD3.0 / QC3.0 (白)",
        "price": 899,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 517,
+       "id": 516,
        "name": "【組合優惠】｛Gigastone PD-7650W｝65W GaN三孔充電器 +｛Gigastone CC-8800W｝",
        "price": 1398,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 518,
+       "id": 517,
        "name": "｛Gigastone PD-7100B+CC-7800B｝100W GaN四孔充電器 1A3C / 含C-C 100W快充線",
        "price": 999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 519,
+       "id": 518,
        "name": "｛Gigastone PD-130B+CC-100B｝130W GaN四孔充電器 1A3C / 含C-C 100W快充線",
        "price": 1699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 520,
+       "id": 519,
        "name": "｛Gigastone PD-140B+CC-8801B｝140W GaN四孔充電器 1A3C / 含C-C 240W快充線",
        "price": 2499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 521,
+       "id": 520,
        "name": "｛Gigastone WP-9330G｝23W 三合一摺疊式磁吸無線充電座",
        "price": 1299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 522,
+       "id": 521,
        "name": "【組合優惠】｛Gigastone WP-9330G｝+｛Gigastone PD-7451B｝45W GaN三孔充電器",
        "price": 1299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 523,
+       "id": 522,
        "name": "【兩件優惠】｛Gigastone WP-9330G｝23W 三合一摺疊式磁吸無線充電座【兩件】",
        "price": 2598,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 524,
+       "id": 523,
        "name": "｛Gigastone WP-9340W｝20W 三合一摺疊式磁吸無線充電座",
        "price": 999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 525,
+       "id": 524,
        "name": "｛3C Pig GaN-65｝65W GaN三孔充電器 USB(1A2C) / 數位顯示 (黑)▼下殺到 12/31 20:00",
        "price": 399,
        "list_price": 599,
@@ -4680,98 +4685,98 @@
      "label": "行動電源",
      "items": [
       {
-       "id": 528,
+       "id": 527,
        "name": "｛威剛 PC100-14BK｝黑 / 最大20W / USB(2A1C) / 三孔【10000mAh】",
        "price": 429,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 529,
+       "id": 528,
        "name": "｛威剛 PBC20-BK｝黑 / 最大15W / USB(2A1C) / 三孔【20000mAh】",
        "price": 599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 530,
+       "id": 529,
        "name": "｛威剛 PR100-BK｝黑 / 最大20W / USB(1A1C) / 雙孔無線【10000mAh】",
        "price": 999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 532,
+       "id": 531,
        "name": "｛Gigastone MP-5000ACB｝黑 / 最大15W / USB(2C) / 手錶【5000mAh】",
        "price": 599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 533,
+       "id": 532,
        "name": "【組合優惠】｛Gigastone MP-5000ACB｝黑 + Gigastone｛PD-6330W+CC-7600W｝",
        "price": 1198,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 534,
+       "id": 533,
        "name": "【兩件優惠】｛Gigastone MP-5000ACB｝【兩件】",
        "price": 1198,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 535,
+       "id": 534,
        "name": "｛Gigastone MP-5000ACM｝奶茶 / 最大15W / USB(2C) / 手錶【5000mAh】",
        "price": 599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 536,
+       "id": 535,
        "name": "【組合優惠】｛Gigastone MP-5000ACM｝奶茶 + Gigastone｛PD-6330W+CC-7600W｝",
        "price": 1198,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 537,
+       "id": 536,
        "name": "【兩件優惠】｛Gigastone MP-5000ACM｝【兩件】",
        "price": 1198,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 538,
+       "id": 537,
        "name": "｛Gigastone PB-7113B｝黑 / 最大20W / USB(2A1C) / 三孔【10000mAh】",
        "price": 399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 539,
+       "id": 538,
        "name": "｛Gigastone QP-10200B｝最大20W / USB(1A1C) / 無線 / 兩用【10000mAh】",
        "price": 659,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 540,
+       "id": 539,
        "name": "【兩件優惠】｛Gigastone QP-10200B｝【兩件】",
        "price": 1259,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 541,
+       "id": 540,
        "name": "｛Gigastone QP-10100W｝最大20W / USB(1A1C) / Lightning輸入 無線雙孔【10000mAh】",
        "price": 399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 542,
+       "id": 541,
        "name": "｛Gigastone PD-7656W｝白 /【5000mAh】行動電源 + 65W 快充頭 + 60W磁吸快充線",
        "price": 1299,
        "list_price": null,
@@ -5005,22 +5010,8 @@
       },
       {
        "id": 38,
-       "name": "酷！PC【至尊全家餐】R7 7800X3D/B850/32G DDR5/1TB SSD/RTX5080/850W電供",
-       "price": 99900,
-       "list_price": null,
-       "flags": []
-      },
-      {
-       "id": 39,
        "name": "酷！PC【至尊全家餐】R7 9800X3D/B850/32G DDR5/1TB SSD/RTX5070TI/850W電供",
        "price": 92800,
-       "list_price": null,
-       "flags": []
-      },
-      {
-       "id": 40,
-       "name": "酷！PC【至尊全家餐】R7 9800X3D/B850/32G DDR5/1TB SSD/RTX5080/850W電供",
-       "price": 104800,
        "list_price": null,
        "flags": []
       }
@@ -5030,70 +5021,70 @@
      "label": "地平線六專案酷！PC【布加迪】【邁巴赫】【特斯拉】【麥拉倫】",
      "items": [
       {
-       "id": 44,
+       "id": 42,
        "name": "酷！PC【布加迪】R7 9800X3D/B850/32G DDR5/1TB SSD/RTX5060TI/850W電供",
        "price": 58900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 45,
+       "id": 43,
        "name": "酷！PC【布加迪】R7 9800X3D/B850/32G DDR5/1TB SSD/RTX5070TI/850W電供",
        "price": 84900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 46,
+       "id": 44,
        "name": "酷！PC【邁巴赫】R7 7800X3D/B850/16G DDR5/1TB SSD/RTX5060/650W電供",
        "price": 42900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 47,
+       "id": 45,
        "name": "酷！PC【邁巴赫】R7 7800X3D/B850/16G DDR5/1TB SSD/RTX5060TI/650W電供",
        "price": 46400,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 50,
+       "id": 48,
        "name": "酷！PC【特斯拉】R5 7500F/B850/16G DDR5/1TB SSD/RTX5060/650W電供",
        "price": 35900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 51,
+       "id": 49,
        "name": "酷！PC【特斯拉】R7 7700/B850/16G DDR5/1TB SSD/RTX5060/650W電供",
        "price": 38100,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 52,
+       "id": 50,
        "name": "酷！PC【特斯拉】R5 7500F/B850/16G DDR5/1TB SSD/RTX5060TI/650W電供",
        "price": 39400,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 53,
+       "id": 51,
        "name": "酷！PC【特斯拉】R7 7700/B850/16G DDR5/1TB SSD/RTX5060TI/650W電供",
        "price": 41600,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 54,
+       "id": 52,
        "name": "酷！PC【麥拉倫】U5 225F/B860/16G DDR5/1TB SSD/RTX5060/650W電供",
        "price": 35900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 55,
+       "id": 53,
        "name": "酷！PC【麥拉倫】U5 225F/B860/16G DDR5/1TB SSD/RTX5060TI/650W電供",
        "price": 39400,
        "list_price": null,
@@ -5105,112 +5096,112 @@
      "label": "極致美背無極線！酷！PC 背插系列主機",
      "items": [
       {
-       "id": 60,
+       "id": 58,
        "name": "酷！PC【賽博Omni】R7 9800X3D/B850/32G DDR5/1TB SSD/RX9060XT/750W電供",
        "price": 64200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 61,
+       "id": 59,
        "name": "酷！PC【賽博Omni】R7 9800X3D/B850/32G DDR5/1TB SSD/RX9070XT/750W電供",
        "price": 75200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 62,
+       "id": 60,
        "name": "酷！PC【戰鬥Omni】R7 7700/B850/32G DDR5/1TB SSD/RTX5060/750W電供",
        "price": 54900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 63,
+       "id": 61,
        "name": "酷！PC【戰鬥Omni】R7 7700/B850/32G DDR5/1TB SSD/RTX5070/750W電供",
        "price": 68300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 66,
+       "id": 64,
        "name": "酷！PC【魅力四射】R7 7700/B850/32G DDR5/1TB SSD/RTX5060TI/750W電供",
        "price": 58900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 67,
+       "id": 65,
        "name": "酷！PC【魅力四射】R7 7700/B850/32G DDR5/1TB SSD/RTX5070/750W電供",
        "price": 68900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 68,
+       "id": 66,
        "name": "酷！PC【魅力無窮】R7 7700/B850/32G DDR5/1TB SSD/RX9060XT/750W電供",
        "price": 67900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 69,
+       "id": 67,
        "name": "酷！PC【煉氣】R5 9600X/B850/32G DDR5/1TB SSD/RTX5060/750W電供",
        "price": 50900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 70,
+       "id": 68,
        "name": "酷！PC【筑基】R7 7800X3D/B850/32G DDR5/1TB SSD/RTX5060/750W電供",
        "price": 56900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 71,
+       "id": 69,
        "name": "酷！PC【筑基】R7 9800X3D/B850/32G DDR5/1TB SSD/RTX5060/750W電供",
        "price": 61600,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 72,
+       "id": 70,
        "name": "酷！PC【結丹】R7 9800X3D/B850/32G DDR5/1TB SSD/RTX5060/850W電供",
        "price": 61900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 73,
+       "id": 71,
        "name": "酷！PC【元嬰】R7 7800X3D/X870/32G DDR5/1TB SSD/RTX5070/850W電供",
        "price": 73900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 74,
+       "id": 72,
        "name": "酷！PC【元嬰】R7 9800X3D/X870/32G DDR5/1TB SSD/RTX5070/850W電供",
        "price": 78600,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 75,
+       "id": 73,
        "name": "酷！PC【化神】R7 7800X3D/X870/32G DDR5/1TB SSD/RX9070GRE/850W電供",
        "price": 62900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 76,
+       "id": 74,
        "name": "酷！PC【化神】R7 9800X3D/X870/32G DDR5/1TB SSD/RX9070GRE/850W電供",
        "price": 67600,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 77,
+       "id": 75,
        "name": "酷！PC【飛升】R7 9800X3D/X870/32G DDR5/1TB SSD/RTX5060TI/850W電供",
        "price": 73900,
        "list_price": null,
@@ -5222,14 +5213,14 @@
      "label": "酷！PC × 靜音專案系列特仕機",
      "items": [
       {
-       "id": 80,
+       "id": 78,
        "name": "酷！PC【偵查兵】R7 9800X3D/X870/32G DDR5/1TB SSD/RTX5060/850W電供",
        "price": 55900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 81,
+       "id": 79,
        "name": "酷！PC【偵查兵】R7 9800X3D/X870/32G DDR5/1TB SSD/RTX5070/850W電供",
        "price": 70900,
        "list_price": null,
@@ -5241,35 +5232,35 @@
      "label": "酷！PC × ITX專案系列小主機",
      "items": [
       {
-       "id": 84,
+       "id": 82,
        "name": "酷！PC【小煙囪】U5 225/B860/16G DDR5/1TB SSD/850W電供",
        "price": 26900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 85,
+       "id": 83,
        "name": "酷！PC【大煙囪】U7 270K/B860/32G DDR5/1TB SSD/RTX5070TI/850W電供",
        "price": 79900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 86,
+       "id": 84,
        "name": "酷！PC【內燃機-二行程】U5 225F/B860/16G DDR5/1TB SSD/RX7650/850W電供",
        "price": 33900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 87,
+       "id": 85,
        "name": "酷！PC【內燃機-四行程】U5 250K/B860/32G DDR5/1TB SSD/RTX5060/850W電供",
        "price": 49100,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 88,
+       "id": 86,
        "name": "酷！PC【內燃機-噴射版】U7 270K/B860/32G DDR5/1TB SSD/RTX5070/850W電供",
        "price": 66900,
        "list_price": null,
@@ -5281,210 +5272,210 @@
      "label": "華碩 × 酷！PC 精選套裝主機【預載最新 Windows 11！所有驅動一次到位，開機即用】",
      "items": [
       {
-       "id": 91,
+       "id": 89,
        "name": "[直播VIP]酷！PC【魅影公爵】R7 9800X3D/B850/32G DDR5/1TB/RTX5080/1000W電供",
        "price": 99900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 93,
+       "id": 91,
        "name": "酷！PC【劍齒虎】U7 270K/Z890/24G DDR5/1TB SSD/RTX5060TI/原廠機殼/750W電供",
        "price": 69990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 94,
+       "id": 92,
        "name": "酷！PC【領航員】R5 7500F/B650/32G DDR5/1TB SSD/RX9060XT 16G/原廠機殼/750W電供",
        "price": 44900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 95,
+       "id": 93,
        "name": "酷！PC【領航員】R7 7700/B650/32G DDR5/1TB SSD/RX9060XT 16G/原廠機殼/750W電供",
        "price": 47300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 96,
+       "id": 94,
        "name": "酷！PC【黑豹】 Ultra 5 225/B860/16G DDR5/512G SSD/原廠機殼/650W原廠電供",
        "price": 19900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 97,
+       "id": 95,
        "name": "酷！PC【黑豹】 Ultra 5 225/B860/16G DDR5/512G/RTX5060/原廠機殼/650W原廠電供",
        "price": 36490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 98,
+       "id": 96,
        "name": "酷！PC【飛行石】Ultra 5 250K/Z890/32G DDR5/1TB/RTX5060Ti 16G/750W電供",
        "price": 60100,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 100,
+       "id": 98,
        "name": "酷！PC【小喬】R5 7500F/B850/16G DDR5/1TB SSD/RTX5060/原廠機殼/650W電供",
        "price": 38900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 101,
+       "id": 99,
        "name": "酷！PC【小喬】R7 7700/B850/16G DDR5/1TB SSD/RTX5060/原廠機殼/650W電供",
        "price": 41300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 102,
+       "id": 100,
        "name": "酷！PC【小喬】R5 7500F/B850/16G DDR5/1TB SSD/RTX5060TI 16G/原廠機殼/650W電供",
        "price": 48900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 103,
+       "id": 101,
        "name": "酷！PC【小喬】R7 7700/B850/16G DDR5/1TB SSD/RTX5060TI 16G/原廠機殼/650W電供",
        "price": 51300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 104,
+       "id": 102,
        "name": "酷！PC【大喬】U5 225F/B860/16G DDR5/1TB SSD/RTX5060/原廠機殼/650W電供",
        "price": 38900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 105,
+       "id": 103,
        "name": "酷！PC【大喬】U7 265KF/B860/16G DDR5/1TB SSD/RTX5060/原廠機殼/650W電供",
        "price": 43400,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 106,
+       "id": 104,
        "name": "酷！PC【大喬】U5 225F/B860/16G DDR5/1TB SSD/RTX5060TI 16G/原廠機殼/650W電供",
        "price": 49900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 107,
+       "id": 105,
        "name": "酷！PC【大喬】U7 265KF/B860/16G DDR5/1TB SSD/RTX5060TI 16G/原廠機殼/650W電供",
        "price": 54400,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 109,
+       "id": 107,
        "name": "酷！PC【許褚】R5 9600X/B850/16G DDR5/1TB SSD/RTX5060/原廠機殼/750W電供",
        "price": 41900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 110,
+       "id": 108,
        "name": "酷！PC【許褚】R7 7800X3D/B850/16G DDR5/1TB SSD/RTX5060/原廠機殼/750W電供",
        "price": 43900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 111,
+       "id": 109,
        "name": "酷！PC【許褚】R7 9800X3D/B850/16G DDR5/1TB SSD/RTX5060/原廠機殼/750W電供",
        "price": 49900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 112,
+       "id": 110,
        "name": "酷！PC【許褚】R5 9600X/B850/16G DDR5/1TB SSD/RTX5060TI 16G/原廠機殼/750W電供",
        "price": 51900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 113,
+       "id": 111,
        "name": "酷！PC【許褚】R7 7800X3D/B850/16G DDR5/1TB SSD/RTX5060TI 16G/原廠機殼/750W電供",
        "price": 53900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 114,
+       "id": 112,
        "name": "酷！PC【許褚】R7 9800X3D/B850/16G DDR5/1TB SSD/RTX5060TI 16G/原廠機殼/750W電供",
        "price": 59900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 115,
+       "id": 113,
        "name": "酷！PC【許褚】R5 9600X/B850/16G DDR5/1TB SSD/RTX5070/原廠機殼/750W電供",
        "price": 56300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 116,
+       "id": 114,
        "name": "酷！PC【許褚】R7 7800X3D/B850/16G DDR5/1TB SSD/RTX5070/原廠機殼/750W電供",
        "price": 58300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 117,
+       "id": 115,
        "name": "酷！PC【許褚】R7 9800X3D/B850/16G DDR5/1TB SSD/RTX5070/原廠機殼/750W電供",
        "price": 64300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 118,
+       "id": 116,
        "name": "酷！PC【典韋】U5 250K Plus/B860/16G DDR5/1TB SSD/RTX5060/原廠機殼/750W電供",
        "price": 41900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 119,
+       "id": 117,
        "name": "酷！PC【典韋】U5 250K Plus/B860/16G DDR5/1TB SSD/RTX5060TI 16G/原廠機殼/750W電供",
        "price": 51900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 120,
+       "id": 118,
        "name": "酷！PC【典韋】U5 250K Plus/B860/16G DDR5/1TB SSD/RTX5070/原廠機殼/750W電供",
        "price": 56300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 121,
+       "id": 119,
        "name": "華碩【R5管理者】R5 3400G / A520 / 8G DDR4 / 512G SSD",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 122,
+       "id": 120,
        "name": "華碩【I5管理者】I5-12400 / H610 / 8G DDR4 / 512G SSD",
        "price": 13900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 123,
+       "id": 121,
        "name": "酷！PC【守望者】Ultra 5 225/H810/16G DDR5/512GB SSD/650W電供",
        "price": 16900,
        "list_price": null,
@@ -5496,196 +5487,196 @@
      "label": "技嘉 × 酷！PC 精選套裝主機【預載最新 Windows 11！所有驅動一次到位，開機即用】",
      "items": [
       {
-       "id": 127,
+       "id": 125,
        "name": "酷！PC【龍騎士】R5 3400G / A520 / 16G DDR4 / 512G SSD/550W電供",
        "price": 11900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 128,
+       "id": 126,
        "name": "酷！PC【大總管】I5-14400/B760/16G DDR5/ 512G SSD/750W電供",
        "price": 18900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 129,
+       "id": 127,
        "name": "酷！PC【大掌櫃】R7 7700/B650/16G DDR5/ 512G SSD/750W電供",
        "price": 19900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 131,
+       "id": 129,
        "name": "酷！PC【電競PARTY】R7 7800X3D/B850/32G DDR5/1TB SSD/RTX5070/750W電供",
        "price": 68900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 132,
+       "id": 130,
        "name": "酷！PC【電競PARTY】R7 7800X3D/B850/32G DDR5/1TB SSD/RX9070/750W電供",
        "price": 69900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 133,
+       "id": 131,
        "name": "酷！PC【電競PARTY】R7 9800X3D/B850/32G DDR5/1TB SSD/RTX5070/750W電供",
        "price": 74800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 134,
+       "id": 132,
        "name": "酷！PC【電競PARTY】R7 9800X3D/B850/32G DDR5/1TB SSD/RX9070/750W電供",
        "price": 75800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 136,
+       "id": 134,
        "name": "酷！PC【豪華PARTY】U7 270K/Z890/24G DDR5/1TB SSD/RTX5070TI/850W電供",
        "price": 89900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 137,
+       "id": 135,
        "name": "酷！PC【豪華PARTY】U7 270K/Z890/24G DDR5/1TB SSD/RX9070GRE/850W電供",
        "price": 64900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 141,
+       "id": 139,
        "name": "酷！PC【鬼武者-天雷劍】R7 7800X3D/X870/32G DDR5/1TB SSD/RTX5070/750W電供",
        "price": 75900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 142,
+       "id": 140,
        "name": "酷！PC【鬼武者-天雷劍】R7 9800X3D/X870/32G DDR5/1TB SSD/RTX5070/750W電供",
        "price": 80900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 143,
+       "id": 141,
        "name": "酷！PC【鬼武者-疾風刀】U7 270K Plus/Z890/32G DDR5/1TB SSD/RX9060XT/750W電供",
        "price": 68900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 144,
+       "id": 142,
        "name": "酷！PC【鬼武者-疾風刀】U7 270K Plus/Z890/32G DDR5/1TB SSD/RX9070/750W電供",
        "price": 74900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 145,
+       "id": 143,
        "name": "酷！PC【鬼武者-地烈斬】U5 225F/B860/16G DDR5/1TB SSD/RX9060XT/750W電供",
        "price": 46900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 147,
+       "id": 145,
        "name": "酷！PC【左右逢源】R7 7800X3D/B850/24G DDR5/1TB SSD/RTX5060/750W電供",
        "price": 47900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 148,
+       "id": 146,
        "name": "酷！PC【左右逢源】R7 7800X3D/B850/24G DDR5/1TB SSD/RTX5060TI/750W電供",
        "price": 49900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 149,
+       "id": 147,
        "name": "酷！PC【左右逢源】R7 7800X3D/B850/24G DDR5/1TB SSD/RTX5070/750W電供",
        "price": 61900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 150,
+       "id": 148,
        "name": "酷！PC【左右逢源】R7 9800X3D/B850/24G DDR5/1TB SSD/RTX5060/750W電供",
        "price": 52900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 151,
+       "id": 149,
        "name": "酷！PC【左右逢源】R7 9800X3D/B850/24G DDR5/1TB SSD/RTX5060TI/750W電供",
        "price": 54900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 152,
+       "id": 150,
        "name": "酷！PC【左右逢源】R7 9800X3D/B850/24G DDR5/1TB SSD/RTX5070/750W電供",
        "price": 66900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 153,
+       "id": 151,
        "name": "酷！PC【左右開弓】R7 7800X3D/B850/24G DDR5/1TB SSD/RX9060XT/750W電供",
        "price": 47900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 154,
+       "id": 152,
        "name": "酷！PC【左右開弓】R7 7800X3D/B850/24G DDR5/1TB SSD/RX9070GRE/750W電供",
        "price": 55900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 155,
+       "id": 153,
        "name": "酷！PC【左右開弓】R7 7800X3D/B850/24G DDR5/1TB SSD/RX9070/750W電供",
        "price": 62900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 156,
+       "id": 154,
        "name": "酷！PC【左右開弓】R7 9800X3D/B850/24G DDR5/1TB SSD/RX9060XT/750W電供",
        "price": 52900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 157,
+       "id": 155,
        "name": "酷！PC【左右開弓】R7 9800X3D/B850/24G DDR5/1TB SSD/RX9070GRE/750W電供",
        "price": 60900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 158,
+       "id": 156,
        "name": "酷！PC【左右開弓】R7 9800X3D/B850/24G DDR5/1TB SSD/RX9070/750W電供",
        "price": 67900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 159,
+       "id": 157,
        "name": "[直播VIP]酷！PC【禦熱至尊】R7 9800X3D/X870/32G/1TB SSD/RTX5070/850W電供",
        "price": 79900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 160,
+       "id": 158,
        "name": "[直播VIP]酷！PC【冰封至尊】U7 270K/Z890/32G/1TB SSD/RTX5070/850W電供",
        "price": 75900,
        "list_price": null,
@@ -5697,245 +5688,245 @@
      "label": "微星 × 酷！PC 精選套裝主機【預載最新 Windows 11！所有驅動一次到位，開機即用】",
      "items": [
       {
-       "id": 163,
+       "id": 161,
        "name": "酷！PC【智多星】Ultra 5 225/H810/16G/512GB SSD/原廠機殼/500W原廠電供",
        "price": 16490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 164,
+       "id": 162,
        "name": "酷！PC【凱薩】Ultra 5 225F/B860/16G/1TB SSD/RTX5060/原廠機殼/650W電供",
        "price": 35900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 165,
+       "id": 163,
        "name": "酷！PC【亞瑟】R7 7700/B650/16G/1TB SSD/RTX5060/原廠機殼/650W電供",
        "price": 38900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 166,
+       "id": 164,
        "name": "[直播VIP]酷！PC【直播君主】R7 9800X3D/B850/32G/1TB/RTX5070TI/原廠機殼/850W白金電供",
        "price": 93900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 169,
+       "id": 167,
        "name": "酷！PC【山獸神】Ultra 5 250K/B860/16G/1TB/RTX5060/原廠機殼/650W電供",
        "price": 40900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 170,
+       "id": 168,
        "name": "酷！PC【山獸神】Ultra 5 250K/B860/16G/1TB/RTX5060TI 8G/原廠機殼/650W電供",
        "price": 43900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 171,
+       "id": 169,
        "name": "酷！PC【山獸神】Ultra 5 250K/B860/16G/1TB/RTX5060TI 16G/原廠機殼/650W電供",
        "price": 50900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 172,
+       "id": 170,
        "name": "酷！PC【王蟲】R5/9600X/B650/16G/1TB/RTX5060/原廠機殼/650W電供",
        "price": 39900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 173,
+       "id": 171,
        "name": "酷！PC【王蟲】R5/9600X/B650/16G/1TB/RTX5060TI 8G/原廠機殼/650W電供",
        "price": 42900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 174,
+       "id": 172,
        "name": "酷！PC【王蟲】R5/9600X/B650/16G/1TB/RTX5060TI 16G/原廠機殼/650W電供",
        "price": 49900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 175,
+       "id": 173,
        "name": "酷！PC【午夜DJ】R5 5600X/B550/16G/500G/RTX5060/650W電供",
        "price": 29900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 176,
+       "id": 174,
        "name": "酷！PC【午夜DJ】R5 5600X/B550/16G/500G/RTX5060TI 8G/650W電供",
        "price": 32200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 177,
+       "id": 175,
        "name": "酷！PC【午夜DJ】R5 5600X/B550/16G/500G/RTX5060TI 16G/650W電供",
        "price": 41300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 178,
+       "id": 176,
        "name": "酷！PC【熱情森巴】I5-14400/B760/16G/1TB/RTX5060/原廠機殼/650W電供",
        "price": 35900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 179,
+       "id": 177,
        "name": "酷！PC【熱情森巴】I5-14400/B760/16G/1TB/RTX5060TI 8G/原廠機殼/650W電供",
        "price": 38200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 180,
+       "id": 178,
        "name": "酷！PC【熱情森巴】I5-14400/B760/16G/1TB/RTX5060TI 16G/原廠機殼/650W電供",
        "price": 47300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 181,
+       "id": 179,
        "name": "酷！PC【派對探戈】R5 7500F/B650/16G/1TB/RTX5060/原廠機殼/650W電供",
        "price": 33900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 182,
+       "id": 180,
        "name": "酷！PC【派對探戈】R5 7500F/B650/16G/1TB/RTX5060TI 8G/原廠機殼/650W電供",
        "price": 36200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 183,
+       "id": 181,
        "name": "酷！PC【派對探戈】R5 7500F/B650/16G/1TB/RTX5060TI 16G/原廠機殼/650W電供",
        "price": 45300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 184,
+       "id": 182,
        "name": "酷！PC【情深曼巴】R7 7800X3D/B850/16G/1TB/RTX5060/750W電供",
        "price": 43900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 185,
+       "id": 183,
        "name": "酷！PC【情深曼巴】R7 7800X3D/B850/16G/1TB/RTX5060TI 8G/750W電供",
        "price": 46200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 186,
+       "id": 184,
        "name": "酷！PC【情深曼巴】R7 7800X3D/B850/16G/1TB/RTX5060TI 16G/750W電供",
        "price": 55300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 187,
+       "id": 185,
        "name": "酷！PC【暴風拉丁】U5 250K/B860/16G/1TB/RTX5060/750W電供",
        "price": 42900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 188,
+       "id": 186,
        "name": "酷！PC【暴風拉丁】U5 250K/B860/16G/1TB/RTX5060TI 8G/750W電供",
        "price": 45200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 189,
+       "id": 187,
        "name": "酷！PC【暴風拉丁】U5 250K/B860/16G/1TB/RTX5060TI 16G/750W電供",
        "price": 54300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 190,
+       "id": 188,
        "name": "酷！PC【狂野恰恰】U7 270K/Z890/32G/1TB/RTX5060/原廠機殼/850W電供",
        "price": 57900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 191,
+       "id": 189,
        "name": "酷！PC【狂野恰恰】U7 270K/Z890/32G/1TB/RTX5060TI 8G/原廠機殼/850W電供",
        "price": 60200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 192,
+       "id": 190,
        "name": "酷！PC【狂野恰恰】U7 270K/Z890/32G/1TB/RTX5060TI 16G/原廠機殼/850W電供",
        "price": 69300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 193,
+       "id": 191,
        "name": "酷！PC【狂野恰恰】U7 270K/Z890/32G/1TB/RTX5070/原廠機殼/850W電供",
        "price": 72300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 194,
+       "id": 192,
        "name": "酷！PC【狂野恰恰】U7 270K/Z890/32G/1TB/RTX5070TI/原廠機殼/850W電供",
        "price": 88300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 195,
+       "id": 193,
        "name": "酷！PC【至尊街舞】R7 9800X3D/X870/32G/1TB/RTX5060/原廠機殼/850W電供",
        "price": 60900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 196,
+       "id": 194,
        "name": "酷！PC【至尊街舞】R7 9800X3D/X870/32G/1TB/RTX5060TI 8G/原廠機殼/850W電供",
        "price": 63200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 197,
+       "id": 195,
        "name": "酷！PC【至尊街舞】R7 9800X3D/X870/32G/1TB/RTX5060TI 16G/原廠機殼/850W電供",
        "price": 72300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 198,
+       "id": 196,
        "name": "酷！PC【至尊街舞】R7 9800X3D/X870/32G/1TB/RTX5070/原廠機殼/850W電供",
        "price": 75300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 199,
+       "id": 197,
        "name": "酷！PC【至尊街舞】R7 9800X3D/X870/32G/1TB/RTX5070TI/原廠機殼/850W電供",
        "price": 91300,
        "list_price": null,
@@ -11750,13 +11741,6 @@
       },
       {
        "id": 137,
-       "name": "｛金士頓 KC3000 2TB｝/Gen4 PCIe 4.0/讀7000/寫7000/TLC【五年保】",
-       "price": 11000,
-       "list_price": null,
-       "flags": []
-      },
-      {
-       "id": 138,
        "name": "｛金士頓 KC3000 4TB｝/Gen4 PCIe 4.0/讀7000/寫7000/TLC【五年保】",
        "price": 21000,
        "list_price": 21600,
@@ -11766,35 +11750,35 @@
        ]
       },
       {
-       "id": 139,
+       "id": 138,
        "name": "美光 Micron｛E100 2TB｝/Gen4 PCIe 4.0/讀5000/寫4500/QLC【五年保】",
        "price": 8190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 140,
+       "id": 139,
        "name": "美光 Micron Crucial｛T500 1TB｝含散熱片/Gen4/讀7300/寫6800/3D TLC【五年保】",
        "price": 7229,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 141,
+       "id": 140,
        "name": "美光 Micron Crucial｛T500 4TB｝含散熱片/Gen4/讀7000/寫6900/3D TLC【五年保】",
        "price": 20400,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 142,
+       "id": 141,
        "name": "美光 Micron Crucial｛P310 2TB｝/Gen4 PCIe 4.0/讀7100/寫6000/3D QLC【五年保】",
        "price": 8250,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 143,
+       "id": 142,
        "name": "美光 Micron Crucial｛P310 4TB｝/Gen4 PCIe 4.0/讀7100/寫6000/3D QLC【五年保】",
        "price": 14900,
        "list_price": 15800,
@@ -11804,42 +11788,42 @@
        ]
       },
       {
-       "id": 144,
+       "id": 143,
        "name": "美光 Micron Crucial｛P310 2TB｝含散熱片/Gen4/讀7100/寫6000/3D QLC【五年保】",
        "price": 8550,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 145,
+       "id": 144,
        "name": "美光 Micron Crucial｛P310 4TB｝含散熱片/Gen4/讀7100/寫6000/3D QLC【五年保】",
        "price": 15800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 146,
+       "id": 145,
        "name": "三星 Samsung｛990 EVO Plus 1TB｝/PCIe 4.0 x4/讀7150/寫6300/TLC【五年保】",
        "price": 6666,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 147,
+       "id": 146,
        "name": "三星 Samsung｛990 EVO Plus 2TB｝/PCIe 4.0 x4/讀7250/寫6300/TLC【五年保】",
        "price": 11200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 148,
+       "id": 147,
        "name": "三星 Samsung｛990 EVO Plus 4TB｝/PCIe 4.0 x4/讀7250/寫6300/TLC【五年保】",
        "price": 20999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 149,
+       "id": 148,
        "name": "三星 Samsung｛990 PRO 1TB｝/Gen4 PCIe 4.0/讀7450/寫6900/TLC【五年保】",
        "price": 8300,
        "list_price": null,
@@ -11848,35 +11832,35 @@
        ]
       },
       {
-       "id": 150,
+       "id": 149,
        "name": "三星 Samsung｛990 PRO 2TB｝/Gen4 PCIe 4.0/讀7450/寫6900/TLC【五年保】",
        "price": 16000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 151,
+       "id": 150,
        "name": "三星 Samsung｛990 PRO 4TB｝/Gen4 PCIe 4.0/讀7450/寫6900/TLC【五年保】",
        "price": 28800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 152,
+       "id": 151,
        "name": "三星 Samsung｛990 PRO 1TB｝含散熱片/Gen4/讀7450/寫6900/TLC【五年保】",
        "price": 8888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 153,
+       "id": 152,
        "name": "三星 Samsung｛990 PRO 2TB｝含散熱片/Gen4/讀7450/寫6900/TLC【五年保】",
        "price": 16800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 154,
+       "id": 153,
        "name": "三星 Samsung｛990 PRO 4TB｝含散熱片/Gen4/讀7450/寫6900/TLC【五年保】",
        "price": 22800,
        "list_price": null,
@@ -11888,7 +11872,7 @@
      "label": "M.2 PCIe 3.0 (Gen3) SSD固態硬碟",
      "items": [
       {
-       "id": 156,
+       "id": 155,
        "name": "威剛｛ADATA LEGEND 710 512G｝/Gen3/讀2400/寫1000/QLC/贈散熱片【三年保】",
        "price": 2999,
        "list_price": null,
@@ -11897,7 +11881,7 @@
        ]
       },
       {
-       "id": 157,
+       "id": 156,
        "name": "Biwin 佰維｛NV3500 512G｝(石墨烯散熱片/Gen3/讀3500/寫2500/TLC【五年保】",
        "price": 2699,
        "list_price": null,
@@ -11906,7 +11890,7 @@
        ]
       },
       {
-       "id": 158,
+       "id": 157,
        "name": "Biwin 佰維｛NV3500 1TB｝(石墨烯散熱片/Gen3/讀3500/寫2500/TLC【五年保】",
        "price": 4699,
        "list_price": null,
@@ -11918,35 +11902,35 @@
      "label": "M.2 2230 PCIe 4.0 (Gen4) SSD固態硬碟",
      "items": [
       {
-       "id": 160,
+       "id": 159,
        "name": "｛金士頓 NV3SM 500G｝/Cen4 PCIe 4.0/ 讀5000/寫3000【五年保】/ M.2 2230",
        "price": 4500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 161,
+       "id": 160,
        "name": "｛金士頓 NV3SM 1TB｝/Cen4 PCIe 4.0/ 讀:6000/寫:4000【五年保】/ M.2 2230",
        "price": 6888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 162,
+       "id": 161,
        "name": "｛金士頓 NV3SM 2TB｝/Cen4 PCIe 4.0/ 讀6000/寫:5000【五年保】/ M.2 2230",
        "price": 9999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 163,
+       "id": 162,
        "name": "｛海盜船 Corsair MP600 MINI 1TB｝Gen4/讀7000/寫6200【五年保】/ M.2 2230",
        "price": 7990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 164,
+       "id": 163,
        "name": "｛海盜船 Corsair MP600 MINI 2TB｝Gen4/讀7000/寫6200【五年保】/ M.2 2230",
        "price": 13990,
        "list_price": null,
@@ -11958,7 +11942,7 @@
      "label": "M.2 2242 PCIe 4.0 (Gen4) SSD固態硬碟",
      "items": [
       {
-       "id": 166,
+       "id": 165,
        "name": "｛海盜船 Corsair MP600 MICRO 1TB｝Gen4/讀7000/寫6200【五年保】/ M.2 2242",
        "price": 9990,
        "list_price": null,
