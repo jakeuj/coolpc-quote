@@ -1,6 +1,6 @@
 {
  "source": "evaluate.php",
- "quote_date": "2026/12/5 16:16",
+ "quote_date": "2026/12/5 20:31",
  "categories": [
   {
    "id": 1,
@@ -3781,15 +3781,6 @@
        "price": 65900,
        "list_price": null,
        "flags": []
-      },
-      {
-       "id": 377,
-       "name": "技嘉 AERO X16 Ryzen AI 9 HX 370/RTX5070/32G/1T/16吋 幻月白｛2WHA3TWC64DH｝",
-       "price": 69900,
-       "list_price": null,
-       "flags": [
-        "熱賣"
-       ]
       }
      ]
     },
@@ -3797,7 +3788,7 @@
      "label": "16吋 技嘉 GIGABYTE EAGLE",
      "items": [
       {
-       "id": 379,
+       "id": 378,
        "name": "【技嘉筆電限定 / 僅限1:1搭購】創見JetRam 16GB DDR5-5600 NB",
        "price": 6999,
        "list_price": null,
@@ -3806,7 +3797,7 @@
        ]
       },
       {
-       "id": 380,
+       "id": 379,
        "name": "【技嘉筆電限定 / 僅限1:1搭購】金士頓 NV3 1TB (SNV3S/1000G)",
        "price": 4599,
        "list_price": null,
@@ -3815,7 +3806,7 @@
        ]
       },
       {
-       "id": 381,
+       "id": 380,
        "name": "技嘉 EAGLE R5-7533HS/RTX4050/16G/512G/16吋 灰｛9MJR2TWF93SH｝▼下殺到 1/3 23:59",
        "price": 33999,
        "list_price": 37900,
@@ -3830,7 +3821,7 @@
      "label": "16吋 技嘉 GIGABYTE GAMING A16",
      "items": [
       {
-       "id": 383,
+       "id": 382,
        "name": "【技嘉筆電限定 / 僅限1:1搭購】創見JetRam 16GB DDR5-5600 NB",
        "price": 6999,
        "list_price": null,
@@ -3839,7 +3830,7 @@
        ]
       },
       {
-       "id": 384,
+       "id": 383,
        "name": "【技嘉筆電限定 / 僅限1:1搭購】金士頓 NV3 1TB (SNV3S/1000G)",
        "price": 4599,
        "list_price": null,
@@ -3848,7 +3839,7 @@
        ]
       },
       {
-       "id": 385,
+       "id": 384,
        "name": "技嘉 GAMING A16 i5-13420H/RTX5060/16G/512G/16吋 黑｛CVHH3TW893SH｝▼下殺到 1/3 23:59",
        "price": 38999,
        "list_price": 42900,
@@ -3859,21 +3850,21 @@
        ]
       },
       {
-       "id": 386,
+       "id": 385,
        "name": "技嘉 GAMING A16 i7-13620H/RTX5070/16G/512G/16吋 黑｛CWHI3TW893SH｝",
        "price": 51900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 387,
+       "id": 386,
        "name": "技嘉 GAMING A16 Ryzen 7 260/RTX5060/16G/512G/16吋 黑｛3VHK3TW893SH｝",
        "price": 48900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 388,
+       "id": 387,
        "name": "【稀有1T版】技嘉 GAMING A16 Ryzen 7 170/RTX5060/16G/1T/16吋 黑｛5VHP3TW894SH｝",
        "price": 45900,
        "list_price": null,
@@ -3887,7 +3878,7 @@
      "label": "16 吋 技嘉 AORUS MASTER 16",
      "items": [
       {
-       "id": 390,
+       "id": 389,
        "name": "【技嘉筆電限定 / 僅限1:1搭購】創見JetRam 16GB DDR5-5600 NB",
        "price": 6999,
        "list_price": null,
@@ -3896,7 +3887,7 @@
        ]
       },
       {
-       "id": 391,
+       "id": 390,
        "name": "【技嘉筆電限定 / 僅限1:1搭購】金士頓 NV3 1TB (SNV3S/1000G)",
        "price": 4599,
        "list_price": null,
@@ -3905,21 +3896,21 @@
        ]
       },
       {
-       "id": 392,
+       "id": 391,
        "name": "技嘉 AORUS MASTER 16 R9-8940HX/RTX5070Ti/16G/1T/16吋OLED 黑｛8XJJ4TWE94SH｝",
        "price": 78900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 393,
+       "id": 392,
        "name": "技嘉 AORUS MASTER 16 R9-9955HX3D/RTX5080/32G/1T/16吋OLED 黑｛6YJM5TWE64SH｝",
        "price": 119900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 394,
+       "id": 393,
        "name": "技嘉 AORUS MASTER 16 R9-9955HX3D/RTX5090/32G/1T/16吋OLED 黑｛6ZJM6TWE64SH｝",
        "price": 152900,
        "list_price": null,
@@ -3935,7 +3926,7 @@
      "label": "13吋 微星 - 輕薄商務系列 Prestige",
      "items": [
       {
-       "id": 400,
+       "id": 399,
        "name": "微星 Prestige 13 Ultra 7-355/32G/1T/13吋/WIN11 PRO 灰｛A3MG-049TW｝極致輕890g",
        "price": 59900,
        "list_price": null,
@@ -3947,14 +3938,14 @@
      "label": "14吋 微星 - 商務系列 Modern S / Prestige / Commercial / Venture",
      "items": [
       {
-       "id": 402,
+       "id": 401,
        "name": "微星 Commercial 14 C5-120U/16G/512G/14吋/WIN11 Pro 灰｛B1MXG-1005TW ｝",
        "price": 33900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 403,
+       "id": 402,
        "name": "微星 Commercial 14 C7-150U/16G/512G/14吋/WIN11 Pro 灰｛B1MXG-1004TW｝",
        "price": 35793,
        "list_price": 36900,
@@ -3964,7 +3955,7 @@
        ]
       },
       {
-       "id": 404,
+       "id": 403,
        "name": "微星 Modern 14S Core 5-320/16G/512G/14吋 銀｛G3MG-018TW｝",
        "price": 33853,
        "list_price": 34900,
@@ -3974,21 +3965,21 @@
        ]
       },
       {
-       "id": 405,
+       "id": 404,
        "name": "微星 Modern 14S AI+ Ultra 5-322/16G/512G/14吋 銀｛G3MG-026TW｝",
        "price": 34900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 406,
+       "id": 405,
        "name": "微星 Prestige 14 Flip AI+ Ultra X7-358H/32G/1T/14吋/WIN11 Pro 黑｛D3MTG-033TW｝",
        "price": 74900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 407,
+       "id": 406,
        "name": "微星 Prestige 14 Flip AI+ Ultra X9-378H/32G/1T/14吋/WIN11 Pro 梵谷特仕版｛The Starry Night-422TWY｝",
        "price": 74900,
        "list_price": null,
@@ -4000,7 +3991,7 @@
      "label": "15吋 微星 - 輕薄商務系列 Modern / Venture Pro",
      "items": [
       {
-       "id": 409,
+       "id": 408,
        "name": "微星 Modern 15 Core 7-150U/16G/1T/15.6吋 灰｛F1MXG-1023TW｝▼下殺到 1/3 23:59",
        "price": 36999,
        "list_price": null,
@@ -4009,7 +4000,7 @@
        ]
       },
       {
-       "id": 410,
+       "id": 409,
        "name": "微星 VenturePro 15 Core 7-240H/16G/512G/RTX5050/15.6吋/WIN11 Pro 灰｛A2RWEG-1246TW｝",
        "price": 52900,
        "list_price": null,
@@ -4021,14 +4012,14 @@
      "label": "16吋 微星 - 輕薄商務系列 Prestige / Modern S",
      "items": [
       {
-       "id": 412,
+       "id": 411,
        "name": "微星 Modern 16S Core 5-320/16G/512G/16吋 灰黑｛G3MG-031TW｝",
        "price": 34900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 413,
+       "id": 412,
        "name": "微星 Modern 16S AI+ Ultra 7-355/16G/1T/16吋 灰｛G3MG-030TW｝",
        "price": 46900,
        "list_price": null,
@@ -4037,7 +4028,7 @@
        ]
       },
       {
-       "id": 414,
+       "id": 413,
        "name": "微星 Prestige 16 AI+ Ultra X7-358H/32G/1T/16吋 金｛C3MG-233TW｝",
        "price": 64999,
        "list_price": 69900,
@@ -4047,7 +4038,7 @@
        ]
       },
       {
-       "id": 415,
+       "id": 414,
        "name": "微星 Prestige N16 Flip AI+ Spark N1X(6144)/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
        "price": 269900,
        "list_price": null,
@@ -4059,14 +4050,14 @@
      "label": "15吋 微星 - 炫彩戰鬥系列 Katana / Cyborg MAX",
      "items": [
       {
-       "id": 417,
+       "id": 416,
        "name": "微星 Katana 15 i7-14650HX/RTX5060/16G/1T/15.6吋 黑｛B14WFK-1071TW｝",
        "price": 54900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 418,
+       "id": 417,
        "name": "微星 Katana 15 i7-14650HX/RTX5070/16G/1T/15.6吋 黑｛B14WGK-1070TW｝",
        "price": 58685,
        "list_price": 59900,
@@ -4076,21 +4067,21 @@
        ]
       },
       {
-       "id": 419,
+       "id": 418,
        "name": "微星 Katana 15 HX i7-14650HX/RTX5060/16G/512G/15.6吋 黑｛C14WFOK-047TW｝",
        "price": 56869,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 420,
+       "id": 419,
        "name": "微星 Cyborg 15 i5-13420H/RTX4050/8G/512G/15.6吋 黑｛A13VE-2475TW｝(全黑機身)",
        "price": 32900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 421,
+       "id": 420,
        "name": "微星 Cyborg 15 i5-13420H/RTX5050/8G/512G/15.6吋 黑｛C13WEO-264TW｝▼下殺到 1/3 23:59",
        "price": 39900,
        "list_price": null,
@@ -4099,21 +4090,21 @@
        ]
       },
       {
-       "id": 422,
+       "id": 421,
        "name": "微星 Cyborg 15 i5-13420H/RTX5050/8G/512G/15.6吋 黑｛C13WE-200TW｝",
        "price": 39900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 423,
+       "id": 422,
        "name": "微星 Cyborg 15 i5-13420H/RTX5050/16G/512G/15.6吋 玩具總動員｛C13WE-423TW｝",
        "price": 59900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 424,
+       "id": 423,
        "name": "微星 Cyborg 15 i7-13620H/RTX5060/8G/512G/15.6吋 黑｛C13WFO-288TW｝▼下殺到 1/3 23:59",
        "price": 42900,
        "list_price": null,
@@ -4122,7 +4113,7 @@
        ]
       },
       {
-       "id": 425,
+       "id": 424,
        "name": "微星 Cyborg 15 MAX i7-13620H/RTX5050/16G/512G/15.6吋 灰｛C13WE-054TW｝▼下殺到 1/3 23:59",
        "price": 46999,
        "list_price": 49900,
@@ -4132,7 +4123,7 @@
        ]
       },
       {
-       "id": 426,
+       "id": 425,
        "name": "微星 Cyborg 15 MAX Core 7-240H/RTX5070/16G/512G/15.6吋 灰｛C2WG-006TW｝",
        "price": 61900,
        "list_price": null,
@@ -4146,7 +4137,7 @@
      "label": "16吋 微星 - 極致龍魂系列 Pulse / Crosshair MAX / Stealth / Raider MAX",
      "items": [
       {
-       "id": 428,
+       "id": 427,
        "name": "微星 Crosshair A16 HX R9-8940HX/RTX5060/16G/1T/16吋 黑｛E8WFK-015TW｝",
        "price": 53900,
        "list_price": null,
@@ -4155,7 +4146,7 @@
        ]
       },
       {
-       "id": 429,
+       "id": 428,
        "name": "微星 Crosshair A16 HX R9-8940HX/RTX5070/16G/1T/16吋｛E8WGK-017TW｝",
        "price": 62900,
        "list_price": null,
@@ -4164,14 +4155,14 @@
        ]
       },
       {
-       "id": 430,
+       "id": 429,
        "name": "微星 Crosshair A16 HX MLG R9-8940HX/RTX5070/16G/1T/16吋 魔龍姬｛E8WGK-092TWY｝",
        "price": 79900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 431,
+       "id": 430,
        "name": "微星 Crosshair 16 HX i7-14650HX/RTX5060/16G/1T/16吋 黑｛E14WFK-013TW｝",
        "price": 58103,
        "list_price": 59900,
@@ -4181,21 +4172,21 @@
        ]
       },
       {
-       "id": 432,
+       "id": 431,
        "name": "微星 Crosshair 16 HX i9-14900HX/RTX5060/16G/1T/16吋 黑｛E14WFK-014TW｝",
        "price": 62900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 433,
+       "id": 432,
        "name": "微星 Crosshair 16 HX i7-14650HX/RTX5070/16G/1T/16吋 黑｛E14WGK-002TW｝",
        "price": 64999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 434,
+       "id": 433,
        "name": "微星 Crosshair 16 MAX HX Ultra 9-290HX+/RTX5060/16G/512G/16吋 黑｛E2WFK-024TW｝",
        "price": 62900,
        "list_price": null,
@@ -4204,21 +4195,21 @@
        ]
       },
       {
-       "id": 435,
+       "id": 434,
        "name": "微星 Crosshair 16 MAX HX Ultra 9-290HX+/RTX5070/16G/1T/16吋 黑｛E2WGXK-016TW｝",
        "price": 84900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 436,
+       "id": 435,
        "name": "微星 Stealth 16 AI+ Ultra 9-386H/RTX5060/16G/1T/16吋 黑｛B3WF-005TW｝",
        "price": 89900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 437,
+       "id": 436,
        "name": "微星 Stealth 16 AI+ Ultra 9-386H/RTX5080/32G/1T/16吋 黑｛B3WI-006TW｝",
        "price": 129900,
        "list_price": null,
@@ -4227,14 +4218,14 @@
        ]
       },
       {
-       "id": 438,
+       "id": 437,
        "name": "微星 Raider 16 Ultra 9-275HX/RTX5080/16G/1T/16吋 黑｛B2WI-025TW｝",
        "price": 119000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 439,
+       "id": 438,
        "name": "微星 Raider 16 MAX Ultra 9-290HX+/RTX5080/32G/2T/16吋 黑｛B2WI-028TW｝",
        "price": 144900,
        "list_price": null,
@@ -4248,7 +4239,7 @@
      "label": "17 吋 微星 - 巔峰效能系列 Katana / Cyborg / Crosshair",
      "items": [
       {
-       "id": 441,
+       "id": 440,
        "name": "微星 Cyborg 17 i7-13620H/RTX5050/16G/512G/17.3吋 黑｛B13WEKG-412TW｝",
        "price": 41999,
        "list_price": 43900,
@@ -4258,7 +4249,7 @@
        ]
       },
       {
-       "id": 442,
+       "id": 441,
        "name": "微星 Cyborg 17 i7-13620H/RTX5060/16G/512G/17.3吋 黑｛B13WFKG-411TW｝▼下殺到 1/3 23:59",
        "price": 39999,
        "list_price": 46900,
@@ -4268,14 +4259,14 @@
        ]
       },
       {
-       "id": 443,
+       "id": 442,
        "name": "微星 Cyborg 17 Core 7-240H/RTX5050/16G/512G/17.3吋 黑｛B2RWEKG-425TW｝",
        "price": 41999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 444,
+       "id": 443,
        "name": "微星 Crosshair 17 HX AI Ultra 7-255HX/RTX5060/16G/1T/17.3吋 黑｛D2XWFKG-010TW｝",
        "price": 62953,
        "list_price": null,
@@ -4287,21 +4278,21 @@
      "label": "18 吋 微星 - 極致炫彩系列 Vector/Crosshair/Stealth/Raider/Titan 電競霸主",
      "items": [
       {
-       "id": 446,
+       "id": 445,
        "name": "微星 Crosshair 18 HX AI Ultra 9-275HX/RTX5060/16G/1T/18吋 黑｛A2XWFKG-058TW｝",
        "price": 64900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 447,
+       "id": 446,
        "name": "微星 Crosshair 18 HX AI Ultra 9-275HX/RTX5070/32G/1T/18吋 黑｛A2XWGXKG-085TW｝",
        "price": 89900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 448,
+       "id": 447,
        "name": "微星 Titan 18 HX Ultra 9-290HX+/RTX5090/64G/2T/18吋 黑｛A2WJ-1041TW｝",
        "price": 199900,
        "list_price": null,
@@ -4310,7 +4301,7 @@
        ]
       },
       {
-       "id": 449,
+       "id": 448,
        "name": "微星 Titan 18 HX Ultra 9-290HX+/RTX5090/96G/4T/18吋 天龍座｛A2WJ-1215TW｝",
        "price": 229900,
        "list_price": null,
@@ -4326,14 +4317,14 @@
      "label": "16 吋 LG Gram Pro 最新的處理器，領航著速度的先驅",
      "items": [
       {
-       "id": 452,
+       "id": 451,
        "name": "LG Gram Pro Ultra 7-355/32G/1T/16吋 純淨白｛16Z90U-G.AU87C2｝",
        "price": 100278,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 453,
+       "id": 452,
        "name": "LG Gram Pro Ultra X7-358H/32G/1T/16吋 極光白｛16Z90U-K.AUB7C2｝",
        "price": 110288,
        "list_price": 110389,
@@ -4343,7 +4334,7 @@
        ]
       },
       {
-       "id": 454,
+       "id": 453,
        "name": "LG Gram Pro Ultra X7-358H/32G/1T/16吋 星曜黑｛16Z90U-K.AUB8C2｝",
        "price": 109678,
        "list_price": null,
@@ -4355,7 +4346,7 @@
      "label": "17 吋 LG Gram 高科技奈米碳鎂通過美國軍規測試",
      "items": [
       {
-       "id": 456,
+       "id": 455,
        "name": "LG Gram Pro Ultra 7-355/32G/1T/17吋 曜石黑｛17Z90U-G.AU88C2｝",
        "price": 106500,
        "list_price": null,
@@ -4371,7 +4362,7 @@
      "label": "14 吋 HP OmniBook 3",
      "items": [
       {
-       "id": 461,
+       "id": 460,
        "name": "HP OmniBook 3 U5-325/16G/512G/14吋 冰川銀｛14-hs0018TU｝",
        "price": 39900,
        "list_price": null,
@@ -4383,7 +4374,7 @@
      "label": "16 吋 HP OmniBook 3",
      "items": [
       {
-       "id": 464,
+       "id": 463,
        "name": "HP OmniBook 3 C5-120U/16G/512G/16吋 冰川銀｛16-bu0029TU｝",
        "price": 34900,
        "list_price": null,
@@ -4395,7 +4386,7 @@
      "label": "17 吋 HP OmniBook 3",
      "items": [
       {
-       "id": 467,
+       "id": 466,
        "name": "HP OmniBook 3 AI C5-315/16G/512G/17吋 冰川銀｛17-dg0005TU｝",
        "price": 31900,
        "list_price": 36900,
@@ -4410,7 +4401,7 @@
      "label": "14 吋 HP OmniBook 5 Flip 翻轉觸控筆電",
      "items": [
       {
-       "id": 470,
+       "id": 469,
        "name": "HP OmniBook 5 Flip C5-120U/16G/512G/14吋/翻轉觸控 閨蜜粉｛14-fp0043TU｝",
        "price": 32900,
        "list_price": null,
@@ -4419,7 +4410,7 @@
        ]
       },
       {
-       "id": 471,
+       "id": 470,
        "name": "HP OmniBook 5 Flip C5-120U/16G/512G/14吋/翻轉觸控 冰川銀｛14-fp0044TU｝",
        "price": 32900,
        "list_price": null,
@@ -4428,7 +4419,7 @@
        ]
       },
       {
-       "id": 472,
+       "id": 471,
        "name": "HP OmniBook 5 Flip U5-322/16G/512G/14吋/翻轉觸控 閨蜜粉｛14-km0047TU｝",
        "price": 39999,
        "list_price": null,
@@ -4440,7 +4431,7 @@
      "label": "14 吋 HP OmniBook X FlipNGAI 翻轉觸控系列",
      "items": [
       {
-       "id": 475,
+       "id": 474,
        "name": "HP OmniBook X FlipNGAI U5-325/16G/1T/14吋/翻轉觸控 職人灰｛14-kb0077TU｝",
        "price": 54900,
        "list_price": null,
@@ -4452,7 +4443,7 @@
      "label": "14 吋 HP OmniBook UltraNGAI 觸控系列",
      "items": [
       {
-       "id": 478,
+       "id": 477,
        "name": "HP OmniBook Ultra AI U7-356H/32G/1T/14吋/觸控螢幕 流星金｛14-kd0024TU｝",
        "price": 74900,
        "list_price": null,
@@ -4464,14 +4455,14 @@
      "label": "15吋 HP HyperX OMEN 潮競系列 /Victus 光影系列",
      "items": [
       {
-       "id": 480,
+       "id": 479,
        "name": "HP Victus Gaming i5-14450HX/RTX3050/16G/512G/15.6吋 黑｛15-fa2312TX｝",
        "price": 37999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 481,
+       "id": 480,
        "name": "HP HyperX OMEN i7-14650HX/RTX5060/16G/1T/15.3吋 究極黑｛15-ga0008TX｝",
        "price": 61111,
        "list_price": 61888,
@@ -4481,7 +4472,7 @@
        ]
       },
       {
-       "id": 482,
+       "id": 481,
        "name": "HP HyperX OMEN i7-14650HX/RTX5060/16G/1T/15.3吋 究極黑｛15-ga0006TX｝",
        "price": 69900,
        "list_price": 72900,
@@ -4491,7 +4482,7 @@
        ]
       },
       {
-       "id": 484,
+       "id": 483,
        "name": "HP HyperX OMEN U9-386H/RTX5070/16G/1T/15.3吋 究極黑｛15-ga0166TX｝",
        "price": 79900,
        "list_price": null,
@@ -4503,14 +4494,14 @@
      "label": "16吋 HP HyperX OMEN 潮競系列",
      "items": [
       {
-       "id": 487,
+       "id": 486,
        "name": "HP HyperX OMEN Ryzen AI 7 450/RTX5070/16G/1T/16吋 究極黑｛16-ap1051AX｝",
        "price": 79900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 489,
+       "id": 488,
        "name": "HP HyperX OMEN i9-14900HX/RTX5070/16G/1T/16吋 究極黑｛16-am2090TX｝",
        "price": 79900,
        "list_price": 83900,
@@ -4529,14 +4520,14 @@
      "label": "14 吋 HP惠普 ZBook Firefly 14 系列〈創意行動達人〉",
      "items": [
       {
-       "id": 494,
+       "id": 493,
        "name": "HP ZBook Firefly G11A /R7-PRO 8840HS/8G/512G/14吋 灰｛A8NM6PT｝",
        "price": 35900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 495,
+       "id": 494,
        "name": "【升級延保加價購】HP ZBook Firefly G11A 升級3年保",
        "price": 36899,
        "list_price": null,
@@ -4548,7 +4539,7 @@
      "label": "16 吋 HP惠普 ZBook 8 G1i/G1a 14 系列",
      "items": [
       {
-       "id": 498,
+       "id": 497,
        "name": "HP ZBook 8 G1i 16 特仕版 /Ultra 7-255U/16G+16G/512G/16吋 灰｛BR7K6PT｝~限量再送延保",
        "price": 57900,
        "list_price": null,
@@ -4560,7 +4551,7 @@
      "label": "筆電周邊",
      "items": [
       {
-       "id": 501,
+       "id": 500,
        "name": "3C Pig 第二顆硬碟托架轉接盒+ USB 筆電光碟機(12.7mm)外接盒",
        "price": 390,
        "list_price": null,
@@ -4572,119 +4563,119 @@
      "label": "快速充電器",
      "items": [
       {
-       "id": 503,
+       "id": 502,
        "name": "｛ASUS ROG AC140-01｝140W GaN四孔充電器 1A3C + C to C 充電線",
        "price": 3390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 504,
+       "id": 503,
        "name": "Acer 原廠 140W 氮化鎵USB電源充電器/白色 (COT-966)",
        "price": 2190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 505,
+       "id": 504,
        "name": "台達 45W 筆電變壓器(ADP-45VD BB) / 基本5種筆電接頭 / 一年換新(保固)",
        "price": 299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 506,
+       "id": 505,
        "name": "｛台達 Innergie C6 Duo 63W 萬用充電器｝USB-C*2 / 摺疊版 / PD3.0 / QC3.0 / QC4.0",
        "price": 990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 509,
+       "id": 508,
        "name": "｛Gigastone 33W PD-6330W+CC-7600W｝雙孔充電器 USB(1A1C) + C-C 60W快充線",
        "price": 599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 510,
+       "id": 509,
        "name": "｛Gigastone PD-7451B｝45W GaN三孔充電器 USB(1A2C) / PD3.0 / QC4+ (黑)",
        "price": 549,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 511,
+       "id": 510,
        "name": "｛Gigastone PD-7657B｝65W GaN三孔充電器 USB(1A2C) / PD3.0 / QC4+ (黑)",
        "price": 699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 512,
+       "id": 511,
        "name": "｛Gigastone PD-7650W｝65W GaN三孔充電器 USB(1A2C) / PD3.0 / QC3.0 (白)",
        "price": 899,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 513,
+       "id": 512,
        "name": "【組合優惠】｛Gigastone PD-7650W｝65W GaN三孔充電器 +｛Gigastone CC-8800W｝",
        "price": 1398,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 514,
+       "id": 513,
        "name": "｛Gigastone PD-7100B+CC-7800B｝100W GaN四孔充電器 1A3C / 含C-C 100W快充線",
        "price": 999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 515,
+       "id": 514,
        "name": "｛Gigastone PD-130B+CC-100B｝130W GaN四孔充電器 1A3C / 含C-C 100W快充線",
        "price": 1699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 516,
+       "id": 515,
        "name": "｛Gigastone PD-140B+CC-8801B｝140W GaN四孔充電器 1A3C / 含C-C 240W快充線",
        "price": 2499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 517,
+       "id": 516,
        "name": "｛Gigastone WP-9330G｝23W 三合一摺疊式磁吸無線充電座",
        "price": 1299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 518,
+       "id": 517,
        "name": "【組合優惠】｛Gigastone WP-9330G｝+｛Gigastone PD-7451B｝45W GaN三孔充電器",
        "price": 1299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 519,
+       "id": 518,
        "name": "【兩件優惠】｛Gigastone WP-9330G｝23W 三合一摺疊式磁吸無線充電座【兩件】",
        "price": 2598,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 520,
+       "id": 519,
        "name": "｛Gigastone WP-9340W｝20W 三合一摺疊式磁吸無線充電座",
        "price": 999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 521,
+       "id": 520,
        "name": "｛3C Pig GaN-65｝65W GaN三孔充電器 USB(1A2C) / 數位顯示 (黑)▼下殺到 12/31 20:00",
        "price": 399,
        "list_price": 599,
@@ -4699,98 +4690,98 @@
      "label": "行動電源",
      "items": [
       {
-       "id": 524,
+       "id": 523,
        "name": "｛威剛 PC100-14BK｝黑 / 最大20W / USB(2A1C) / 三孔【10000mAh】",
        "price": 429,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 525,
+       "id": 524,
        "name": "｛威剛 PBC20-BK｝黑 / 最大15W / USB(2A1C) / 三孔【20000mAh】",
        "price": 599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 526,
+       "id": 525,
        "name": "｛威剛 PR100-BK｝黑 / 最大20W / USB(1A1C) / 雙孔無線【10000mAh】",
        "price": 999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 528,
+       "id": 527,
        "name": "｛Gigastone MP-5000ACB｝黑 / 最大15W / USB(2C) / 手錶【5000mAh】",
        "price": 599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 529,
+       "id": 528,
        "name": "【組合優惠】｛Gigastone MP-5000ACB｝黑 + Gigastone｛PD-6330W+CC-7600W｝",
        "price": 1198,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 530,
+       "id": 529,
        "name": "【兩件優惠】｛Gigastone MP-5000ACB｝【兩件】",
        "price": 1198,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 531,
+       "id": 530,
        "name": "｛Gigastone MP-5000ACM｝奶茶 / 最大15W / USB(2C) / 手錶【5000mAh】",
        "price": 599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 532,
+       "id": 531,
        "name": "【組合優惠】｛Gigastone MP-5000ACM｝奶茶 + Gigastone｛PD-6330W+CC-7600W｝",
        "price": 1198,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 533,
+       "id": 532,
        "name": "【兩件優惠】｛Gigastone MP-5000ACM｝【兩件】",
        "price": 1198,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 534,
+       "id": 533,
        "name": "｛Gigastone PB-7113B｝黑 / 最大20W / USB(2A1C) / 三孔【10000mAh】",
        "price": 399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 535,
+       "id": 534,
        "name": "｛Gigastone QP-10200B｝最大20W / USB(1A1C) / 無線 / 兩用【10000mAh】",
        "price": 659,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 536,
+       "id": 535,
        "name": "【兩件優惠】｛Gigastone QP-10200B｝【兩件】",
        "price": 1259,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 537,
+       "id": 536,
        "name": "｛Gigastone QP-10100W｝最大20W / USB(1A1C) / Lightning輸入 無線雙孔【10000mAh】",
        "price": 399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 538,
+       "id": 537,
        "name": "｛Gigastone PD-7656W｝白 /【5000mAh】行動電源 + 65W 快充頭 + 60W磁吸快充線",
        "price": 1299,
        "list_price": null,
@@ -9925,27 +9916,20 @@
       },
       {
        "id": 91,
-       "name": "海盜船 VENGEANCE 64G(32G*2)DDR5-6400/CL42 黑｛CMK64GX5M2B6400C42｝",
-       "price": 32900,
-       "list_price": null,
-       "flags": []
-      },
-      {
-       "id": 92,
        "name": "海盜船 VENGEANCE 128G(64G*2)DDR5-6000/CL40 黑｛CMK128GX5M2D6000C40｝",
        "price": 88888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 93,
+       "id": 92,
        "name": "海盜船 DOMINATOR TITANIUM 32G(16G*2) D5-6000/CL30 灰RGB｛CMP32GX5M2B6000Z30｝",
        "price": 19200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 94,
+       "id": 93,
        "name": "海盜船 DOMINATOR TITANIUM 32G(16G*2) D5-7200/CL34 黑RGB｛CMP32GX5M2X7200C3｝",
        "price": 21990,
        "list_price": null,
@@ -9954,21 +9938,21 @@
        ]
       },
       {
-       "id": 95,
+       "id": 94,
        "name": "芝奇Flare X5 烈焰槍32GB(雙通16G*2)D5-6000 CL28黑｛F5-6000J2836G16GX2-FX5｝",
        "price": 19500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 96,
+       "id": 95,
        "name": "芝奇Flare X5 烈焰槍32GB(雙通16G*2)D5-6000 CL28白｛F5-6000J2836G16GX2-FX5W｝",
        "price": 19500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 97,
+       "id": 96,
        "name": "芝奇Flare X5烈焰槍 64GB(雙通32G*2)D5-6000/CL30黑｛F5-6000J3040G32GX2-FX5｝",
        "price": 39900,
        "list_price": null,
@@ -9977,7 +9961,7 @@
        ]
       },
       {
-       "id": 98,
+       "id": 97,
        "name": "芝奇Flare X5烈焰槍 64GB(雙通32G*2)D5-6000/CL30白｛F5-6000J3040G32GX2-FX5W｝",
        "price": 39900,
        "list_price": null,
@@ -9986,77 +9970,77 @@
        ]
       },
       {
-       "id": 99,
+       "id": 98,
        "name": "芝奇Flare X5 烈焰槍64GB(雙通32G*2)D5-6000 CL28黑｛F5-6000J2836G32GX2-FX5｝",
        "price": 41500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 100,
+       "id": 99,
        "name": "芝奇Flare X5 烈焰槍96GB(雙通48G*2)D5-6000 CL30黑｛F5-6000J3036F48GX2-FX5｝",
        "price": 59980,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 101,
+       "id": 100,
        "name": "芝奇Flare X5 烈焰槍96GB(雙通48G*2)D5-6000 CL30白｛F5-6000J3036F48GX2-FX5W｝",
        "price": 59980,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 102,
+       "id": 101,
        "name": "芝奇Flare X5 烈焰槍128GB(雙通64G*2)D5-6000 CL34黑｛F5-6000J3444F64GX2-FX5｝",
        "price": 94500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 103,
+       "id": 102,
        "name": "芝奇 Ripjaws S5焰刃32GB(雙通16G*2)D5-6000/CL36黑｛ F5-6000J3636F16GX2-RS5K｝",
        "price": 17500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 104,
+       "id": 103,
        "name": "芝奇 RipjawsM5 RGB焰刃32GB(16G*2)D5-6000/CL36黑｛F5-6000J3636F16GX2-RM5RK｝",
        "price": 19400,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 105,
+       "id": 104,
        "name": "芝奇 烈焰槍RGB 64GB(雙通32G*2)D5-6000/CL36黑｛F5-6000J3636F32GX2-RM5NRK｝",
        "price": 34000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 106,
+       "id": 105,
        "name": "芝奇 烈焰槍RGB 64GB(雙通32G*2)D5-6000/CL36白｛F5-6000J3636F32GX2-RM5NRW｝",
        "price": 34000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 107,
+       "id": 106,
        "name": "芝奇 幻鋒戟RGB 32GB(雙通16G*2) D5-6000/CL30黑｛F5-6000J3040F16GX2-TZ5RK｝",
        "price": 21000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 108,
+       "id": 107,
        "name": "芝奇 幻鋒戟RGB 32GB(雙通16G*2) D5-6400/CL32黑｛F5-6400J3239G16GX2-TZ5RK｝",
        "price": 21500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 109,
+       "id": 108,
        "name": "芝奇 焰鋒戟RGB 32GB(雙通16GB*2) D5-6000/CL30黑｛F5-6000J3038F16GX2-TZ5NR｝",
        "price": 19400,
        "list_price": null,
@@ -10065,42 +10049,42 @@
        ]
       },
       {
-       "id": 110,
+       "id": 109,
        "name": "芝奇 焰鋒戟RGB 64GB(雙通32GB*2)D5-6000/CL30黑｛F5-6000J3040G32GX2-TZ5NR｝",
        "price": 39000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 111,
+       "id": 110,
        "name": "芝奇 焰鋒戟RGB 32GB(雙通16GB*2)D5-6400/CL30黑｛F5-6400J3039G16GX2-TZ5NR｝",
        "price": 19800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 112,
+       "id": 111,
        "name": "芝奇 焰鋒戟RGB 32GB(雙通16GB*2)D5-7200/CL34黑｛F5-7200J3445G16GX2-TZ5NR｝",
        "price": 19800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 113,
+       "id": 112,
        "name": "芝奇 焰鋒戟RGB 128GB(雙通64GB*2)D5-6000/CL34黑｛F5-6000J3444F64GX2-TZ5NR｝",
        "price": 98000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 114,
+       "id": 113,
        "name": "芝奇 皇家戟RGB 48GB(雙通24GB*2)D5-6000 CL28銀｛F5-6000J2836F24GX2-TR5NS｝",
        "price": 38000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 115,
+       "id": 114,
        "name": "芝奇 皇家戟RGB 64GB(雙通32GB*2)D5-6000/CL28銀｛F5-6000J2836G32GX2-TR5NS｝",
        "price": 45800,
        "list_price": null,
@@ -10114,21 +10098,21 @@
      "label": "筆記型記憶體 DDR5",
      "items": [
       {
-       "id": 117,
+       "id": 116,
        "name": "｛UMAX NB 16GB DDR5 4800｝/CL40",
        "price": 7500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 118,
+       "id": 117,
        "name": "｛UMAX NB 32GB DDR5 4800｝/CL40",
        "price": 14500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 119,
+       "id": 118,
        "name": "｛UMAX NB 8GB DDR5 5600｝/CL46",
        "price": 4100,
        "list_price": null,
@@ -10137,7 +10121,7 @@
        ]
       },
       {
-       "id": 120,
+       "id": 119,
        "name": "｛UMAX NB 16GB DDR5 5600｝/CL46",
        "price": 7500,
        "list_price": null,
@@ -10146,7 +10130,7 @@
        ]
       },
       {
-       "id": 121,
+       "id": 120,
        "name": "｛UMAX NB 32GB DDR5 5600｝/CL46",
        "price": 14500,
        "list_price": 14800,
@@ -10156,7 +10140,7 @@
        ]
       },
       {
-       "id": 122,
+       "id": 121,
        "name": "威剛 NB 32GB DDR5-4800/CL40｛AD5S480032G-S｝",
        "price": 14500,
        "list_price": null,
@@ -10165,42 +10149,42 @@
        ]
       },
       {
-       "id": 123,
+       "id": 122,
        "name": "威剛 NB 8GB DDR5-5600/CL46｛AD5S56008G-S｝",
        "price": 4199,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 124,
+       "id": 123,
        "name": "威剛 NB 16GB DDR5-5600/CL46｛AD5S560016G-S｝",
        "price": 7288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 125,
+       "id": 124,
        "name": "威剛 NB 32GB DDR5-5600/CL46｛AD5S560032G-S｝",
        "price": 14999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 126,
+       "id": 125,
        "name": "金士頓 NB 16GB DDR5 5600｛KVR56S46BS8-16｝/CL46",
        "price": 8600,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 127,
+       "id": 126,
        "name": "金士頓 NB 32GB DDR5 5600｛KVR56S46BD8-32｝/CL46",
        "price": 18500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 128,
+       "id": 127,
        "name": "美光｛Micron Crucial NB 64GB DDR5 5600｝/CL46",
        "price": 28888,
        "list_price": null,
@@ -10212,7 +10196,7 @@
      "label": "筆記型記憶體 DDR5 雙通道",
      "items": [
       {
-       "id": 130,
+       "id": 129,
        "name": "美光｛Micron Crucial NB 雙通16G*2 DDR5 5600｝/CL46",
        "price": 15999,
        "list_price": null,
@@ -10224,7 +10208,7 @@
      "label": "桌上型記憶體 DDR4",
      "items": [
       {
-       "id": 132,
+       "id": 131,
        "name": "｛UMAX 8GB DDR4-2666｝(1024*8)CL19",
        "price": 2100,
        "list_price": 2150,
@@ -10234,14 +10218,14 @@
        ]
       },
       {
-       "id": 133,
+       "id": 132,
        "name": "｛UMAX 8GB DDR4-3200｝(1024*8)超頻CL16",
        "price": 2190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 134,
+       "id": 133,
        "name": "｛UMAX 16GB DDR4-2666｝(1024*8)CL19",
        "price": 3590,
        "list_price": 3750,
@@ -10251,7 +10235,7 @@
        ]
       },
       {
-       "id": 135,
+       "id": 134,
        "name": "｛UMAX 16GB DDR4-3200｝(1024*8)超頻CL16",
        "price": 4100,
        "list_price": 4250,
@@ -10261,7 +10245,7 @@
        ]
       },
       {
-       "id": 136,
+       "id": 135,
        "name": "｛UMAX 16GB DDR4-3200｝(2048*8)超頻CL16",
        "price": 4150,
        "list_price": 4250,
@@ -10271,7 +10255,7 @@
        ]
       },
       {
-       "id": 137,
+       "id": 136,
        "name": "｛UMAX 16GB DDR4-3200｝(1024*8)CL22",
        "price": 3888,
        "list_price": 3950,
@@ -10281,7 +10265,7 @@
        ]
       },
       {
-       "id": 138,
+       "id": 137,
        "name": "｛UMAX 32GB DDR4-3200｝(2048*8)CL22",
        "price": 8800,
        "list_price": 8888,
@@ -10291,28 +10275,28 @@
        ]
       },
       {
-       "id": 139,
+       "id": 138,
        "name": "｛UMAX 32GB DDR4-3200｝(2048*8)超頻CL16",
        "price": 8888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 140,
+       "id": 139,
        "name": "威剛 8GB DDR4-3200｛AD4U320038G22-SGN｝(1024*8)",
        "price": 2299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 141,
+       "id": 140,
        "name": "威剛 16GB DDR4-3200｛AD4U3200316G22-SGN｝(1024*8)",
        "price": 4599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 142,
+       "id": 141,
        "name": "威剛 32GB DDR4-3200｛AD4U3200732G22-SGN｝(2048*8)",
        "price": 9999,
        "list_price": null,
@@ -10321,21 +10305,21 @@
        ]
       },
       {
-       "id": 143,
+       "id": 142,
        "name": "｛十銓ELITE 16GB DDR4-3200｝(2048*8)CL22",
        "price": 4499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 144,
+       "id": 143,
        "name": "金士頓 8GB DDR4-3200 FURY Beast(獸獵者)｛KF432C16BB/8｝(1024*8)",
        "price": 3450,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 145,
+       "id": 144,
        "name": "金士頓 16GB DDR4-3200｛KVR32N22D8/16｝(1024*8)",
        "price": 6150,
        "list_price": 7800,
@@ -10345,14 +10329,14 @@
        ]
       },
       {
-       "id": 146,
+       "id": 145,
        "name": "金士頓 32GB DDR4-3200｛KVR32N22D8/32｝(2048*8)",
        "price": 15000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 147,
+       "id": 146,
        "name": "金士頓 32GB DDR4-3200 FURY Beast(獸獵者)｛KF432C16BB/32｝(2048*8)",
        "price": 15500,
        "list_price": null,
@@ -10364,7 +10348,7 @@
      "label": "桌上型記憶體 DDR4 雙通道",
      "items": [
       {
-       "id": 149,
+       "id": 148,
        "name": "｛UMAX 16GB(雙通8GB*2) DDR4-3200｝超頻CL16含散熱片(1024*8)",
        "price": 3388,
        "list_price": null,
@@ -10373,7 +10357,7 @@
        ]
       },
       {
-       "id": 150,
+       "id": 149,
        "name": "｛UMAX 32GB(雙通16GB*2) DDR4-2666｝含散熱片(1024*8)CL19",
        "price": 7300,
        "list_price": 7800,
@@ -10383,7 +10367,7 @@
        ]
       },
       {
-       "id": 151,
+       "id": 150,
        "name": "｛UMAX 32GB(雙通16GB*2) DDR4-2666｝含散熱片(2048*8)CL19",
        "price": 7688,
        "list_price": 7990,
@@ -10393,7 +10377,7 @@
        ]
       },
       {
-       "id": 152,
+       "id": 151,
        "name": "｛UMAX 32GB(雙通16GB*2) DDR4-3200｝超頻CL16含散熱片(1024*8)CL16",
        "price": 8250,
        "list_price": 8600,
@@ -10404,7 +10388,7 @@
        ]
       },
       {
-       "id": 153,
+       "id": 152,
        "name": "｛UMAX 32GB(雙通16GB*2) DDR4-3200｝超頻CL16含散熱片(2048*8)CL16",
        "price": 8350,
        "list_price": 8800,
@@ -10414,14 +10398,14 @@
        ]
       },
       {
-       "id": 154,
+       "id": 153,
        "name": "威剛 32GB(雙通16G*2) D4-3200/CL16 D10超頻 黑｛AX4U3200716G16A-DB10｝(2048*8)",
        "price": 8299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 155,
+       "id": 154,
        "name": "金士頓 16GB(雙通8GB*2) DDR4-3200 FURY Beast(獸獵)｛KF432C16BBK2/16｝",
        "price": 6300,
        "list_price": 6600,
@@ -10431,7 +10415,7 @@
        ]
       },
       {
-       "id": 156,
+       "id": 155,
        "name": "芝奇 G.SKILL Ripjaws V 32GB(雙通16GB*2) D4-3600 CL18 黑｛F4-3600C18D-32GVK｝",
        "price": 8888,
        "list_price": 9200,
@@ -10441,7 +10425,7 @@
        ]
       },
       {
-       "id": 157,
+       "id": 156,
        "name": "芝奇 G.SKILL 幻光戟 16GB(雙通8GB*2) D4-3200 CL16 黑銀｛F4-3200C16D-16GTZR｝",
        "price": 5100,
        "list_price": 5150,
@@ -10451,7 +10435,7 @@
        ]
       },
       {
-       "id": 158,
+       "id": 157,
        "name": "芝奇 G.SKILL 幻光戟 32GB(雙通16GB*2) D4-3200 CL16 黑銀｛F4-3200C16D-32GTZR｝",
        "price": 9500,
        "list_price": 9800,
@@ -10461,7 +10445,7 @@
        ]
       },
       {
-       "id": 159,
+       "id": 158,
        "name": "芝奇 G.SKILL 幻光戟 32GB(雙通16GB*2) D4-3600 CL16 黑銀｛F4-3600C16D-32GTZRC｝",
        "price": 10300,
        "list_price": 10500,
@@ -10471,14 +10455,14 @@
        ]
       },
       {
-       "id": 160,
+       "id": 159,
        "name": "芝奇 G.SKILL 焰光戟 32GB(雙通16GB*2) D4-3200｛F4-3200C16D-32GTZN｝[For AMD]",
        "price": 9999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 161,
+       "id": 160,
        "name": "芝奇 G.SKILL 焰光戟 32GB(雙通16GB*2) D4-3600｛F4-3600C16D-32GTZNC｝[For AMD]",
        "price": 10150,
        "list_price": null,
@@ -10490,14 +10474,14 @@
      "label": "筆記型記憶體 DDR4",
      "items": [
       {
-       "id": 163,
+       "id": 162,
        "name": "｛UMAX NB 8GB DDR4-2400｝(1024*8)",
        "price": 2088,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 164,
+       "id": 163,
        "name": "｛UMAX NB 8GB DDR4-2666｝(1024*8)",
        "price": 2100,
        "list_price": 2150,
@@ -10507,7 +10491,7 @@
        ]
       },
       {
-       "id": 165,
+       "id": 164,
        "name": "｛UMAX NB 8GB DDR4-3200｝(1024*8)",
        "price": 2190,
        "list_price": null,
@@ -10516,7 +10500,7 @@
        ]
       },
       {
-       "id": 166,
+       "id": 165,
        "name": "｛UMAX NB 16GB DDR4-2666｝(1024*8)",
        "price": 3600,
        "list_price": 3950,
@@ -10526,7 +10510,7 @@
        ]
       },
       {
-       "id": 167,
+       "id": 166,
        "name": "｛UMAX NB 16GB DDR4-3200｝(1024*8)",
        "price": 4200,
        "list_price": 4250,
@@ -10537,7 +10521,7 @@
        ]
       },
       {
-       "id": 168,
+       "id": 167,
        "name": "｛UMAX NB 32GB DDR4-3200｝(2048*8)",
        "price": 8800,
        "list_price": 8850,
@@ -10548,28 +10532,28 @@
        ]
       },
       {
-       "id": 169,
+       "id": 168,
        "name": "威剛 NB 8GB DDR4-3200｛AD4S320038G22-SGN｝(1024*8)",
        "price": 2299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 170,
+       "id": 169,
        "name": "威剛 NB 16GB DDR4-3200｛AD4S3200316G22-SGN｝(1024*8)",
        "price": 4599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 171,
+       "id": 170,
        "name": "金士頓 NB 8GB DDR4-3200｛KVR32S22S8/8｝(1024*8)",
        "price": 3300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 172,
+       "id": 171,
        "name": "金士頓 NB 32GB DDR4-3200｛KVR32S22D8/32｝(2048*8)",
        "price": 14000,
        "list_price": null,
@@ -10581,14 +10565,14 @@
      "label": "桌上型記憶體 DDR3",
      "items": [
       {
-       "id": 174,
+       "id": 173,
        "name": "｛UMAX 8GB DDR3-1600｝(512*8)",
        "price": 780,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 175,
+       "id": 174,
        "name": "｛UMAX 16GB(雙通道8G*2)DDR3-1600｝含散熱片(512*8)",
        "price": 1650,
        "list_price": null,
@@ -10600,7 +10584,7 @@
      "label": "筆記型記憶體 DDR3",
      "items": [
       {
-       "id": 177,
+       "id": 176,
        "name": "｛UMAX NB 8GB DDR3L-1600｝低電壓(512*8)",
        "price": 780,
        "list_price": null,
@@ -10609,7 +10593,7 @@
        ]
       },
       {
-       "id": 178,
+       "id": 177,
        "name": "金士頓 NB 8GB DDR3L-1600 低電壓｛KVR16LS11/8｝(512*8)",
        "price": 1600,
        "list_price": null,
@@ -10621,7 +10605,7 @@
      "label": "伺服器專用記憶體 DDR5 ECC DIMM",
      "items": [
       {
-       "id": 180,
+       "id": 179,
        "name": "金士頓32GB 5600MT/s D5 ECC CL46 DIMM 2Rx8 Hynix A｛KSM56E46BD8KM/32HA｝",
        "price": 43800,
        "list_price": null,
@@ -10633,7 +10617,7 @@
      "label": "伺服器專用記憶體 DDR5 RDIMM",
      "items": [
       {
-       "id": 182,
+       "id": 181,
        "name": "金士頓16G 5600MT/s D5 ECC Reg CL46 DIMM 1R*8 Hynix A Rambus｛KSM56R46BS8/16HA｝",
        "price": 21300,
        "list_price": null,
@@ -10642,7 +10626,7 @@
        ]
       },
       {
-       "id": 183,
+       "id": 182,
        "name": "金士頓32G 5600MT/s D5 ECC Reg CL46 DIMM 2R*8 Hynix A Rambus｛KSM56R46BD8/32HA｝",
        "price": 44500,
        "list_price": null,
@@ -10651,7 +10635,7 @@
        ]
       },
       {
-       "id": 184,
+       "id": 183,
        "name": "金士頓32G 6400MT/s D5 ECC Reg CL52 DIMM 2R*8 Micron H｛KSM64R52BD8/32MH｝",
        "price": 45000,
        "list_price": null,
@@ -10660,21 +10644,21 @@
        ]
       },
       {
-       "id": 185,
+       "id": 184,
        "name": "金士頓64G 5600MT/s D5 ECC Reg CL46 DIMM 2R*4 Micron H｛KSM56R46BD4/64MH｝",
        "price": 91000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 186,
+       "id": 185,
        "name": "金士頓64G 6400MT/s D5 ECC Reg CL52 DIMM 2R*4 Micron H｛KSM64R52BD4/64MH｝",
        "price": 93000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 187,
+       "id": 186,
        "name": "金士頓64G 6400MT/s D5 ECC Reg CL52 DIMM 2R*4 Hynix A Rambus｛KSM64R52BD4/64HA｝",
        "price": 89800,
        "list_price": null,
@@ -10683,49 +10667,49 @@
        ]
       },
       {
-       "id": 188,
+       "id": 187,
        "name": "金士頓96G 6400MT/s D5 ECC Reg CL52 DIMM 2R*4 Micron C｛KSM64R52BD4/96MC｝",
        "price": 125000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 189,
+       "id": 188,
        "name": "芝奇G5 64G(64G*1) D5-5600 C46 ECC REG(F5-5600R4645A64GX1-G5)【客訂】",
        "price": 92200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 190,
+       "id": 189,
        "name": "芝奇G5 64G(64G*1) D5-6400 C52 ECC REG(F5-6400R5252A64GX1-G5)【客訂】",
        "price": 107500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 191,
+       "id": 190,
        "name": "芝奇G5 128G(32G*4) D5-5600 C28 ECC REG(F5-5600R2834F32GQ4-G5)XMP【客訂】",
        "price": 147500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 192,
+       "id": 191,
        "name": "芝奇G5 128G(32G*4) D5-5600 C28 ECC REG(F5-5600R2834F32GQ4-G5N)EXPO【客訂】",
        "price": 147500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 193,
+       "id": 192,
        "name": "芝奇G5 128G(32G*4) D5-6000 C30 ECC REG(F5-6000R3036G32GQ4-G5)XMP【客訂】",
        "price": 153000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 194,
+       "id": 193,
        "name": "芝奇G5 128G(32G*4) D5-6000 C30 ECC REG(F5-6000R3036G32GQ4-G5N)EXPO【客訂】",
        "price": 153000,
        "list_price": null,
@@ -10737,7 +10721,7 @@
      "label": "伺服器專用記憶體 DDR4 RDIMM",
      "items": [
       {
-       "id": 196,
+       "id": 195,
        "name": "金士頓32GB 3200MHz D4 ECC Reg CL22 DIMM 2R*8 Hynix C Rambus｛KSM32RD8/32HD｝",
        "price": 19200,
        "list_price": null,
@@ -19447,90 +19431,83 @@
       },
       {
        "id": 18,
-       "name": "【主機搭購】｛AOC 27B36XE｝〈1A1H/IPS/144Hz〉",
-       "price": 2688,
-       "list_price": null,
-       "flags": []
-      },
-      {
-       "id": 19,
        "name": "【主機搭購】｛三星 S3 S27D362GAC｝〈1A1H/VA曲面/1800R/100Hz〉省$200",
        "price": 3777,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 20,
+       "id": 19,
        "name": "【主機搭購】｛三星 Odyssey G5 S27FG502EC｝〈1H1P/IPS/180Hz/HDR10〉可升降旋轉",
        "price": 5590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 21,
+       "id": 20,
        "name": "【主機搭購】｛三星 Odyssey G5 S27HG552EC｝〈1H1P/VA曲面/1000R/180Hz/HDR10〉",
        "price": 5190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 22,
+       "id": 21,
        "name": "【主機搭購】｛Acer Nitro VG240Y P6｝〈1H1P/IPS/144Hz/含喇叭〉",
        "price": 2388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 23,
+       "id": 22,
        "name": "【主機搭購】｛Acer Nitro ED270 P0｝〈1H1P/VA曲面/1500R/144Hz/含喇叭〉",
        "price": 2999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 24,
+       "id": 23,
        "name": "【主機搭購】｛Acer PG161W P1｝〈16吋/1H2C/IPS/144Hz/含喇叭/HDR10〉",
        "price": 3188,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 25,
+       "id": 24,
        "name": "【主機搭購】｛Acer Nitro ED270 W0｝〈2H1P/VA曲面/1500R/240Hz/含喇叭〉",
        "price": 3588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 26,
+       "id": 25,
        "name": "【主機搭購】｛Acer PD243Y E｝〈23.8吋/1H2C/IPS/100Hz/含喇叭〉可攜式雙螢幕",
        "price": 8599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 27,
+       "id": 26,
        "name": "【主機搭購】｛BenQ GW2491P｝〈1H1P/IPS/120Hz〉",
        "price": 2388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 28,
+       "id": 27,
        "name": "【主機搭購】｛BenQ GW2790｝〈2H1P/IPS/100Hz/含喇叭〉光智慧2.0 省$1200",
        "price": 2788,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 29,
+       "id": 28,
        "name": "【主機搭購】｛BenQ GW2791P｝〈1H1P/IPS/120Hz〉省$200",
        "price": 2788,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 30,
+       "id": 29,
        "name": "【主機搭購】｛AOPEN 16PM1Q J｝〈15.6吋/1H2C/IPS/含喇叭〉",
        "price": 1999,
        "list_price": null,
@@ -19542,7 +19519,7 @@
      "label": "19吋(1280*1024)(5:4)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 33,
+       "id": 32,
        "name": "｛DELL P1917S｝〈1A1H1P/IPS/四年保〉",
        "price": 4990,
        "list_price": null,
@@ -19554,7 +19531,7 @@
      "label": "20吋(16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 36,
+       "id": 35,
        "name": "｛AOPEN 20E0Q｝〈1A1H/TN〉",
        "price": 1899,
        "list_price": null,
@@ -19566,7 +19543,7 @@
      "label": "22吋(1920*1080)(16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 39,
+       "id": 38,
        "name": "｛MSI PRO MP225 E12VL｝〈1A1H/VA/120Hz〉",
        "price": 1888,
        "list_price": 2388,
@@ -19576,7 +19553,7 @@
        ]
       },
       {
-       "id": 40,
+       "id": 39,
        "name": "｛Acer EK220Q E3｝〈1A1H/IPS/100Hz〉",
        "price": 1811,
        "list_price": 1888,
@@ -19586,7 +19563,7 @@
        ]
       },
       {
-       "id": 41,
+       "id": 40,
        "name": "｛Acer EK220Q J0｝〈1A1H/VA/120Hz〉▼下殺到 12/13 23:59",
        "price": 1811,
        "list_price": 1899,
@@ -19596,21 +19573,21 @@
        ]
       },
       {
-       "id": 42,
+       "id": 41,
        "name": "｛Acer KA222Q J0｝〈1A1H/VA/120Hz/含喇叭〉",
        "price": 2188,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 43,
+       "id": 42,
        "name": "｛Acer UT222Q E｝〈1A1H1P/IPS/100Hz/含喇叭〉10點觸控螢幕",
        "price": 7499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 44,
+       "id": 43,
        "name": "｛AOPEN 22CL1Q J0｝〈1A1H/VA/120Hz〉",
        "price": 1761,
        "list_price": 1799,
@@ -19620,35 +19597,35 @@
        ]
       },
       {
-       "id": 45,
+       "id": 44,
        "name": "｛ViewSonic VA220-H｝〈1A1H/VA/100Hz〉",
        "price": 2368,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 46,
+       "id": 45,
        "name": "｛華碩 VP227HF｝〈1A1H/VA/100Hz〉",
        "price": 1955,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 47,
+       "id": 46,
        "name": "｛華碩 VP229QF｝〈1A1H1P/IPS/100Hz/含喇叭〉",
        "price": 2588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 48,
+       "id": 47,
        "name": "｛華碩 VY229HE｝〈1A1H/IPS〉",
        "price": 2340,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 49,
+       "id": 48,
        "name": "｛DELL SE2225HM｝〈1A1H/VA/100Hz/四年保〉",
        "price": 2688,
        "list_price": null,
@@ -19660,7 +19637,7 @@
      "label": "24吋(1920*1080)(16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 53,
+       "id": 52,
        "name": "｛MSI PRO MP243L E14｝〈1A1H/IPS/144Hz〉",
        "price": 2588,
        "list_price": 2788,
@@ -19670,21 +19647,21 @@
        ]
       },
       {
-       "id": 54,
+       "id": 53,
        "name": "｛MSI PRO MP243 E14｝〈1H1P/IPS/144Hz/含喇叭〉內洽驚喜價",
        "price": 2458,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 55,
+       "id": 54,
        "name": "｛MSI PRO MP243W E14｝〈1H1P/IPS/144Hz/白色/含喇叭〉內洽驚喜價",
        "price": 2458,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 56,
+       "id": 55,
        "name": "｛MSI PRO MAX 241PHW E14｝〈1H1P1C/IPS/144Hz/含喇叭〉可升降旋轉",
        "price": 3990,
        "list_price": 4076,
@@ -19694,42 +19671,42 @@
        ]
       },
       {
-       "id": 57,
+       "id": 56,
        "name": "｛MSI Modern MD2412PW｝〈1H1C/IPS/100Hz/含喇叭/白色〉可升降旋轉",
        "price": 3222,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 58,
+       "id": 57,
        "name": "｛MSI G242L E14｝〈1H1P/IPS/144Hz〉",
        "price": 2299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 59,
+       "id": 58,
        "name": "｛MSI MAG 245C X24｝〈2H1P/VA曲面/1500R/240Hz〉",
        "price": 3090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 60,
+       "id": 59,
        "name": "｛MSI MAG 245PF X24｝〈2H1P/IPS/240Hz〉",
        "price": 3590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 61,
+       "id": 60,
        "name": "｛MSI MAG 245F X24｝〈2H1P/IPS/240Hz〉",
        "price": 3290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 62,
+       "id": 61,
        "name": "｛MSI MPG 242R X60N｝〈2H1P1C/TN/600Hz/HDR400〉",
        "price": 14100,
        "list_price": null,
@@ -19738,147 +19715,147 @@
        ]
       },
       {
-       "id": 63,
+       "id": 62,
        "name": "｛Acer EK241Y P6｝〈1A1H/IPS/144Hz〉",
        "price": 2188,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 64,
+       "id": 63,
        "name": "｛Acer SA243Y P0｝〈1A1H/VA/144Hz〉",
        "price": 2488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 65,
+       "id": 64,
        "name": "｛Acer SA243Y P1b｝〈1A1H/IPS/144Hz/含喇叭/黑色〉",
        "price": 2588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 66,
+       "id": 65,
        "name": "｛Acer SA243Y P1w｝〈1A1H/IPS/144Hz/含喇叭/白色〉",
        "price": 2788,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 67,
+       "id": 66,
        "name": "｛Acer SB243Y G0｝〈1A1H/IPS/120Hz/含喇叭〉",
        "price": 2999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 68,
+       "id": 67,
        "name": "｛Acer KA242Y P6｝〈1A1H/IPS/144Hz/含喇叭〉",
        "price": 2388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 69,
+       "id": 68,
        "name": "｛Acer Nitro KG241Y X3｝〈1H1P/VA/200Hz/HDR10〉",
        "price": 2388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 70,
+       "id": 69,
        "name": "｛Acer Nitro VG240Y P6｝〈1H1P/IPS/144Hz/含喇叭〉【優惠洽門市】",
        "price": 2511,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 71,
+       "id": 70,
        "name": "｛Acer Nitro VG240Y S6｝〈1A1H/IPS/180Hz/含喇叭〉",
        "price": 2388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 72,
+       "id": 71,
        "name": "｛Acer Nitro VG240Y X1｝〈2H1P/IPS/200Hz/含喇叭/HDR10〉",
        "price": 2799,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 73,
+       "id": 72,
        "name": "｛Acer Nitro VG240Y W3｝〈2H1P/IPS/240Hz/含喇叭/HDR10〉",
        "price": 3099,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 75,
+       "id": 74,
        "name": "｛Acer Nitro XV240Y X1｝〈2H1P/IPS/200Hz/含喇叭/HDR10〉",
        "price": 3288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 76,
+       "id": 75,
        "name": "｛Acer Nitro ED240Q P0｝〈1A1H/VA曲面/1500R/144Hz〉",
        "price": 2388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 77,
+       "id": 76,
        "name": "｛Acer Nitro ED240Q W0｝〈2H1P/VA曲面/1500R/240Hz/含喇叭/HDR10〉",
        "price": 3288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 79,
+       "id": 78,
        "name": "｛Acer Nitro XV240 F6｝〈2H1P/TN/600Hz/含喇叭/HDR400〉600Hz高速更新率~",
        "price": 8999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 80,
+       "id": 79,
        "name": "｛BenQ GW2491｝〈1H1P/IPS/100Hz〉",
        "price": 2288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 81,
+       "id": 80,
        "name": "｛BenQ GW2491P｝〈1H1P/IPS/120Hz〉",
        "price": 2488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 82,
+       "id": 81,
        "name": "｛BenQ GW2490P｝〈1H1P/IPS/120Hz/含喇叭〉",
        "price": 2788,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 83,
+       "id": 82,
        "name": "｛BenQ GW2490C｝〈1H1P1C/IPS/144Hz/含喇叭〉光智慧2.0",
        "price": 2749,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 84,
+       "id": 83,
        "name": "｛BenQ GW2490TC｝〈1H1P1C/IPS/144Hz/含喇叭〉光智慧.可升降旋轉",
        "price": 4729,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 85,
+       "id": 84,
        "name": "｛PHILIPS 24E1N2100A｝〈1A1H/IPS/120Hz/含喇叭〉",
        "price": 2378,
        "list_price": 2488,
@@ -19888,63 +19865,63 @@
        ]
       },
       {
-       "id": 86,
+       "id": 85,
        "name": "｛PHILIPS 24M2N2100NF｝〈1H/IPS/144Hz〉",
        "price": 2488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 87,
+       "id": 86,
        "name": "｛PHILIPS 24E2G2200｝〈1H1P/IPS/180Hz/HDR10〉",
        "price": 2688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 88,
+       "id": 87,
        "name": "｛PHILIPS 242V8AB｝〈1A1H1P/IPS〉台灣製造",
        "price": 2999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 89,
+       "id": 88,
        "name": "｛AOC 24B36XE｝〈1A1H/IPS/144Hz〉內洽驚喜價",
        "price": 2288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 90,
+       "id": 89,
        "name": "｛AOC 24B36X｝〈1H1P/IPS/144Hz〉",
        "price": 2388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 91,
+       "id": 90,
        "name": "｛AOC 24G10ZNE｝〈2H1P/VA/240Hz〉",
        "price": 2888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 92,
+       "id": 91,
        "name": "｛AOC 24G11ZE｝〈1H1P/IPS/240Hz〉",
        "price": 3290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 94,
+       "id": 93,
        "name": "｛AOC 24G50Z｝〈1H1P/IPS/260Hz〉",
        "price": 3288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 95,
+       "id": 94,
        "name": "｛AOPEN 24CL1Y P6｝〈1A1H/IPS/144Hz〉▼下殺到 12/13 23:59",
        "price": 1961,
        "list_price": 1999,
@@ -19954,28 +19931,28 @@
        ]
       },
       {
-       "id": 96,
+       "id": 95,
        "name": "｛AOPEN 24HC5QR S3｝〈2H1P/VA曲面/1500R/180Hz/含喇叭/HDR10〉",
        "price": 2788,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 98,
+       "id": 97,
        "name": "｛DELL SE2426H｝〈2H/IPS/144Hz/四年保〉",
        "price": 2988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 99,
+       "id": 98,
        "name": "｛DELL S2425HSM｝〈2H/IPS/144Hz/含喇叭/無亮點/四年保〉可升降旋轉",
        "price": 3888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 100,
+       "id": 99,
        "name": "｛DELL P2425HE｝〈1H2P1C/IPS/100Hz/無亮點/四年保〉RJ-45介面.可升降旋轉",
        "price": 6488,
        "list_price": 7988,
@@ -19985,63 +19962,63 @@
        ]
       },
       {
-       "id": 101,
+       "id": 100,
        "name": "｛DELL P2426H｝〈1H1P/IPS/120Hz/無亮點/四年保〉可升降旋轉",
        "price": 5588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 102,
+       "id": 101,
        "name": "｛DELL P2426HE｝〈1H2P1C/IPS/100Hz/無亮點/四年保〉RJ-45介面.可升降旋轉",
        "price": 7488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 103,
+       "id": 102,
        "name": "｛DELL U2424H｝〈1H2P1C/IPS/120Hz/無亮點/四年保〉可升降旋轉",
        "price": 6688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 104,
+       "id": 103,
        "name": "｛DELL U2424HE｝〈1H2P1C/IPS/120Hz/無亮點/四年保〉RJ-45介面.可升降旋轉",
        "price": 10900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 105,
+       "id": 104,
        "name": "｛terra 2441W｝〈1A1H/IPS/含喇叭/144Hz〉",
        "price": 1999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 106,
+       "id": 105,
        "name": "｛terra 2427W HA｝〈1H1P/VA/含喇叭〉可升降",
        "price": 2899,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 107,
+       "id": 106,
        "name": "｛ViewSonic VA2432-H-2｝〈1A1H/IPS/100Hz〉",
        "price": 3088,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 108,
+       "id": 107,
        "name": "｛ViewSonic VA2408-HDJ｝〈1A1H1P/IPS/100Hz〉可升降旋轉",
        "price": 4288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 109,
+       "id": 108,
        "name": "｛ViewSonic VX2479-HD-PRO｝〈2H1P/IPS/180Hz/HDR10/無亮點〉",
        "price": 3288,
        "list_price": null,
@@ -20051,14 +20028,14 @@
        ]
       },
       {
-       "id": 110,
+       "id": 109,
        "name": "｛ViewSonic VX24G30-PK｝〈2H1P/IPS/240Hz/HDR10/無亮點/粉紅色〉",
        "price": 2888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 111,
+       "id": 110,
        "name": "｛ViewSonic VX2479A-HD-PRO｝〈2H1P/IPS/240Hz/HDR10/無亮點〉",
        "price": 2880,
        "list_price": null,
@@ -20067,154 +20044,154 @@
        ]
       },
       {
-       "id": 112,
+       "id": 111,
        "name": "｛ViewSonic VX2485-MHU｝〈1A1H1C/IPS/含喇叭/無亮點〉",
        "price": 4988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 113,
+       "id": 112,
        "name": "｛三星 S3 S24F332EAC｝〈1A1H/VA/100Hz〉",
        "price": 2390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 114,
+       "id": 113,
        "name": "｛華碩 VA249HG｝〈1A1H/IPS/120Hz〉",
        "price": 2588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 115,
+       "id": 114,
        "name": "｛華碩 VA249QG｝〈1A1H1P/IPS/120Hz/含喇叭〉",
        "price": 2718,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 116,
+       "id": 115,
        "name": "｛華碩 VA249HG2｝〈1A1H/IPS/144Hz/HDR10〉",
        "price": 2988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 117,
+       "id": 116,
        "name": "｛華碩 VA249HG3｝〈1A1H/IPS/180Hz/HDR10〉",
        "price": 3288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 118,
+       "id": 117,
        "name": "｛華碩 VA249QGS-W｝〈1A1H1P/IPS/120Hz/含喇叭/白色〉可升降旋轉",
        "price": 3588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 119,
+       "id": 118,
        "name": "｛華碩 VZ249HG｝〈1A1H/IPS/120Hz〉",
        "price": 2328,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 120,
+       "id": 119,
        "name": "｛華碩 VZ249HG-W｝〈1A1H/IPS/120Hz/白色〉",
        "price": 2328,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 121,
+       "id": 120,
        "name": "｛華碩 VU249CFE-B｝〈1H1C/IPS/100Hz/靜謐藍色〉",
        "price": 3790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 122,
+       "id": 121,
        "name": "｛華碩 VU249CFE-G｝〈1H1C/IPS/100Hz/灰綠色〉",
        "price": 3790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 123,
+       "id": 122,
        "name": "｛華碩 VU249CFE-M｝〈1H1C/IPS/100Hz/燕麥奶色〉",
        "price": 3790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 124,
+       "id": 123,
        "name": "｛華碩 VU249CFE-P｝〈1H1C/IPS/100Hz/淡玫瑰色〉",
        "price": 3790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 125,
+       "id": 124,
        "name": "｛華碩 VU249HFI-W｝〈2H/IPS/100Hz/白色〉負離子產生器螢幕",
        "price": 2988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 126,
+       "id": 125,
        "name": "｛華碩 VY249HGR｝〈1A1H/IPS/120Hz〉",
        "price": 2788,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 127,
+       "id": 126,
        "name": "｛華碩 VY249HG2｝〈1A1H/IPS/144Hz〉",
        "price": 2988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 128,
+       "id": 127,
        "name": "｛華碩 VY249HG3｝〈1A1H/IPS/180Hz〉",
        "price": 3488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 129,
+       "id": 128,
        "name": "｛華碩 VG249QM5F｝〈2H1P/IPS/260Hz〉",
        "price": 3688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 130,
+       "id": 129,
        "name": "｛華碩 ProArt PA247CV｝〈1H2P1C/IPS/含喇叭/無亮點〉可升降旋轉",
        "price": 5888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 131,
+       "id": 130,
        "name": "｛華碩 ProArt PA249CGV｝〈1H2P1C/IPS/144Hz/含喇叭/無亮點〉可升降旋轉",
        "price": 6488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 132,
+       "id": 131,
        "name": "｛華碩 TUF Gaming VG249QE5A｝〈1H1P/IPS/146Hz/含喇叭〉",
        "price": 2688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 133,
+       "id": 132,
        "name": "｛華碩 ROG Strix XG248QSG Ace｝〈2H1P/TN/610Hz/HDR400〉",
        "price": 16888,
        "list_price": 19888,
@@ -20229,14 +20206,14 @@
      "label": "24吋(1920*1200)(16:10)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 136,
+       "id": 135,
        "name": "｛AOC CS24A/P｝〈2H1P/TN/610Hz/HDR400/HDMI2.1〉《絕對武力 2》聯名款",
        "price": 18800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 139,
+       "id": 138,
        "name": "｛DELL P2425E｝〈1H2P1C/IPS/100Hz/無亮點/四年保〉RJ-45介面.可升降旋轉",
        "price": 5988,
        "list_price": 7988,
@@ -20246,21 +20223,21 @@
        ]
       },
       {
-       "id": 140,
+       "id": 139,
        "name": "｛DELL P2426｝〈1H1P/IPS/100Hz/無亮點/四年保〉可升降旋轉",
        "price": 6488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 141,
+       "id": 140,
        "name": "｛華碩 ProArt PA248QV｝〈1A1H1P/IPS/含喇叭/無亮點〉可升降旋轉",
        "price": 5809,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 142,
+       "id": 141,
        "name": "｛華碩 ProArt PA248QFV｝〈1H1P/IPS/100Hz/含喇叭/無亮點〉可升降旋轉",
        "price": 5618,
        "list_price": null,
@@ -20272,21 +20249,21 @@
      "label": "24吋(2560*1440)(16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 145,
+       "id": 144,
        "name": "｛三星 ViewFinity S6 S24D606EAC｝〈1H1P3USB3.0/IPS/100Hz/HDR10〉可升降",
        "price": 6490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 147,
+       "id": 146,
        "name": "｛DELL P2425D｝〈1H1P/IPS/100Hz/無亮點/四年保〉可升降旋轉",
        "price": 7988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 148,
+       "id": 147,
        "name": "｛華碩 ProArt PA24ACRV｝〈1H2P1C/IPS/含喇叭/HDR400/無亮點〉可升降旋轉",
        "price": 8809,
        "list_price": null,
@@ -20298,14 +20275,14 @@
      "label": "24吋(2560*1600)(16:10)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 151,
+       "id": 150,
        "name": "｛BenQ RD240Q｝〈1H1P1C/IPS/含喇叭〉光智慧2.0.可升降旋轉",
        "price": 8988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 153,
+       "id": 152,
        "name": "｛BenQ SW242Q｝〈1H1P1C/IPS/HDR10〉SDI轉HDMI設備兼容性",
        "price": 16888,
        "list_price": null,
@@ -20319,42 +20296,42 @@
      "label": "25吋(1920*1080)(16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 157,
+       "id": 156,
        "name": "｛MSI MAG 255F E20｝〈2H1P/IPS/200Hz〉",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 158,
+       "id": 157,
        "name": "｛MSI MAG 255F X24｝〈2H1P/IPS/240Hz〉",
        "price": 3390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 159,
+       "id": 158,
        "name": "｛華碩 VA259HGA｝〈1A1H/IPS/120Hz/含喇叭〉",
        "price": 2607,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 160,
+       "id": 159,
        "name": "｛華碩 TUF Gaming VG257Q5A｝〈2H1P/VA/200Hz/含喇叭/HDR10〉",
        "price": 2788,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 161,
+       "id": 160,
        "name": "｛華碩 TUF Gaming VG259Q5A｝〈2H1P/IPS/200Hz/含喇叭/HDR10〉",
        "price": 2988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 162,
+       "id": 161,
        "name": "｛華碩 TUF Gaming VG259QMR5A｝〈2H1P/IPS/310Hz/含喇叭/HDR10〉",
        "price": 3988,
        "list_price": 4288,
@@ -20364,7 +20341,7 @@
        ]
       },
       {
-       "id": 163,
+       "id": 162,
        "name": "｛華碩 ROG Strix XG259QNS｝〈2H1P/IPS/380Hz/HDR400〉可升降旋轉",
        "price": 7988,
        "list_price": 9988,
@@ -20374,7 +20351,7 @@
        ]
       },
       {
-       "id": 164,
+       "id": 163,
        "name": "｛華碩 ROG Strix XG259QNS-W｝〈2H1P/IPS/380Hz/HDR400/白色〉可升降旋轉",
        "price": 7988,
        "list_price": 9988,
@@ -20384,49 +20361,52 @@
        ]
       },
       {
-       "id": 165,
+       "id": 164,
        "name": "｛華碩 ROG Strix XG259QNSR｝〈2H1P/IPS/420Hz/HDR400〉可升降旋轉",
        "price": 9988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 167,
+       "id": 166,
        "name": "｛華碩 ROG Strix XG259QNSR-W｝〈2H1P/IPS/420Hz/HDR400/白色〉可升降旋轉",
        "price": 9988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 169,
+       "id": 168,
        "name": "｛華碩 ROG Strix XG259QWPG｝〈2H1P/WOLED/540Hz/鏡面/HDR10〉可升降旋轉",
        "price": 25888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 171,
+       "id": 170,
        "name": "｛華碩 ROG Strix PG259QWS｝〈2H1P/WOLED/720Hz/鏡面/HDR10〉可升降旋轉",
        "price": 36888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 173,
+       "id": 172,
        "name": "｛AOC 25B40HM｝〈1A1H/VA/100Hz〉",
-       "price": 2090,
-       "list_price": null,
-       "flags": []
+       "price": 1990,
+       "list_price": 2090,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
-       "id": 174,
+       "id": 173,
        "name": "｛AOC CS25G｝〈2H1P/IPS/310Hz/HDR400〉《絕對武力 2》聯名款",
        "price": 5388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 175,
+       "id": 174,
        "name": "｛DELL Alienware AW2525HM｝〈2H1P/IPS/320Hz/無亮點〉可升降旋轉 數量有限",
        "price": 4988,
        "list_price": null,
@@ -20435,14 +20415,14 @@
        ]
       },
       {
-       "id": 176,
+       "id": 175,
        "name": "｛Acer KA252Q P0｝〈1A1H/IPS/144Hz〉",
        "price": 2188,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 177,
+       "id": 176,
        "name": "｛Acer Nitro VG250Q W5｝〈2H1P/IPS/260Hz〉",
        "price": 3188,
        "list_price": 3299,
@@ -20452,28 +20432,28 @@
        ]
       },
       {
-       "id": 178,
+       "id": 177,
        "name": "｛Acer Nitro VG250Q F3｝〈2H1P/IPS/320Hz/含喇叭〉",
        "price": 3288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 179,
+       "id": 178,
        "name": "｛Acer Predator XB253Q F3｝〈2H1P/IPS/320Hz/含喇叭/HDR10〉可升降旋轉",
        "price": 4688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 180,
+       "id": 179,
        "name": "｛BenQ ZOWIE XL2540X+｝〈3H1P/TN/280Hz〉",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 181,
+       "id": 180,
        "name": "｛BenQ ZOWIE XL2546X+｝〈3H1P/TN/280Hz〉DyAc 2動態精準技術",
        "price": 13900,
        "list_price": 14490,
@@ -20483,7 +20463,7 @@
        ]
       },
       {
-       "id": 182,
+       "id": 181,
        "name": "｛BenQ ZOWIE XL2566X+｝〈3H1P/TN/400Hz〉DyAc 2動態精準技術",
        "price": 18900,
        "list_price": 19490,
@@ -20493,7 +20473,7 @@
        ]
       },
       {
-       "id": 183,
+       "id": 182,
        "name": "｛BenQ ZOWIE XL2586X+｝〈3H1P/TN/600Hz/HDMI 2.1〉DyAc 2動態精準技術",
        "price": 31300,
        "list_price": 31900,
@@ -20508,7 +20488,7 @@
      "label": "25吋(2560*1440)(16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 186,
+       "id": 185,
        "name": "｛BenQ ZOWIE XQ2566X｝〈3H1P/TN/360Hz/HDMI 2.1〉DyAc 3動態精準技術",
        "price": 26900,
        "list_price": 29900,
@@ -20523,14 +20503,14 @@
      "label": "27吋(1920*1080)(16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 191,
+       "id": 190,
        "name": "｛MSI PRO MP273L E14｝〈1A1H/IPS/144Hz〉",
        "price": 2888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 192,
+       "id": 191,
        "name": "｛MSI PRO MP272 E14C｝〈1H1C/IPS/144Hz/含喇叭/Type-C連接埠〉獨家款",
        "price": 2788,
        "list_price": null,
@@ -20539,7 +20519,7 @@
        ]
       },
       {
-       "id": 193,
+       "id": 192,
        "name": "｛MSI PRO MP273 E14A｝〈1A1H1P/IPS/144Hz/含喇叭〉",
        "price": 2988,
        "list_price": 3188,
@@ -20549,7 +20529,7 @@
        ]
       },
       {
-       "id": 194,
+       "id": 193,
        "name": "｛MSI PRO MP273W E14A｝〈1A1H1P/IPS/144Hz/含喇叭/白色〉",
        "price": 2988,
        "list_price": 3188,
@@ -20559,126 +20539,126 @@
        ]
       },
       {
-       "id": 195,
+       "id": 194,
        "name": "｛MSI PRO MP275PG E14｝〈1A1H1P/IPS/144Hz/含喇叭〉可升降旋轉",
        "price": 3488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 196,
+       "id": 195,
        "name": "｛MSI PRO MAX 271PHW E14｝〈1H1P1C/IPS/144Hz/含喇叭/白色〉可升降旋轉",
        "price": 4590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 197,
+       "id": 196,
        "name": "｛MSI G275L E14｝〈1H1P/IPS/144Hz〉",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 198,
+       "id": 197,
        "name": "｛MSI MAG 274CF E20｝〈2H1P/VA曲面/200Hz〉",
        "price": 3290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 199,
+       "id": 198,
        "name": "｛MSI MAG 272F X24｝〈2H1P/IPS/240Hz〉",
        "price": 3390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 200,
+       "id": 199,
        "name": "｛MSI MAG 272PF X24｝〈2H1P/IPS/240Hz/含喇叭〉",
        "price": 3890,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 201,
+       "id": 200,
        "name": "｛MSI MAG 274CF X24｝〈2H1P/VA曲面/1500R/240Hz〉",
        "price": 4390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 202,
+       "id": 201,
        "name": "｛MSI MAG 276CXF｝〈2H1P/VA曲面/1500R/280Hz〉",
        "price": 4666,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 203,
+       "id": 202,
        "name": "｛MSI MAG 276CPXF｝〈2H1P/VA曲面/1500R/280Hz〉可升降",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 204,
+       "id": 203,
        "name": "｛Acer Vero CB272 P6｝〈1A1H1P/IPS/144Hz/含喇叭〉可升降旋轉",
        "price": 3488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 205,
+       "id": 204,
        "name": "｛Acer CS272｝〈3H/IPS/含喇叭/HDR10/白色〉智慧螢幕.支援Airplay",
        "price": 5488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 206,
+       "id": 205,
        "name": "｛Acer EK271 P6｝〈1A1H/IPS/144Hz〉",
        "price": 2588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 207,
+       "id": 206,
        "name": "｛Acer SA273 P1｝〈1A1H/IPS/144Hz/含喇叭〉",
        "price": 2999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 208,
+       "id": 207,
        "name": "｛Acer SA273 P1｝〈1A1H/IPS/144Hz/含喇叭/白色〉",
        "price": 2999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 209,
+       "id": 208,
        "name": "｛Acer SH272 E｝〈1H1C/IPS/100Hz/含喇叭〉支援PD 65W",
        "price": 3688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 210,
+       "id": 209,
        "name": "｛Acer KA272 P6｝〈1A1H/IPS/144Hz/含喇叭〉",
        "price": 2788,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 211,
+       "id": 210,
        "name": "｛Acer Nitro ED270 P0｝〈1H1P/VA曲面/1500R/144Hz/含喇叭〉內洽驚喜價",
        "price": 3499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 212,
+       "id": 211,
        "name": "｛Acer Nitro ED270 S0｝〈1H1P/VA曲面/1500R/180Hz〉",
        "price": 3099,
        "list_price": 3499,
@@ -20688,21 +20668,21 @@
        ]
       },
       {
-       "id": 213,
+       "id": 212,
        "name": "｛Acer Nitro ED273 P0｝〈1H1P/VA曲面/1500R/144Hz/含喇叭〉",
        "price": 3688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 214,
+       "id": 213,
        "name": "｛Acer Nitro ED270 X0｝〈2H1P/VA曲面/1500R/200Hz/含喇叭〉",
        "price": 3599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 215,
+       "id": 214,
        "name": "｛Acer Nitro ED270 W0｝〈2H1P/VA曲面/1500R/240Hz/含喇叭〉",
        "price": 3611,
        "list_price": 3699,
@@ -20712,28 +20692,28 @@
        ]
       },
       {
-       "id": 217,
+       "id": 216,
        "name": "｛Acer Nitro ED270 Z｝〈2H1P/VA曲面/1500R/280Hz/含喇叭〉",
        "price": 3888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 218,
+       "id": 217,
        "name": "｛Acer Nitro KG271 X1｝〈2H1P/IPS/200Hz/HDR10〉",
        "price": 2999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 219,
+       "id": 218,
        "name": "｛Acer Nitro VG270 P6｝〈1H1P/IPS/144Hz/含喇叭〉",
        "price": 2999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 220,
+       "id": 219,
        "name": "｛Acer Nitro VG270 S6｝〈1A1H/IPS/180Hz/含喇叭〉",
        "price": 2980,
        "list_price": 3188,
@@ -20743,63 +20723,63 @@
        ]
       },
       {
-       "id": 221,
+       "id": 220,
        "name": "｛Acer Nitro VG270 X1｝〈2H1P/IPS/200Hz/含喇叭/HDR10〉",
        "price": 3390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 222,
+       "id": 221,
        "name": "｛Acer Nitro VG270 W3｝〈2H1P/IPS/240Hz/含喇叭/HDR10〉",
        "price": 3388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 224,
+       "id": 223,
        "name": "｛Acer Nitro VG270 W5｝〈2H1P/IPS/260Hz/含喇叭/HDR10〉",
        "price": 3699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 225,
+       "id": 224,
        "name": "｛Acer Nitro VG271 Z｝〈2H1P/IPS/260Hz/含喇叭/HDR10〉",
        "price": 3999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 226,
+       "id": 225,
        "name": "｛Acer Nitro XV270 X1｝〈2H1P/IPS/200Hz/含喇叭/HDR10〉可升降旋轉",
        "price": 3999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 227,
+       "id": 226,
        "name": "｛Acer Nitro XV270 W3｝〈2H1P/IPS/240Hz/含喇叭/HDR10〉可升降旋轉",
        "price": 3688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 229,
+       "id": 228,
        "name": "｛Acer Nitro XV271 Z｝〈2H1P/IPS/280Hz/含喇叭/HDR400〉可升降旋轉",
        "price": 4499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 230,
+       "id": 229,
        "name": "｛Acer Nitro XV270 W5｝〈2H1P/IPS/260Hz/含喇叭/HDR10〉可升降旋轉",
        "price": 3999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 231,
+       "id": 230,
        "name": "｛Acer Nitro XV275 F｝〈2H1P/IPS/360Hz/含喇叭/HDR400〉360Hz高速更新率",
        "price": 4288,
        "list_price": 6699,
@@ -20809,14 +20789,14 @@
        ]
       },
       {
-       "id": 232,
+       "id": 231,
        "name": "｛BenQ GW2791P｝〈1H1P/IPS/120Hz〉",
        "price": 2988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 233,
+       "id": 232,
        "name": "｛BenQ GW2790｝〈2H1P/IPS/100Hz/含喇叭〉光智慧",
        "price": 2888,
        "list_price": null,
@@ -20825,7 +20805,7 @@
        ]
       },
       {
-       "id": 234,
+       "id": 233,
        "name": "｛BenQ GW2790P｝〈1H1P/IPS/120Hz/含喇叭〉光智慧",
        "price": 2988,
        "list_price": 3288,
@@ -20836,35 +20816,35 @@
        ]
       },
       {
-       "id": 235,
+       "id": 234,
        "name": "｛BenQ GW2790C｝〈1H1P1C/IPS/144Hz/含喇叭〉光智慧",
        "price": 3488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 236,
+       "id": 235,
        "name": "｛BenQ GW2790T｝〈2H1P/IPS/100Hz/含喇叭〉光智慧 可升降旋轉",
        "price": 3788,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 237,
+       "id": 236,
        "name": "｛BenQ GW2790TC｝〈1H1P1C/IPS/144Hz/含喇叭〉光智慧 可升降旋轉",
        "price": 4988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 238,
+       "id": 237,
        "name": "｛BenQ GW2786TC｝〈1H1P1C/IPS/100Hz/含喇叭/白色〉降噪麥克風 可升降旋轉",
        "price": 5088,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 239,
+       "id": 238,
        "name": "｛PHILIPS 27E2G2200｝〈1H1P/IPS/144Hz/HDR10〉",
        "price": 2688,
        "list_price": 3188,
@@ -20874,7 +20854,7 @@
        ]
       },
       {
-       "id": 240,
+       "id": 239,
        "name": "｛PHILIPS 27M2N2100NF｝〈1H/IPS/144Hz〉",
        "price": 2611,
        "list_price": 2750,
@@ -20884,105 +20864,108 @@
        ]
       },
       {
+       "id": 240,
+       "name": "｛AOC 27B36XE｝〈1A1H/IPS/144Hz〉",
+       "price": 2688,
+       "list_price": 2788,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
        "id": 241,
-       "name": "｛AOC 27B36XE｝〈1A1H/IPS/144Hz〉內洽驚喜價",
-       "price": 2788,
+       "name": "｛AOC 27B36X｝〈1H1P/IPS/144Hz〉",
+       "price": 2688,
        "list_price": null,
        "flags": []
       },
       {
        "id": 242,
-       "name": "｛AOC 27B36X｝〈1H1P/IPS/144Hz〉",
-       "price": 2788,
-       "list_price": null,
-       "flags": []
-      },
-      {
-       "id": 243,
        "name": "｛AOC 27G11ZE2｝〈1H1P/IPS/240Hz〉",
        "price": 3075,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 245,
+       "id": 244,
        "name": "｛AOC 27G50Z｝〈1H1P/IPS/260Hz〉",
        "price": 3688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 246,
+       "id": 245,
        "name": "｛AOC C27G4Z｝〈1H1P/VA曲面/1500R/280Hz/HDR10〉",
        "price": 4799,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 247,
+       "id": 246,
        "name": "｛AOPEN 27CL1 P6｝〈1A1H/IPS/144Hz〉",
        "price": 2499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 248,
+       "id": 247,
        "name": "｛AOPEN 27SB3 P1｝〈1A1H/IPS/144Hz/含喇叭〉",
        "price": 2799,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 249,
+       "id": 248,
        "name": "｛AOPEN 27KG3 M3｝〈1H1P/IPS/180Hz/HDR10〉",
        "price": 3088,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 250,
+       "id": 249,
        "name": "｛AOPEN 27KG3 X1｝〈1H1P/IPS/200Hz/HDR10〉",
        "price": 3188,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 251,
+       "id": 250,
        "name": "｛AOPEN 27HC5R P0｝〈1H1P/VA曲面/1500R/144Hz/含喇叭〉",
        "price": 2999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 252,
+       "id": 251,
        "name": "｛AOPEN 27HC5R X0｝〈2H1P/VA曲面/1500R/200Hz/含喇叭〉",
        "price": 3488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 253,
+       "id": 252,
        "name": "｛AOPEN 27HC5R X2｝〈2H1P/VA曲面/1500R/240Hz/含喇叭/HDR10〉",
        "price": 2788,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 254,
+       "id": 253,
        "name": "｛AOPEN 27HC5R W0｝〈2H1P/VA曲面/1500R/240Hz/含喇叭/HDR10〉",
        "price": 3488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 255,
+       "id": 254,
        "name": "｛AOPEN 27HC5R Z1｝〈2H1P/VA曲面/1500R/280Hz/含喇叭/HDR10〉",
        "price": 3688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 257,
+       "id": 256,
        "name": "｛DELL SE2725HM｝〈1A1H/IPS/100Hz/四年保〉",
        "price": 2988,
        "list_price": 3488,
@@ -20992,14 +20975,14 @@
        ]
       },
       {
-       "id": 258,
+       "id": 257,
        "name": "｛DELL SE2726H｝〈2H/IPS/144Hz/四年保〉",
        "price": 3468,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 259,
+       "id": 258,
        "name": "｛DELL S2725HS｝〈2H/IPS/100Hz/含喇叭/無亮點/四年保〉可升降旋轉",
        "price": 3988,
        "list_price": 5688,
@@ -21009,231 +20992,231 @@
        ]
       },
       {
-       "id": 260,
+       "id": 259,
        "name": "｛DELL S2725HSM｝〈2H/IPS/144Hz/含喇叭/無亮點/四年保〉可升降旋轉",
        "price": 4588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 262,
+       "id": 261,
        "name": "｛DELL P2726H｝〈1H1P/IPS/120Hz/無亮點/四年保〉可升降旋轉",
        "price": 6688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 263,
+       "id": 262,
        "name": "｛LG 27U411A-B｝〈1A1H/IPS/120Hz/HDR10〉",
        "price": 2888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 264,
+       "id": 263,
        "name": "｛LG 27MR400-B｝〈1A1H/IPS/100Hz〉",
        "price": 2790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 265,
+       "id": 264,
        "name": "｛LG 27U511SA-W｝〈2H/IPS/100Hz/含喇叭/HDR10/白色〉智慧螢幕.支援Airplay",
        "price": 6590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 266,
+       "id": 265,
        "name": "｛LG UltraGear 27G550B-B｝〈2H1P/IPS/300Hz/HDR10〉可升降旋轉",
        "price": 4900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 267,
+       "id": 266,
        "name": "｛terra 2742W V2｝〈1A1H/IPS/100Hz/含喇叭〉硬體低藍光",
        "price": 2988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 268,
+       "id": 267,
        "name": "｛ViewSonic VA2732-H-2｝〈1A1H/IPS/100Hz〉",
        "price": 3188,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 269,
+       "id": 268,
        "name": "｛ViewSonic VA2732-H-W-2｝〈1A1H/IPS/100Hz/白色〉",
        "price": 2988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 270,
+       "id": 269,
        "name": "｛ViewSonic VA2732-MH-2｝〈1A1H/IPS/100Hz/含喇叭〉",
        "price": 3188,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 271,
+       "id": 270,
        "name": "｛三星 S3 S27D300GAC｝〈1A1H/IPS/100Hz〉",
        "price": 3290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 272,
+       "id": 271,
        "name": "｛三星 S3 S27D362GAC｝〈1A1H/VA曲面/1800R/100Hz〉內洽驚喜價",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 273,
+       "id": 272,
        "name": "｛華碩 VA279HG｝〈1A1H/IPS/120Hz〉",
        "price": 2820,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 274,
+       "id": 273,
        "name": "｛華碩 VA279QG｝〈1A1H1P/IPS/120Hz/含喇叭〉",
        "price": 2988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 275,
+       "id": 274,
        "name": "｛華碩 VA279HG2｝〈1A1H/IPS/144Hz/HDR10〉",
        "price": 3288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 276,
+       "id": 275,
        "name": "｛華碩 VA279HG3｝〈1A1H/IPS/180Hz/HDR10〉",
        "price": 3488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 277,
+       "id": 276,
        "name": "｛華碩 VA279QGS｝〈1A1H1P/IPS/120Hz/含喇叭〉可升降旋轉",
        "price": 4688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 278,
+       "id": 277,
        "name": "｛華碩 VA279QGS-W｝〈1A1H1P/IPS/120Hz/含喇叭/白色〉可升降旋轉",
        "price": 4688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 279,
+       "id": 278,
        "name": "｛華碩 VZ279HG-W｝〈1A1H/IPS/120Hz/白色〉",
        "price": 3288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 280,
+       "id": 279,
        "name": "｛華碩 VU279CFE-B｝〈1H1C/IPS/100Hz/靜謐藍〉",
        "price": 3788,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 281,
+       "id": 280,
        "name": "｛華碩 VU279CFE-G｝〈1H1C/IPS/100Hz/灰綠色〉",
        "price": 4888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 282,
+       "id": 281,
        "name": "｛華碩 VU279CFE-M｝〈1H1C/IPS/100Hz/燕麥奶色〉",
        "price": 4889,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 283,
+       "id": 282,
        "name": "｛華碩 VU279CFE-P｝〈1H1C/IPS/100Hz/淡玫瑰色〉",
        "price": 4988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 284,
+       "id": 283,
        "name": "｛華碩 VU279HFI-W｝〈2H/IPS/100Hz/白色〉負離子產生器螢幕",
        "price": 3688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 285,
+       "id": 284,
        "name": "｛華碩 VY279HF｝〈1H/IPS/100Hz〉抗菌處理",
        "price": 3188,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 286,
+       "id": 285,
        "name": "｛華碩 VY279HF-W｝〈1H/IPS/100Hz/白色〉抗菌處理",
        "price": 3188,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 287,
+       "id": 286,
        "name": "｛華碩 VY279HGR｝〈1A1H/IPS/120Hz〉",
        "price": 2988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 288,
+       "id": 287,
        "name": "｛華碩 VY279HG2｝〈1A1H/IPS/144Hz〉",
        "price": 3288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 289,
+       "id": 288,
        "name": "｛華碩 VY279HG3｝〈1A1H/IPS/180Hz〉",
        "price": 3688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 290,
+       "id": 289,
        "name": "｛華碩 TUF Gaming VG279Q5A｝〈2H1P/IPS/200Hz/含喇叭/HDR10〉",
        "price": 3288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 291,
+       "id": 290,
        "name": "｛華碩 TUF Gaming VG279Q5A-W｝〈2H1P/IPS/200Hz/含喇叭/HDR10/白色〉",
        "price": 3288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 292,
+       "id": 291,
        "name": "｛華碩 TUF Gaming VG279QM5F｝〈2H1P/IPS/260Hz/含喇叭/HDR10〉",
        "price": 3688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 293,
+       "id": 292,
        "name": "｛華碩 ROG Strix XG279CNS｝〈1H1P1C/IPS/380Hz/HDR400/HDMI 2.1〉可升降旋轉",
        "price": 8888,
        "list_price": null,
@@ -21245,21 +21228,21 @@
      "label": "27吋(2560*1440)(16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 297,
+       "id": 296,
        "name": "｛MSI PRO MP273Q E14｝〈2H1P/IPS/144Hz/含喇叭〉",
        "price": 3988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 298,
+       "id": 297,
        "name": "｛MSI PRO MP273QW E14｝〈2H1P/IPS/144Hz/含喇叭/白色〉",
        "price": 3988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 299,
+       "id": 298,
        "name": "｛MSI PRO MP273QP E14｝〈2H1P/IPS/144Hz/含喇叭/HDR400〉可升降旋轉 (獨家款)▼下殺到 12/21 23:59",
        "price": 4111,
        "list_price": 4688,
@@ -21269,21 +21252,21 @@
        ]
       },
       {
-       "id": 300,
+       "id": 299,
        "name": "｛MSI Modern MD272QXPW｝〈1H1P1C/IPS/100Hz/含喇叭/HDR400/白色〉可升降旋轉",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 302,
+       "id": 301,
        "name": "｛MSI PRO MAX 271QPHW E14｝〈2H1P1C/IPS/144Hz/含喇叭/白色〉可升降旋轉",
        "price": 5990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 303,
+       "id": 302,
        "name": "｛MSI MAG 274QF X24｝〈2H1P/IPS/240Hz〉",
        "price": 5288,
        "list_price": 5490,
@@ -21293,7 +21276,7 @@
        ]
       },
       {
-       "id": 304,
+       "id": 303,
        "name": "｛MSI MAG 275QF E21｝〈2H1P/IPS/210Hz/HDR400〉",
        "price": 4288,
        "list_price": 4388,
@@ -21303,14 +21286,14 @@
        ]
       },
       {
-       "id": 305,
+       "id": 304,
        "name": "｛MSI MAG 274QPF E20｝〈2H1P1C/IPS/200Hz/HDR400〉可升降旋轉",
        "price": 4688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 306,
+       "id": 305,
        "name": "｛MSI MAG 275CQF E18｝〈2H1P/VA曲面/1500R/180Hz〉",
        "price": 4990,
        "list_price": null,
@@ -21319,42 +21302,42 @@
        ]
       },
       {
-       "id": 307,
+       "id": 306,
        "name": "｛MSI MAG 275CQPF｝〈2H1P/VA曲面/1500R/180Hz〉可升降",
        "price": 5090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 308,
+       "id": 307,
        "name": "｛MSI MAG 274QRFW E20｝〈2H1P/IPS/200Hz/HDR400/白色〉",
        "price": 5288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 309,
+       "id": 308,
        "name": "｛MSI MAG 275CQRF QD E2｝〈2H1P1C/VA曲面/1500R/180Hz〉",
        "price": 5990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 310,
+       "id": 309,
        "name": "｛MSI MAG 274QRFW X32｝〈2H1P/IPS/320Hz/HDR400/白色〉",
        "price": 6590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 311,
+       "id": 310,
        "name": "｛MSI MAG 274QPF X32｝〈2H1P/IPS/320Hz/HDR400〉",
        "price": 6590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 312,
+       "id": 311,
        "name": "｛MSI MAG 275CQDF X24｝〈2H1P/VA曲面/1500R/240Hz〉2K-240Hz/HD-400Hz 雙模式",
        "price": 5990,
        "list_price": 6990,
@@ -21364,7 +21347,7 @@
        ]
       },
       {
-       "id": 313,
+       "id": 312,
        "name": "｛MSI MAG 274CQPDF X32｝〈2H1P/VA曲面/1500R/240Hz〉2K-320Hz/HD-400Hz 雙模式",
        "price": 6990,
        "list_price": 7450,
@@ -21374,14 +21357,14 @@
        ]
       },
       {
-       "id": 314,
+       "id": 313,
        "name": "｛MSI MAG 272QP QD-OLED X24｝〈2H1P1C/OLED/240Hz/HDMI 2.1〉",
        "price": 10888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 315,
+       "id": 314,
        "name": "｛MSI MAG 274QP QD-OLED X24｝〈2H1P/OLED/240Hz/HDMI 2.1〉可升降旋轉",
        "price": 9999,
        "list_price": 12980,
@@ -21391,42 +21374,42 @@
        ]
       },
       {
-       "id": 316,
+       "id": 315,
        "name": "｛MSI MAG 272QP QD-OLED X50｝〈2H1P1C/OLED/500Hz/HDR500/HDMI 2.1〉",
        "price": 16900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 317,
+       "id": 316,
        "name": "｛MSI MPG 271QRX QD-OLED｝〈2H1P1C/OLED/360Hz/HDR400/HDMI 2.1〉",
        "price": 16900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 318,
+       "id": 317,
        "name": "｛MSI MPG 271QR QD-OLED X50｝〈2H1P1C/OLED/500Hz/HDR500/HDMI&DP 2.1〉",
        "price": 23900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 319,
+       "id": 318,
        "name": "｛MSI MPG 272QRF X36｝〈2H1P1C/IPS/360Hz/G-SYNC Pulsar/HDMI 2.1〉",
        "price": 23900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 320,
+       "id": 319,
        "name": "｛ViewSonic VG2708U-2K｝〈1H1P1C/IPS/75Hz/含喇叭〉可升降旋轉",
        "price": 5288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 321,
+       "id": 320,
        "name": "｛ViewSonic VP2766-2K｝〈1H1C/IPS/120Hz/含喇叭〉可升降旋轉",
        "price": 7488,
        "list_price": 7688,
@@ -21436,35 +21419,35 @@
        ]
       },
       {
-       "id": 322,
+       "id": 321,
        "name": "｛ViewSonic VX2758A-2K-PRO-4｝〈2H1P/IPS/180Hz〉",
        "price": 4988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 323,
+       "id": 322,
        "name": "｛ViewSonic XG2735-2K-W｝〈2H1P/IPS/210Hz/HDR400/白色〉可升降旋轉",
        "price": 4988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 324,
+       "id": 323,
        "name": "｛ViewSonic XG2738-2K-OLED｝〈2H2P/OLED/240Hz/HDR10/含喇叭〉可升降旋轉",
        "price": 11111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 325,
+       "id": 324,
        "name": "｛Acer SA272U P1｝〈1H1P/IPS/144Hz/含喇叭/HDR10〉",
        "price": 3888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 326,
+       "id": 325,
        "name": "｛Acer Nitro VG270U P6｝〈2H1P/IPS/144Hz/含喇叭/HDR10〉",
        "price": 3599,
        "list_price": 3999,
@@ -21474,7 +21457,7 @@
        ]
       },
       {
-       "id": 327,
+       "id": 326,
        "name": "｛Acer Nitro KG272U X2｝〈2H1P/IPS/210Hz/含喇叭/HDR10〉",
        "price": 3999,
        "list_price": 4099,
@@ -21484,7 +21467,7 @@
        ]
       },
       {
-       "id": 328,
+       "id": 327,
        "name": "｛Acer Nitro XV272U X2｝〈2H1P/IPS/210Hz/含喇叭/HDR400〉",
        "price": 4488,
        "list_price": 4788,
@@ -21494,7 +21477,7 @@
        ]
       },
       {
-       "id": 329,
+       "id": 328,
        "name": "｛Acer Nitro ED270U S3｝〈2H1P/VA曲面/1500R/180Hz/含喇叭/HDR10〉",
        "price": 4799,
        "list_price": 4999,
@@ -21504,21 +21487,21 @@
        ]
       },
       {
-       "id": 330,
+       "id": 329,
        "name": "｛Acer Nitro ED270U F｝〈2H1P/VA曲面/1500R/300Hz/含喇叭/HDR10/HDMI 2.1〉",
        "price": 5499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 331,
+       "id": 330,
        "name": "｛Acer Nitro ED270U F6｝〈2H1P/VA曲面/1500R/320Hz/含喇叭〉2K-320Hz/HD-400Hz 雙模式",
        "price": 5499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 332,
+       "id": 331,
        "name": "｛Acer Nitro GA271U P｝〈1H1P1C/IPS/180Hz/含喇叭/白色〉智慧螢幕",
        "price": 4888,
        "list_price": 6999,
@@ -21528,21 +21511,21 @@
        ]
       },
       {
-       "id": 333,
+       "id": 332,
        "name": "｛Acer Nitro KG271U X1｝〈2H1P/IPS/200Hz/含喇叭/HDR10〉",
        "price": 3999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 334,
+       "id": 333,
        "name": "｛Acer Nitro VG272U W2｝〈2H1P/IPS/240Hz/含喇叭/HDR400〉",
        "price": 4999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 336,
+       "id": 335,
        "name": "｛Acer Nitro VG270U Z1｝〈2H1P/IPS/270Hz/含喇叭/HDR10〉",
        "price": 4611,
        "list_price": 4688,
@@ -21552,14 +21535,14 @@
        ]
       },
       {
-       "id": 337,
+       "id": 336,
        "name": "｛Acer Nitro XV270U X1｝〈2H1P/IPS/200Hz/含喇叭HDR10/黑色〉可升降旋轉",
        "price": 4388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 338,
+       "id": 337,
        "name": "｛Acer Nitro XV270U X1w｝〈2H1P/IPS/200Hz/含喇叭HDR10/白色〉可升降旋轉",
        "price": 4388,
        "list_price": 4699,
@@ -21569,7 +21552,7 @@
        ]
       },
       {
-       "id": 339,
+       "id": 338,
        "name": "｛Acer Nitro XV272U X1｝〈2H1P/IPS/200Hz/含喇叭HDR400〉可升降旋轉",
        "price": 4088,
        "list_price": 4488,
@@ -21579,7 +21562,7 @@
        ]
       },
       {
-       "id": 340,
+       "id": 339,
        "name": "｛Acer Nitro VG270U Z2｝〈2H1P/IPS/275Hz/含喇叭HDR10/HDMI2.1〉",
        "price": 4688,
        "list_price": 4788,
@@ -21589,14 +21572,14 @@
        ]
       },
       {
-       "id": 341,
+       "id": 340,
        "name": "｛Acer Nitro XV272U W2｝〈2H1P/IPS/240Hz/含喇叭/HDR400〉可升降旋轉",
        "price": 5688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 343,
+       "id": 342,
        "name": "｛Acer Nitro XV270U Z1｝〈2H1P/IPS/270Hz/含喇叭/HDR10〉可升降旋轉",
        "price": 5288,
        "list_price": null,
@@ -21605,21 +21588,21 @@
        ]
       },
       {
-       "id": 344,
+       "id": 343,
        "name": "｛Acer Nitro XV272U Z2｝〈2H1P/IPS/275Hz/含喇叭/HDR400〉可升降旋轉",
        "price": 5588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 345,
+       "id": 344,
        "name": "｛Acer Nitro XV272U F3｝〈2H1P/IPS/300Hz/含喇叭/HDR400/HDMI 2.1〉300Hz高速更新率",
        "price": 6799,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 346,
+       "id": 345,
        "name": "｛Acer Nitro XV270U F3｝〈2H1P/IPS/320Hz/含喇叭/HDR10/HDMI 2.1〉320Hz高速更新率",
        "price": 5799,
        "list_price": null,
@@ -21628,14 +21611,14 @@
        ]
       },
       {
-       "id": 347,
+       "id": 346,
        "name": "｛Acer Nitro XV275U F2｝〈2H1P/IPS/320Hz/HDR1000〉Mini-LED 可升降旋轉",
        "price": 7999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 348,
+       "id": 347,
        "name": "｛Acer Predator XB273U X1｝〈2H1P/IPS/200Hz/含喇叭/HDR400〉可升降旋轉",
        "price": 4711,
        "list_price": 4999,
@@ -21645,14 +21628,14 @@
        ]
       },
       {
-       "id": 349,
+       "id": 348,
        "name": "｛Acer Predator X27U X2｝〈2H1P/OLED/240Hz/含喇叭/HDMI 2.1/無亮點〉",
        "price": 10999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 351,
+       "id": 350,
        "name": "｛Acer Predator X27U P2｝〈2H1P/OLED/144Hz/含喇叭/HDMI 2.1〉可升降旋轉",
        "price": 9111,
        "list_price": 10490,
@@ -21662,7 +21645,7 @@
        ]
       },
       {
-       "id": 352,
+       "id": 351,
        "name": "｛Acer Predator X27U W2｝〈2H1P/OLED/240Hz/含喇叭/HDMI 2.1〉可升降旋轉",
        "price": 9111,
        "list_price": 10999,
@@ -21672,7 +21655,7 @@
        ]
       },
       {
-       "id": 354,
+       "id": 353,
        "name": "｛Acer Predator X27U Z2｝〈2H1P/OLED/280Hz/含喇叭/HDR400/HDMI 2.1〉",
        "price": 11999,
        "list_price": null,
@@ -21681,42 +21664,42 @@
        ]
       },
       {
-       "id": 355,
+       "id": 354,
        "name": "｛Acer Predator XB273U F5｝〈2H1P/IPS/360Hz/含喇叭/HDMI 2.1/G-SYNC Pulsar〉",
        "price": 15999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 356,
+       "id": 355,
        "name": "｛Acer Predator X27U F3｝〈2H1P1C/OLED/480Hz/含喇叭/HDR10/HDMI 2.1/無亮點〉",
        "price": 17999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 357,
+       "id": 356,
        "name": "｛BenQ GW2790QP｝〈2H1P/IPS/144Hz/含喇叭〉光智慧 護眼提醒",
        "price": 4688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 358,
+       "id": 357,
        "name": "｛BenQ EW270Q｝〈1H1P1C/IPS/200Hz/含喇叭/HDR10/白色〉",
        "price": 5688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 360,
+       "id": 359,
        "name": "｛BenQ EW2790Q｝〈3H1C/IPS/100Hz/含喇叭/HDR10/白色〉光智慧.類瞳孔.可升降旋轉",
        "price": 7988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 361,
+       "id": 360,
        "name": "｛BenQ MOBIUZ EX271QP｝〈2H1P/260Hz/光智慧/含喇叭/HDR10〉",
        "price": 7988,
        "list_price": null,
@@ -21725,7 +21708,7 @@
        ]
       },
       {
-       "id": 362,
+       "id": 361,
        "name": "｛BenQ MOBIUZ EX271QM｝〈2H1P/320Hz/光智慧/含喇叭/HDR10〉可升降",
        "price": 8988,
        "list_price": null,
@@ -21734,42 +21717,42 @@
        ]
       },
       {
-       "id": 363,
+       "id": 362,
        "name": "｛BenQ MOBIUZ EX271QMZ｝〈2H1P/OLED/240Hz/HDR10〉",
        "price": 14888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 364,
+       "id": 363,
        "name": "｛BenQ MOBIUZ EX271QZ｝〈2H1P/OLED/500Hz/HDR500〉",
        "price": 16900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 366,
+       "id": 365,
        "name": "｛BenQ RD270Q｝〈1H1P1C/IPS/144Hz/含喇叭/HDR10〉可升降旋轉",
        "price": 9988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 367,
+       "id": 366,
        "name": "｛BenQ PD2706QN｝〈1H1P1C/IPS/含喇叭/HDR400〉可升降旋轉 Pantone色彩認證",
        "price": 9688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 368,
+       "id": 367,
        "name": "｛BenQ SW272Q｝〈2H1P1C/IPS/HDR10〉數位紙技術 SDI轉HDMI設備兼容性",
        "price": 25888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 369,
+       "id": 368,
        "name": "｛BenQ ZOWIE XQ2766X｝〈3H1P/TN/360Hz/HDMI 2.1〉DyAc 3動態清晰技術",
        "price": 29900,
        "list_price": 34900,
@@ -21779,14 +21762,14 @@
        ]
       },
       {
-       "id": 370,
+       "id": 369,
        "name": "｛PHILIPS 27E2N1500L｝〈1H1P/IPS/75Hz/HDR10〉",
        "price": 3088,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 371,
+       "id": 370,
        "name": "｛PHILIPS Evnia 27M3N3540Q｝〈2H1P/IPS/210Hz/HDR10〉",
        "price": 3688,
        "list_price": 4688,
@@ -21796,14 +21779,14 @@
        ]
       },
       {
-       "id": 372,
+       "id": 371,
        "name": "｛PHILIPS Evnia 27M2N3500PF｝〈2H1P/IPS/260Hz/HDR10〉",
        "price": 4988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 373,
+       "id": 372,
        "name": "｛PHILIPS Evnia 27M2N3500UK｝〈1H1P/IPS/300Hz/HDR400/HDMI2.1/圓偏光護眼〉",
        "price": 5988,
        "list_price": 6288,
@@ -21813,7 +21796,7 @@
        ]
       },
       {
-       "id": 374,
+       "id": 373,
        "name": "｛AOC Q27B36X｝〈1H1P/IPS/144Hz/HDR10〉",
        "price": 3488,
        "list_price": 3788,
@@ -21824,35 +21807,35 @@
        ]
       },
       {
-       "id": 375,
+       "id": 374,
        "name": "｛AOC Q27G42ZE｝〈1H1P/IPS/260Hz/HDR10〉",
        "price": 4288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 376,
+       "id": 375,
        "name": "｛AOC Q27G4SL/WS｝〈2H1P/IPS/320Hz/HDR400/HDMI2.1/圓偏光認證/白色〉",
        "price": 6999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 377,
+       "id": 376,
        "name": "｛AOC Q27G40XMN｝〈2H1P/VA/180Hz/Mini-LED〉",
        "price": 7388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 378,
+       "id": 377,
        "name": "｛AOC Q27G4ZMN｝〈2H1P/VA/240Hz/HDR1000/Mini-LED〉可升降旋轉",
        "price": 7988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 380,
+       "id": 379,
        "name": "｛AOC Q27G40ZDF｝〈1H1P/OLED/240Hz/HDR10〉",
        "price": 9111,
        "list_price": null,
@@ -21861,14 +21844,14 @@
        ]
       },
       {
-       "id": 382,
+       "id": 381,
        "name": "｛DELL SE2726D｝〈1H1P/IPS/144Hz〉",
        "price": 5111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 384,
+       "id": 383,
        "name": "｛DELL S2725DSM｝〈1H1P/IPS/144Hz/含喇叭/無亮點/四年保〉可升降旋轉",
        "price": 7499,
        "list_price": null,
@@ -21877,91 +21860,91 @@
        ]
       },
       {
-       "id": 385,
+       "id": 384,
        "name": "｛DELL S2725DC｝〈1H1P1C/IPS/144Hz/含喇叭/無亮點/四年保〉可升降旋轉",
        "price": 8488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 386,
+       "id": 385,
        "name": "｛DELL P2725D｝〈1H1P/IPS/100Hz/無亮點/四年保〉可升降旋轉",
        "price": 9250,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 387,
+       "id": 386,
        "name": "｛DELL P2725DE｝〈1H1P1C/IPS/100Hz/無亮點/四年保〉RJ-45介面.可升降旋轉",
        "price": 11599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 388,
+       "id": 387,
        "name": "｛DELL U2724D｝〈1H2P/IPS/120Hz/無亮點/四年保〉可升降旋轉",
        "price": 12500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 389,
+       "id": 388,
        "name": "｛DELL U2724DE｝〈1H2P2C/IPS/120Hz/無亮點/四年保〉RJ-45介面.可升降旋轉",
        "price": 16288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 390,
+       "id": 389,
        "name": "｛DELL Alienware AW2726DL｝〈1H1P/IPS/280Hz/HDMI 2.1〉可升降旋轉",
        "price": 6111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 392,
+       "id": 391,
        "name": "｛DELL Alienware AW2726DM｝〈2H1P/OLED/240Hz/HDR400/HDMI 2.1〉可升降旋轉",
        "price": 11888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 393,
+       "id": 392,
        "name": "｛LG UltraGear 27G610A-B｝〈2H1P/IPS/200Hz/HDR400〉可升降旋轉",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 394,
+       "id": 393,
        "name": "｛LG UltraGear 27GX790A-B｝〈2H1P/OLED/480Hz/HDR400/DP 2.1/二年保〉",
        "price": 22900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 395,
+       "id": 394,
        "name": "｛LG UltraGear 27GX790B-B｝〈2H1P/OLED/HDR500/二年保〉2K-540Hz/HD-720Hz 雙模",
        "price": 28900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 396,
+       "id": 395,
        "name": "｛三星 ViewFinity S6 S27F612EAC｝〈2H1P/IPS/100Hz〉可升降旋轉",
        "price": 4490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 397,
+       "id": 396,
        "name": "｛三星 ViewFinity S6 S27D606UAC｝〈1H1P1C/IPS/100Hz/HDR10〉可升降旋轉",
        "price": 8990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 398,
+       "id": 397,
        "name": "｛三星 Odyssey G5 S27CG552EC｝〈1H1P/VA曲面/1000R/165Hz/HDR10〉",
        "price": 4490,
        "list_price": 4990,
@@ -21971,42 +21954,42 @@
        ]
       },
       {
-       "id": 399,
+       "id": 398,
        "name": "｛三星 Odyssey G5 S27FG532EC｝〈1H1P/IPS/200Hz/HDR10〉",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 400,
+       "id": 399,
        "name": "｛三星 Odyssey G5 S27FG502EC｝〈1H1P/IPS/180Hz/HDR10〉可升降旋轉",
        "price": 5690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 401,
+       "id": 400,
        "name": "｛三星 Odyssey G5 S27HG552EC｝〈1H1P/VA曲面/1000R/180Hz/HDR10〉內洽驚喜價",
        "price": 5490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 402,
+       "id": 401,
        "name": "｛三星 Odyssey G5 S27FG502SC｝〈1H1P/OLED/180Hz/HDR10〉",
        "price": 9900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 403,
+       "id": 402,
        "name": "｛三星 Odyssey G6 S27FG602SC｝〈2H1P/OLED/500Hz/HDR500/HDMI 2.1〉",
        "price": 19900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 404,
+       "id": 403,
        "name": "｛技嘉 G27Q20T｝〈2H1P/IPS/210Hz/HDR10〉",
        "price": 4290,
        "list_price": null,
@@ -22015,35 +21998,35 @@
        ]
       },
       {
-       "id": 405,
+       "id": 404,
        "name": "｛技嘉 G27Q20｝〈2H1P/IPS/200Hz(OC 210Hz)/HDR10〉",
        "price": 4690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 406,
+       "id": 405,
        "name": "｛技嘉 M27Q2 QD｝〈2H1P1C/量子點/200Hz/HDR400〉可升降旋轉",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 407,
+       "id": 406,
        "name": "｛技嘉 M27Q2 QD ICE｝〈2H1P1C/量子點/200Hz/HDR400/白色〉可升降旋轉\"",
        "price": 6999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 408,
+       "id": 407,
        "name": "｛技嘉 M27QS｝〈1H1P1C/IPS/180Hz/HDR400〉Google TV 智慧螢幕",
        "price": 7666,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 409,
+       "id": 408,
        "name": "｛技嘉 GO27Q24｝〈2H1P1C/OLED/240Hz/HDR10〉可升降旋轉",
        "price": 10490,
        "list_price": null,
@@ -22052,7 +22035,7 @@
        ]
       },
       {
-       "id": 410,
+       "id": 409,
        "name": "｛技嘉 GO27Q24A｝〈2H1P/QD-OLED/240Hz/HDR10〉可升降旋轉",
        "price": 9278,
        "list_price": 10490,
@@ -22063,70 +22046,70 @@
        ]
       },
       {
-       "id": 411,
+       "id": 410,
        "name": "｛技嘉 GO27Q24G｝〈2H1P1C/WOLED/240Hz/HDR400〉可升降旋轉",
        "price": 11990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 412,
+       "id": 411,
        "name": "｛技嘉 MO27Q2A｝〈2H1P1C/OLED/280Hz/含喇叭/HDR400/HDMI 2.1〉可升降旋轉",
        "price": 14190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 413,
+       "id": 412,
        "name": "｛技嘉 MO27Q28GR｝〈2H1P1C/WOLED/280Hz/含喇叭/HDR500/HDMI 2.1/鏡面面板〉可升降旋轉",
        "price": 14211,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 414,
+       "id": 413,
        "name": "｛技嘉 FO27Q28G｝〈2H1P1C/WOLED/280Hz/HDR10/DP 2.1〉面板四年防烙印",
        "price": 16990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 416,
+       "id": 415,
        "name": "｛華碩 VA27AQ｝〈1A1H1P/IPS/含喇叭/HDR10〉",
        "price": 3688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 417,
+       "id": 416,
        "name": "｛華碩 VA27AQSE｝〈1A1H1P/IPS/含喇叭/HDR10〉可升降旋轉",
        "price": 4550,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 418,
+       "id": 417,
        "name": "｛華碩 ProArt PA278QGV｝〈1H1P/IPS/120Hz/含喇叭/無亮點〉可升降旋轉",
        "price": 5988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 419,
+       "id": 418,
        "name": "｛華碩 ProArt PA278CFRV｝〈1H2P1C/IPS/100Hz/含喇叭/HDR400/無亮點〉可升降旋轉",
        "price": 9888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 420,
+       "id": 419,
        "name": "｛華碩 ProArt PA278CGRV｝〈1H2P1C/IPS/144Hz/含喇叭HDR400〉可升降旋轉",
        "price": 9878,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 421,
+       "id": 420,
        "name": "｛華碩 TUF Gaming VG27AQE5A｝〈2H1P/IPS/165Hz/含喇叭〉",
        "price": 3988,
        "list_price": null,
@@ -22135,105 +22118,105 @@
        ]
       },
       {
-       "id": 422,
+       "id": 421,
        "name": "｛華碩 TUF Gaming VG27AQ5A｝〈2H1P/IPS/210Hz/含喇叭/HDR10〉",
        "price": 4288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 423,
+       "id": 422,
        "name": "｛華碩 TUF Gaming VG27AQL5A｝〈2H1P/IPS/210Hz/含喇叭/HDR400〉可升降旋轉",
        "price": 4688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 424,
+       "id": 423,
        "name": "｛華碩 TUF Gaming VG27AQL5A-W｝〈2H1P/IPS/210Hz/含喇叭/HDR400/白色〉可升降旋轉",
        "price": 4688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 425,
+       "id": 424,
        "name": "｛華碩 TUF Gaming VG27AQ5F｝〈2H1P/IPS/220Hz/含喇叭/HDR10〉",
        "price": 4588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 426,
+       "id": 425,
        "name": "｛華碩 TUF Gaming VG27AQL5F｝〈2H1P/IPS/220Hz/含喇叭/HDR400〉",
        "price": 4988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 427,
+       "id": 426,
        "name": "｛華碩 TUF Gaming VG27AQME5F｝〈2H1P/IPS/255Hz/含喇叭/HDR10〉",
        "price": 5111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 428,
+       "id": 427,
        "name": "｛華碩 TUF Gaming VG27WQ5F｝〈2H1P/VA曲面/220Hz/含喇叭/HDR10〉三模切換",
        "price": 5988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 429,
+       "id": 428,
        "name": "｛華碩 TUF Gaming VG27AQM5A｝〈2H1P/IPS/300Hz/含喇叭/HDR10/HDMI 2.1〉",
        "price": 5988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 430,
+       "id": 429,
        "name": "｛華碩 TUF Gaming VG27AQM5F｝〈2H1P1C/IPS/320Hz/含喇叭/HDR10/HDMI 2.1〉",
        "price": 6988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 431,
+       "id": 430,
        "name": "｛華碩 ROG Strix XG27ACS｝〈1H1P1C/IPS/180Hz/HDR400〉",
        "price": 5218,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 432,
+       "id": 431,
        "name": "｛華碩 ROG Strix XG27ACSR｝〈1H1P1C/IPS/220Hz/HDR400〉",
        "price": 5688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 433,
+       "id": 432,
        "name": "｛華碩 ROG Strix XG27ACSR-W｝〈1H1P1C/IPS/220Hz/HDR400/白色〉",
        "price": 5688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 434,
+       "id": 433,
        "name": "｛華碩 ROG Strix XG27ACMES｝〈1H1P1C/IPS/255Hz/HDR400/〉",
        "price": 6618,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 435,
+       "id": 434,
        "name": "｛華碩 ROG Strix XG27ACMES-W｝〈1H1P1C/IPS/255Hz/HDR400/白色〉",
        "price": 6618,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 436,
+       "id": 435,
        "name": "｛華碩 ROG Strix XG27WCMS｝〈1H1P1C/VA曲面/1500R/280Hz/HDR400/HDMI 2.1〉",
        "price": 8111,
        "list_price": 9688,
@@ -22243,56 +22226,56 @@
        ]
       },
       {
-       "id": 437,
+       "id": 436,
        "name": "｛華碩 ROG Strix XG27AQDMGR｝〈2H1P/WOLED/240Hz/HDR400/HDMI 2.1〉可升降旋轉",
        "price": 13888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 438,
+       "id": 437,
        "name": "｛華碩 ROG Strix XG27AQDMES｝〈2H1P/OLED/240Hz/HDR10/HDMI2.1〉",
        "price": 9999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 439,
+       "id": 438,
        "name": "｛華碩 ROG Strix XG27AQWMG｝〈2H1P/WOLED/280Hz/HDR500/HDMI 2.1〉可升降旋轉",
        "price": 13888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 440,
+       "id": 439,
        "name": "｛華碩 ROG Strix XG27ACDMS｝〈1H1P1C/OLED/280Hz/HDR400/HDMI 2.1〉可升降旋轉",
        "price": 13888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 441,
+       "id": 440,
        "name": "｛華碩 ROG Strix XG27AQDNG｝〈2H1P/OLED/360Hz/HDR400/HDMI 2.1〉",
        "price": 17888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 442,
+       "id": 441,
        "name": "｛華碩 ROG Strix XG27AQNGV｝〈2H1P/Ultrafast IPS/360Hz/G-Sync Pulsar/電競雙模〉可升降旋轉",
        "price": 16888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 444,
+       "id": 443,
        "name": "｛華碩 ROG Swift PG27AQWP-G 20周年限定版｝〈2H1P/OLED/HDR500〉2K-540Hz/HD-720Hz切換",
        "price": 32888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 445,
+       "id": 444,
        "name": "｛華碩 ROG Swift PG27AQWP-W｝〈2H1P/OLED/540Hz/HDR500/DP 2.1〉2K-540Hz/HD-720Hz切換",
        "price": 32888,
        "list_price": null,
@@ -22304,28 +22287,28 @@
      "label": "27吋(3840*2160)(4K 16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 449,
+       "id": 448,
        "name": "｛MSI PRO MP273UP E6｝〈2H1P/IPS/含喇叭〉",
        "price": 5488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 450,
+       "id": 449,
        "name": "｛MSI Modern MD272UPHW｝〈2H1P1C/IPS/含喇叭/HDR400/白色〉可升降旋轉",
        "price": 7490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 451,
+       "id": 450,
        "name": "｛MSI Modern MD272UPSW｝〈1H1P1C/IPS/含喇叭/白色〉智慧螢幕.可升降旋轉",
        "price": 6490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 453,
+       "id": 452,
        "name": "｛MSI PRO MAX 271UPXW12G｝〈2H1P2C/OLED/120Hz/含喇叭/白色〉可升降旋轉",
        "price": 21900,
        "list_price": 23900,
@@ -22335,21 +22318,21 @@
        ]
       },
       {
-       "id": 454,
+       "id": 453,
        "name": "｛MSI MAG 275UPD E14｝〈2H1P/IPS/含喇叭/HDMI 2.1〉4K-144Hz/FHD-288Hz切換",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 455,
+       "id": 454,
        "name": "｛MSI MAG 274UPDF E16M｝〈2H1P1C/IPS/HDR1000/HDMI 2.1〉Mini-LED.4K-160Hz/FHD-320Hz切換",
        "price": 11111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 456,
+       "id": 455,
        "name": "｛MSI MPG 274URDFW E16M｝〈2H1P1C/IPS/HDR1000/HDMI 2.1/白色〉Mini-LED.4K-160Hz/FHD-320Hz切換",
        "price": 14900,
        "list_price": 15900,
@@ -22359,49 +22342,49 @@
        ]
       },
       {
-       "id": 457,
+       "id": 456,
        "name": "｛MSI MAG 272UP QD-OLED E16｝〈2H1P1C/OLED/165Hz/HDR400/HDMI 2.1〉",
        "price": 16900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 458,
+       "id": 457,
        "name": "｛MSI MAG 272UP QD-OLED X24｝〈2H1P1C/OLED/240Hz/HDR400/HDMI 2.1〉",
        "price": 19900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 459,
+       "id": 458,
        "name": "｛MSI MPG 272URX QD-OLED｝〈2H1P1C/OLED/240Hz/HDR400/HDMI 2.1/DP 2.1〉可升降旋轉",
        "price": 24888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 460,
+       "id": 459,
        "name": "｛PHILIPS 27M2N8800｝〈2H1P/QD-OLED/240Hz/HDR400〉可升降 客訂廠商直送",
        "price": 24888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 461,
+       "id": 460,
        "name": "｛AOC U27B35｝〈2H1P/IPS/HDR10〉",
        "price": 5190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 462,
+       "id": 461,
        "name": "｛AOC U27B3CF｝〈1H1C/IPS/HDR10/含喇叭〉可升降支架",
        "price": 6399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 463,
+       "id": 462,
        "name": "｛AOC AGON AG277UX｝〈2H1P/IPS/HDR600〉4K-160Hz/FHD-320Hz 雙模 可升降旋轉",
        "price": 10888,
        "list_price": 12800,
@@ -22411,7 +22394,7 @@
        ]
       },
       {
-       "id": 464,
+       "id": 463,
        "name": "｛AOC AGON AG276UZD｝〈2H1P/OLED/240Hz/HDR400/DP 2.1/含喇叭〉",
        "price": 18880,
        "list_price": 19999,
@@ -22421,28 +22404,28 @@
        ]
       },
       {
-       "id": 465,
+       "id": 464,
        "name": "｛Acer SA272K｝〈2H1P/IPS/含喇叭〉",
        "price": 4688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 466,
+       "id": 465,
        "name": "｛Acer Nitro VG270K L1｝〈2H1P/IPS/含喇叭/HDR10〉4K-72Hz/FHD-144Hz切換",
        "price": 4999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 467,
+       "id": 466,
        "name": "｛Acer Nitro VG272K V3｝〈2H1P/IPS/含喇叭/HDR400/HDMI 2.1〉",
        "price": 7999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 468,
+       "id": 467,
        "name": "｛Acer Nitro VG270K V4｝〈2H1P/IPS/含喇叭/HDR10/HDMI 2.1〉4K-160Hz/FHD-320Hz切換",
        "price": 6211,
        "list_price": 6688,
@@ -22452,7 +22435,7 @@
        ]
       },
       {
-       "id": 469,
+       "id": 468,
        "name": "｛Acer Nitro XV272K V5｝〈2H1P/IPS/含喇叭/HDR400/HDMI 2.1〉4K-160Hz/FHD-320Hz搖控器一鍵切換",
        "price": 7588,
        "list_price": 7699,
@@ -22462,21 +22445,21 @@
        ]
       },
       {
-       "id": 470,
+       "id": 469,
        "name": "｛Acer ProCreator PE270KT｝〈2H1P1C/IPS/含喇叭/HDR400/觸控〉4K-72Hz/FHD-144Hz 雙模式",
        "price": 15980,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 471,
+       "id": 470,
        "name": "｛Acer Predator XB273K V7｝〈1H1P1C/160Hz/含喇叭/HDR400〉可升降旋轉",
        "price": 8999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 473,
+       "id": 472,
        "name": "｛Acer Predator X27 G2｝〈2H1P/QD-OLED/120Hz/含喇叭/HDR400〉可升降旋轉",
        "price": 17999,
        "list_price": 19999,
@@ -22486,14 +22469,14 @@
        ]
       },
       {
-       "id": 474,
+       "id": 473,
        "name": "｛BenQ MOBIUZ EX271UZ｝〈2H1P1C/OLED/240Hz/HDR400/HDMI 2.1/白色〉",
        "price": 26888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 476,
+       "id": 475,
        "name": "｛BenQ MA270U｝〈2H1C/IPS/含喇叭/HDR400〉可升降旋轉.即插即準的Mac顯色",
        "price": 14888,
        "list_price": null,
@@ -22502,14 +22485,14 @@
        ]
       },
       {
-       "id": 477,
+       "id": 476,
        "name": "｛BenQ MA270UP｝〈2H1C/IPS/含喇叭/HDR400/鏡面面板〉可升降旋轉.即插即準的Mac顯色",
        "price": 14798,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 478,
+       "id": 477,
        "name": "｛BenQ PD2705U｝〈1H1P1C/IPS/含喇叭/HDR10〉可升降旋轉.ICCsync色彩模式調整",
        "price": 9988,
        "list_price": 10888,
@@ -22519,28 +22502,28 @@
        ]
       },
       {
-       "id": 479,
+       "id": 478,
        "name": "｛BenQ PD2706U｝〈1H1P1C/IPS/含喇叭/HDR400〉可升降旋轉",
        "price": 13888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 480,
+       "id": 479,
        "name": "｛BenQ PD2706UA｝〈1H1P1C/IPS/含喇叭/HDR400〉Ergo支架.可升降旋轉",
        "price": 11888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 481,
+       "id": 480,
        "name": "｛BenQ PD2725U｝〈2H1P1C/IPS/含喇叭/HDR400〉可升降旋轉.高度Mac相容色彩",
        "price": 19888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 482,
+       "id": 481,
        "name": "｛BenQ PD2732U｝〈1H1P1C/IPS/HDR10〉可升降旋轉.高度Mac相容色彩",
        "price": 25888,
        "list_price": 26888,
@@ -22550,14 +22533,14 @@
        ]
       },
       {
-       "id": 483,
+       "id": 482,
        "name": "｛BenQ PD2770U｝〈2H1P1C/IPS/HDR10〉可升降旋轉.內建校色器 (客訂)",
        "price": 58888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 484,
+       "id": 483,
        "name": "｛BenQ SW272U｝〈2H1P1C/IPS/HDR10〉數位紙技術.SDI轉HDMI設備兼容性",
        "price": 48888,
        "list_price": null,
@@ -22566,21 +22549,21 @@
        ]
       },
       {
-       "id": 486,
+       "id": 485,
        "name": "｛DELL P2723QE｝〈1H1P1C/IPS/四年保〉RJ-45介面.可升降旋轉",
        "price": 15788,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 487,
+       "id": 486,
        "name": "｛DELL P2725QE｝〈1H1P1C/IPS/100Hz/無亮點/四年保〉RJ-45介面.可升降旋轉",
        "price": 14111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 488,
+       "id": 487,
        "name": "｛DELL S2725QS｝〈2H1P/IPS/120Hz/含喇叭/HDMI 2.1/無亮點/四年保〉可升降旋轉",
        "price": 9599,
        "list_price": null,
@@ -22589,105 +22572,105 @@
        ]
       },
       {
-       "id": 489,
+       "id": 488,
        "name": "｛DELL U2725QE｝〈1H1P1C/IPS/120Hz/HDR600/HDMI 2.1/無亮點/四年保〉RJ-45介面.可升降旋轉",
        "price": 24888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 490,
+       "id": 489,
        "name": "｛DELL Alienware AW2725Q｝〈2H1P/OLED/240Hz/HDR400/HDMI 2.1/無亮點〉可升降旋轉",
        "price": 32888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 491,
+       "id": 490,
        "name": "｛LG UltraFine 27UP850K-W｝〈2H1P1C/IPS/含喇叭/HDR400〉可升降旋轉",
        "price": 11900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 492,
+       "id": 491,
        "name": "｛LG 27U730SA-W｝〈2H1C/IPS/含喇叭/HDR10/白色〉智慧螢幕.支援Airplay",
        "price": 9810,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 493,
+       "id": 492,
        "name": "｛LG UltraGear 27G850A-B｝〈2H1P/IPS/HDR600/HDMI 2.1/DP 2.1〉4K-240Hz/FHD-480Hz切換",
        "price": 14900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 494,
+       "id": 493,
        "name": "｛ViewSonic VA2708-4K-MHD｝〈2H1P/IPS/含喇叭/HDR10〉",
        "price": 8200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 495,
+       "id": 494,
        "name": "｛ViewSonic VG2719U-4K｝〈2H1P1C/IPS/含喇叭/HDR10〉可升降旋轉",
        "price": 7790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 496,
+       "id": 495,
        "name": "｛ViewSonic VX2740D-4K｝〈2H1P1C/IPS/HDR10/無亮點〉4K-160Hz/FHD-320Hz 雙模式",
        "price": 6909,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 497,
+       "id": 496,
        "name": "｛ViewSonic XG275D1-4K｝〈2H1P1C/IPS/含喇叭/HDR10/無亮點/HDMI 2.1〉4K-160Hz/FHD-320Hz切換",
        "price": 12888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 499,
+       "id": 497,
        "name": "｛三星 ViewFinity S7 S27D706EAC｝〈1H1P/IPS/HDR10〉",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 500,
+       "id": 498,
        "name": "｛三星 ViewFinity S7 S27H704EAC｝〈1H1P/IPS/HDR10〉",
        "price": 7990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 501,
+       "id": 499,
        "name": "｛三星 ViewFinity S8 S27D806UAC｝〈1H1P1C/IPS/HDR10〉可升降旋轉",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 502,
+       "id": 500,
        "name": "｛三星 ViewFinity S8 S27H802UAC｝〈1H1P1C/IPS/HDR10〉可升降旋轉",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 503,
+       "id": 501,
        "name": "｛三星 Odyssey G7 S27FG706EC｝〈2H1P/IPS/HDR10/HDMI 2.1〉4K-180Hz/FHD-360Hz切換",
        "price": 13900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 504,
+       "id": 502,
        "name": "｛三星 Odyssey G8 S27HG802SC｝〈2H1P1C/OLED/240Hz/HDR400/DP 2.1〉可升降旋轉",
        "price": 23900,
        "list_price": 25900,
@@ -22697,119 +22680,119 @@
        ]
       },
       {
-       "id": 506,
+       "id": 504,
        "name": "｛三星 Odyssey 3D S27FG900XC｝〈2H1P/IPS/165Hz/HDR10〉3D螢幕 [內洽驚喜價]",
        "price": 39900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 507,
+       "id": 505,
        "name": "｛技嘉 GS27U｝〈2H1P/IPS/160Hz/HDR400/HDMI 2.1〉",
        "price": 7511,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 508,
+       "id": 506,
        "name": "｛技嘉 M27UP｝〈2H1P1C/IPS/含喇叭/HDR400/HDMI 2.1〉4K-160Hz/FHD-320Hz切換",
        "price": 8490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 509,
+       "id": 507,
        "name": "｛技嘉 M27UP ICE｝〈2H1P1C/IPS/含喇叭/HDR400/HDMI 2.1/白色〉4K-160Hz/FHD-320Hz切換",
        "price": 8868,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 510,
+       "id": 508,
        "name": "｛技嘉 MO27U2｝〈2H1P1C/OLED/240Hz/含喇叭/HDR400/HDMI 2.1〉可升降旋轉",
        "price": 19900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 511,
+       "id": 509,
        "name": "｛華碩 VA27UQSB｝〈2H1P/IPS/含喇叭/HDR10〉可升降旋轉",
        "price": 8290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 512,
+       "id": 510,
        "name": "｛華碩 ProArt PA279CRV｝〈2H2P1C/IPS/含喇叭/HDR400/無亮點〉可升降旋轉",
        "price": 10618,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 513,
+       "id": 511,
        "name": "｛華碩 ProArt PA279CDV｝〈1H2P1C/OLED/120Hz/含喇叭/KVM/HDR10〉可升降旋轉",
        "price": 24900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 514,
+       "id": 512,
        "name": "｛華碩 ProArt PA27USD｝〈2H1P1TB4/OLED/240Hz/HDR400/Thunderbolt 4〉可升降旋轉",
        "price": 59888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 515,
+       "id": 513,
        "name": "｛華碩 ZenScreen MS27UC｝〈1H1P1C/IPS/含喇叭/HDR400〉智慧螢幕",
        "price": 8988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 516,
+       "id": 514,
        "name": "｛華碩 ROG Strix XG27UCSR｝〈1H1P1C/IPS/HDR400/HDMI 2.1〉4K-160Hz/FHD-324Hz切換",
        "price": 7688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 517,
+       "id": 515,
        "name": "｛華碩 ROG Strix XG27UCGR｝〈1H1P1C/IPS/HDR400/HDMI 2.1〉4K-162Hz/FHD-485Hz切換",
        "price": 9988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 518,
+       "id": 516,
        "name": "｛華碩 ROG Strix XG27UCGR-W｝〈1H1P1C/IPS/HDR400/白色〉4K-162Hz/FHD-485Hz切換",
        "price": 9988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 519,
+       "id": 517,
        "name": "｛華碩 ROG Strix XG27UCGR-G｝〈1H1P1C/IPS/HDR400〉影之刃零限定版 可升降 雙模",
        "price": 12988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 521,
+       "id": 519,
        "name": "｛華碩 ROG Strix XG27UCMG｝〈1H1P1C/IPS/HDR400〉4K-240Hz/QHD-400Hz/FHD-488Hz",
        "price": 14888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 523,
+       "id": 521,
        "name": "｛華碩 ROG Strix XG27UQDMS｝〈2H1P/OLED/240Hz/HDR400/HDMI 2.1〉",
        "price": 19888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 524,
+       "id": 522,
        "name": "｛華碩 ROG Swift PG27UCWM｝〈2H1P1C/WOLED/240Hz/HDR400〉4K-240Hz/FHD-480Hz 雙模式",
        "price": 29888,
        "list_price": null,
@@ -22821,14 +22804,14 @@
      "label": "27吋(5120*2880)(5K 16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 528,
+       "id": 526,
        "name": "｛MSI MAG 271KPD7｝〈2H1P1C/IPS/HDR400/HDMI 2.1〉5K-75Hz/2K-300Hz切換",
        "price": 15900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 529,
+       "id": 527,
        "name": "｛Samsung ViewFinity S8 S27H802EFA｝〈1H1P1C/IPS/HDR10〉",
        "price": 17900,
        "list_price": 19900,
@@ -22840,7 +22823,7 @@
        ]
       },
       {
-       "id": 530,
+       "id": 528,
        "name": "｛三星 Odyssey G8 S27HG806EF｝〈2H1P/IPS/HDR10〉5K-180Hz/QHD-360Hz切換",
        "price": 17900,
        "list_price": 19900,
@@ -22850,14 +22833,14 @@
        ]
       },
       {
-       "id": 532,
+       "id": 530,
        "name": "｛BenQ MA270S｝〈1H1C/IPS/70Hz/含喇叭/HDR400/Thunderbolt 4/鏡面面板〉可升降旋轉",
        "price": 32888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 534,
+       "id": 532,
        "name": "｛BenQ PD2730S｝〈1H1P1C/IPS/含喇叭/HDR400/HDMI 2.1〉可升降旋轉",
        "price": 35888,
        "list_price": 36888,
@@ -22868,28 +22851,28 @@
        ]
       },
       {
-       "id": 535,
+       "id": 533,
        "name": "｛華碩 ProArt PA27JCV｝〈1H1P1C/IPS/含喇叭/HDR500/HDMI 2.1/無亮點〉可升降旋轉\"",
        "price": 18648,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 536,
+       "id": 534,
        "name": "｛華碩 ROG Strix XG27JCG｝〈2H1P1C/IPS/HDR600〉5K-180Hz/QHD-330Hz 雙模式",
        "price": 16888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 538,
+       "id": 536,
        "name": "｛華碩 ROG Strix XG27JCEG｝〈2H1P1C/IPS/HDR400〉5K80Hz/QHD-320Hz 雙模式",
        "price": 22888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 540,
+       "id": 538,
        "name": "｛Acer ProCreator PE270XT｝〈2H1P1C/IPS/含喇叭/HDR600/HDMI 2.1/視訊〉",
        "price": 19999,
        "list_price": null,
@@ -22901,14 +22884,14 @@
      "label": "28吋(3840*2160)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 543,
+       "id": 541,
        "name": "｛BenQ RD280U｝〈1H1P1C/IPS/含喇叭/HDR400〉光智慧2.0及智能光技術.Coding模式",
        "price": 14888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 544,
+       "id": 542,
        "name": "｛BenQ RD280UG｝〈1H1P1C/IPS/120Hz/含喇叭/HDR400/HDMI 2.1/可升降旋轉〉▼下殺到 12/30 23:59",
        "price": 19888,
        "list_price": null,
@@ -22922,14 +22905,14 @@
      "label": "29吋(2560*1080)(21:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 547,
+       "id": 545,
        "name": "｛ViewSonic VA2932-MHD｝〈2H1P/IPS/含喇叭/HDR10〉",
        "price": 5488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 548,
+       "id": 546,
        "name": "｛LG 29U511A-B｝〈1H1P/IPS/100Hz/HDR10〉",
        "price": 4690,
        "list_price": null,
@@ -22941,49 +22924,49 @@
      "label": "32吋(1920*1080)(16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 552,
+       "id": 550,
        "name": "｛MSI MAG 32C6X｝〈2H1P/VA曲面/1500R/250Hz〉",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 553,
+       "id": 551,
        "name": "｛MSI G32C4X｝〈2H1P/VA曲面/1500R/250Hz〉",
        "price": 5490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 554,
+       "id": 552,
        "name": "｛PHILIPS 32E1N1100L｝〈1A1H/VA/100Hz〉",
        "price": 4088,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 555,
+       "id": 553,
        "name": "｛Acer SA322Q P1｝〈1A1H/IPS/144Hz〉",
        "price": 4299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 556,
+       "id": 554,
        "name": "｛Acer SH322Q P0｝〈1A1H/VA/144Hz〉",
        "price": 4499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 557,
+       "id": 555,
        "name": "｛Acer Nitro ED320QR S3｝〈2H1P/VA曲面/1500R/180Hz/含喇叭/HDR10〉",
        "price": 4999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 558,
+       "id": 556,
        "name": "｛Acer Nitro ED320Q W0｝〈2H1P/VA曲面/1500R/240Hz/含喇叭/HDR10〉",
        "price": 4911,
        "list_price": 4999,
@@ -22993,42 +22976,42 @@
        ]
       },
       {
-       "id": 560,
+       "id": 558,
        "name": "｛AOPEN 32HC5QR S3｝〈2H1P/VA曲面/1500R/180Hz/含喇叭〉",
        "price": 4999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 561,
+       "id": 559,
        "name": "｛AOPEN 32HC5QR W0｝〈2H1P/VA曲面/1500R/240Hz/含喇叭〉",
        "price": 4799,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 562,
+       "id": 560,
        "name": "｛ViewSonic VX3276-MHD-3｝〈1A1H1P/IPS/含喇叭/HDR10/無亮點〉金屬質感底座",
        "price": 4490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 563,
+       "id": 561,
        "name": "｛ViewSonic VA3209-MH｝〈1A1H/IPS/含喇叭〉",
        "price": 4688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 564,
+       "id": 562,
        "name": "｛華碩 VA329HE｝〈1A2H/IPS〉32吋入門款",
        "price": 4540,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 565,
+       "id": 563,
        "name": "｛華碩 VA329QG3｝〈1A2H/VA/180Hz/HDR10〉",
        "price": 5688,
        "list_price": 5988,
@@ -23038,28 +23021,28 @@
        ]
       },
       {
-       "id": 566,
+       "id": 564,
        "name": "｛三星 M5 S32FM500EC｝〈2H/VA/含喇叭/HDR10〉智慧螢幕",
        "price": 8990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 567,
+       "id": 565,
        "name": "｛三星 M5 S32FM501EC｝〈2H/VA/含喇叭/HDR10/白色〉智慧螢幕",
        "price": 8990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 568,
+       "id": 566,
        "name": "｛三星 M5 S32FM500EC-FollowMe｝〈2H/VA/含喇叭/HDR10〉移動式智慧聯網螢幕組",
        "price": 11990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 570,
+       "id": 568,
        "name": "｛三星 M5 S32FM501EC-FollowMe｝〈2H/VA/含喇叭/HDR10/白色〉移動式智慧聯網螢幕組",
        "price": 11990,
        "list_price": null,
@@ -23071,28 +23054,28 @@
      "label": "32吋(2560*1440)(16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 575,
+       "id": 573,
        "name": "｛MSI MAG 321CQF E18｝〈2H1P/VA曲面/1500R/180Hz〉",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 576,
+       "id": 574,
        "name": "｛MSI MAG 325QF E18V｝〈2H1P/VA/180Hz〉",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 577,
+       "id": 575,
        "name": "｛MSI MAG 325CQPF E18｝〈2H1P/VA曲面/1000R/180Hz〉",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 578,
+       "id": 576,
        "name": "｛Acer SA322QU P0｝〈1H1P/IPS/144Hz/含喇叭/HDR10〉▼下殺到 12/13 23:59",
        "price": 4999,
        "list_price": 5399,
@@ -23102,21 +23085,21 @@
        ]
       },
       {
-       "id": 579,
+       "id": 577,
        "name": "｛Acer Nitro XZ322QU V3｝〈2H1P/VA曲面/1500R/180Hz/含喇叭/HDR400〉",
        "price": 5699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 580,
+       "id": 578,
        "name": "｛PHILIPS Evnia 32M2C3500L｝〈2H1P/VA曲面/1500R/180Hz/HDR10〉",
        "price": 6388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 581,
+       "id": 579,
        "name": "｛PHILIPS Evnia 32M3C3540W｝〈2H1P/VA曲面/1000R/240Hz/HDR400〉",
        "price": 6488,
        "list_price": 6911,
@@ -23126,14 +23109,14 @@
        ]
       },
       {
-       "id": 582,
+       "id": 580,
        "name": "｛AOC CQ32G4E｝〈1H1P/VA曲面/1500R/180Hz/HDR10〉",
        "price": 5388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 583,
+       "id": 581,
        "name": "｛AOPEN 32HC5QUR S3｝〈2H1P/VA曲面/1500R/180Hz/HDR10/含喇叭〉",
        "price": 5699,
        "list_price": 5811,
@@ -23143,7 +23126,7 @@
        ]
       },
       {
-       "id": 584,
+       "id": 582,
        "name": "｛terra 3285W HA｝〈2H1P1C/VA曲面/1000R/180Hz/含喇叭/HDR10/HDMI 2.1〉",
        "price": 6988,
        "list_price": null,
@@ -23152,56 +23135,56 @@
        ]
       },
       {
-       "id": 585,
+       "id": 583,
        "name": "｛ViewSonic VA3209-2K-MHD｝〈2H1P/IPS/含喇叭/HDR10〉",
        "price": 5988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 586,
+       "id": 584,
        "name": "｛ViewSonic VX3276-2K-mhd-2｝〈2H2P/IPS/含喇叭/HDR10/無亮點〉金屬質感底座",
        "price": 6588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 587,
+       "id": 585,
        "name": "｛ViewSonic VX3218C-2K｝〈1H1P/VA曲面/1500R/165Hz/含喇叭/HDR10/無亮點〉",
        "price": 4999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 588,
+       "id": 586,
        "name": "｛三星 Odyssey G5 S32HG532EC｝〈2H1P/IPS/200Hz/HDR10〉",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 589,
+       "id": 587,
        "name": "｛三星 Odyssey G5 S32CG552EC｝〈1H1P/VA曲面/1000R/165Hz/HDR10〉",
        "price": 6690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 590,
+       "id": 588,
        "name": "｛三星 Odyssey G5 S32HG552EC｝〈1H1P/VA曲面/1000R/180Hz/HDR10〉",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 591,
+       "id": 589,
        "name": "｛三星 Odyssey G5 S32FG502EC｝〈1H1P/IPS/180Hz/HDR10〉可升降旋轉",
        "price": 7490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 592,
+       "id": 590,
        "name": "｛技嘉 GS32QCA｝〈2H1P/VA曲面/1500R/180Hz〉",
        "price": 5990,
        "list_price": null,
@@ -23210,14 +23193,14 @@
        ]
       },
       {
-       "id": 593,
+       "id": 591,
        "name": "｛華碩 TUF Gaming VG32WQ3B｝〈2H1P/VA曲面/1500R/180Hz/含喇叭/HDR10〉",
        "price": 6121,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 594,
+       "id": 592,
        "name": "｛華碩 ROG Strix XG32WCS｝〈1H1P1C/VA曲面/1500R/180Hz/HDR400〉",
        "price": 6988,
        "list_price": null,
@@ -23229,42 +23212,42 @@
      "label": "32吋(3840*2160)(4K 16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 598,
+       "id": 596,
        "name": "｛MSI MAG 321UPD E14｝〈2H1P/IPS/HDMI 2.1〉4K-144Hz/FHD-288Hz切換",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 599,
+       "id": 597,
        "name": "｛MSI MAG 322URDF E16｝〈2H1P/IPS/HDR400/HDMI 2.1〉4K-160Hz/FHD-320Hz切換",
        "price": 13050,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 600,
+       "id": 598,
        "name": "｛MSI MPG 322URX QD-OLED｝〈2H1P1C/OLED/240Hz/HDR400/HDMI 2.1/DP 2.1〉",
        "price": 22900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 601,
+       "id": 599,
        "name": "｛MSI MPG 321CURX QD-OLED｝〈2H1P1C/OLED曲面/1700R/240Hz/HDR400/HDMI 2.1〉",
        "price": 29900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 602,
+       "id": 600,
        "name": "｛MSI MPG 322UR QD-OLED X24｝〈2H1P1C/OLED/240Hz/HDR500/HDMI 2.1/DP 2.1〉",
        "price": 29888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 603,
+       "id": 601,
        "name": "｛MSI MAG 321UP QD-OLED X24｝〈2H1P1C/OLED/240Hz/HDR500/HDMI 2.1〉",
        "price": 25900,
        "list_price": 29900,
@@ -23275,42 +23258,42 @@
        ]
       },
       {
-       "id": 604,
+       "id": 602,
        "name": "｛PHILIPS 32M2N8900｝〈2H1P/QD-OLED/240Hz/HDR400〉可升降 客訂廠商直送",
        "price": 25888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 605,
+       "id": 603,
        "name": "｛AOC U32V11N｝〈2H1P/VA/HDR10〉",
        "price": 6799,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 606,
+       "id": 604,
        "name": "｛AOPEN amadana 32ACA1QK W｝〈1H1C/含喇叭/智慧螢幕/可以移動式支架〉",
        "price": 21900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 607,
+       "id": 605,
        "name": "｛Acer SA322QK｝〈2H1P/VA/含喇叭/HDR10〉",
        "price": 5999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 608,
+       "id": 606,
        "name": "｛Acer Nitro XV320QK V4｝〈2H1P/IPS/含喇叭/HDR10/HDMI 2.1〉4K-160Hz/FHD-320Hz切換",
        "price": 10999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 609,
+       "id": 607,
        "name": "｛Acer Predator X32 V2｝〈2H1P/OLED/165Hz/含喇叭/HDR400/HDMI 2.1/無亮點〉",
        "price": 17188,
        "list_price": 17290,
@@ -23320,14 +23303,14 @@
        ]
       },
       {
-       "id": 610,
+       "id": 608,
        "name": "｛Acer Predator X32 X2｝〈2H1P/OLED/240Hz/含喇叭/HDR400/HDMI 2.1/無亮點〉",
        "price": 18888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 612,
+       "id": 610,
        "name": "｛Acer ProCreator PE320QK P｝〈2H1P1C/OLED/165Hz/含喇叭/HDR400/專業色彩認證〉",
        "price": 20999,
        "list_price": 22900,
@@ -23337,7 +23320,7 @@
        ]
       },
       {
-       "id": 613,
+       "id": 611,
        "name": "｛Acer ProCreator PE320QK X｝〈2H1P1C/OLED/240Hz/含喇叭/HDR400/專業色彩認證〉",
        "price": 28111,
        "list_price": 29900,
@@ -23347,35 +23330,35 @@
        ]
       },
       {
-       "id": 615,
+       "id": 613,
        "name": "｛BenQ RD320U｝〈2H1P1C/IPS/含喇叭/HDR400〉智能光技術.Coding模式",
        "price": 19888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 617,
+       "id": 615,
        "name": "｛BenQ EW3290U｝〈3H1C/IPS/含喇叭/HDR400/白色〉光智慧.類瞳孔.可升降旋轉",
        "price": 14500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 618,
+       "id": 616,
        "name": "｛BenQ MA320U｝〈2H1C/IPS/含喇叭/HDR600〉可升降旋轉.即插即準的Mac顯色",
        "price": 18888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 619,
+       "id": 617,
        "name": "｛BenQ MA320UP｝〈2H1C/IPS/含喇叭/HDR600/鏡面〉可升降旋轉.即插即準的Mac顯色",
        "price": 18888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 620,
+       "id": 618,
        "name": "｛BenQ MA320UG｝〈2H1C/IPS/120Hz/含喇叭/HDR400/鏡面/Thunderbolt 4〉可升降旋轉▼下殺到 12/25 23:59",
        "price": 26888,
        "list_price": 29888,
@@ -23385,7 +23368,7 @@
        ]
       },
       {
-       "id": 622,
+       "id": 620,
        "name": "｛BenQ PV3200U｝〈3H1C/IPS/含喇叭/HDR400〉可升降旋轉.ICCsync色彩模式調整",
        "price": 18888,
        "list_price": 19888,
@@ -23395,140 +23378,140 @@
        ]
       },
       {
-       "id": 623,
+       "id": 621,
        "name": "｛BenQ PD3220U｝〈2H1P2C/IPS/含喇叭/HDR10〉可升降旋轉.高度Mac相容P3精準色彩",
        "price": 25888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 625,
+       "id": 623,
        "name": "｛BenQ MOBIUZ EX321UZ｝〈2H1P1C/OLED/240Hz/HDR500/DP 2.1〉",
        "price": 36888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 627,
+       "id": 625,
        "name": "｛DELL P3225QE｝〈1H1P1C/IPS/100Hz/無亮點/四年保〉RJ-45介面.可升降旋轉",
        "price": 18099,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 628,
+       "id": 626,
        "name": "｛DELL U3225QE｝〈1H1P1C/IPS/120Hz/HDR600/HDMI 2.1/無亮點/四年保〉RJ-45介面.可升降旋轉",
        "price": 29888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 629,
+       "id": 627,
        "name": "｛LG UltraFine 32UN880K-B｝〈2H1P1C/IPS/含喇叭/HDR10〉Ergo人體工學支架 (C 型夾桌式)",
        "price": 12900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 630,
+       "id": 628,
        "name": "｛LG UltraFine 32UQ85RV-W｝〈2H1P1C/IPS/含喇叭/HDR400〉內附可拆卸校色器",
        "price": 18490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 631,
+       "id": 629,
        "name": "｛LG 32U720SA-W｝〈2H1C/VA/含喇叭/HDR10/白色〉智慧螢幕.支援Airplay",
        "price": 11390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 632,
+       "id": 630,
        "name": "｛LG UltraGear 32GS95UV-W｝〈2H1P/OLED/含喇叭/HDR400/HDMI 2.1/白色/二年保〉4K-240Hz/FHD-480Hz單鍵切換",
        "price": 34900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 633,
+       "id": 631,
        "name": "｛ViewSonic VA3208-4K-MHD｝〈2H1P/VA/含喇叭/HDR10〉",
        "price": 9800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 634,
+       "id": 632,
        "name": "｛ViewSonic VG3208U-4K｝〈2H1P1C/VA/含喇叭/HDR10〉",
        "price": 9999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 636,
+       "id": 633,
        "name": "｛三星 Smart M7 S32FM702UC｝〈2H1C/VA/含喇叭/HDR10/〉智慧螢幕",
        "price": 10990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 637,
+       "id": 634,
        "name": "｛三星 Smart M7 S32FM702UC-FollowMe｝〈2H1C/VA/含喇叭/HDR10/〉移動式智慧聯網螢幕組",
        "price": 13990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 638,
+       "id": 635,
        "name": "｛三星 Smart M7 S32FM703UC｝〈2H1C/VA/含喇叭/HDR10/白色〉智慧螢幕",
        "price": 10990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 639,
+       "id": 636,
        "name": "｛三星 Smart M7 S32FM703UC-FollowMe｝〈2H1C/VA/含喇叭/HDR10/白色〉移動式智慧聯網螢幕組",
        "price": 13990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 640,
+       "id": 637,
        "name": "｛三星 Smart M8 S32FM803UC｝〈1H1C/VA/含喇叭/HDR10/白色〉AI智慧螢幕",
        "price": 12900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 641,
+       "id": 638,
        "name": "｛三星 Smart M9 S32FM902SC｝〈1H1P1C/OLED/165Hz/含喇叭/HDR400〉AI智慧螢幕 *客訂",
        "price": 39990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 642,
+       "id": 639,
        "name": "｛三星 ViewFinity S7 S32H704EAC｝〈1H1P/VA/HDR10〉",
        "price": 8990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 643,
+       "id": 640,
        "name": "｛三星 ViewFinity S8 S32H802UAC｝〈1H1P1C/VA/HDR10〉可升降旋轉",
        "price": 10990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 644,
+       "id": 641,
        "name": "｛三星 Odyssey G7 S32HG732SC｝〈1H1P/OLED/165Hz/HDR400〉4K-165Hz/FHD-330Hz切換",
        "price": 19990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 646,
+       "id": 643,
        "name": "｛三星 Odyssey G8 S32FG812SC｝〈2H1P/OLED/240Hz/HDR400/HDMI 2.1〉可升降旋轉",
        "price": 22900,
        "list_price": null,
@@ -23537,42 +23520,42 @@
        ]
       },
       {
-       "id": 647,
+       "id": 644,
        "name": "｛三星 Odyssey G8 S32HG802SC｝〈2H1P1C/OLED/240Hz/HDR500/DP 2.1〉可升降旋轉",
        "price": 27900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 648,
+       "id": 645,
        "name": "｛技嘉 MO32U2｝〈2H1P1C/OLED/240Hz/含喇叭/HDR400/HDMI 2.1〉",
        "price": 18888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 649,
+       "id": 646,
        "name": "｛技嘉 MO32U24｝〈2H1P1C/OLED/240Hz/含喇叭/HDR500/HDMI 2.1〉可升降旋轉",
        "price": 27900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 650,
+       "id": 647,
        "name": "｛技嘉 AORUS FO32U2｝〈2H1P1C/OLED/240Hz/含喇叭/HDR400/HDMI 2.1〉",
        "price": 25900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 651,
+       "id": 648,
        "name": "｛華碩 VP327Q｝〈2H1P/VA/含喇叭/HDR10〉",
        "price": 6888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 652,
+       "id": 649,
        "name": "｛華碩 ROG Strix XG32UCG｝〈1H1P1C/IPS/HDR400/HDMI 2.1〉4K-160Hz/FHD-320Hz一鍵切換",
        "price": 12988,
        "list_price": null,
@@ -23581,56 +23564,56 @@
        ]
       },
       {
-       "id": 653,
+       "id": 650,
        "name": "｛華碩 ROG Strix XG32UCWG｝〈2H1P1C/OLED/HDR400/HDMI 2.1〉4K-165Hz/FHD-330Hz一鍵切換",
        "price": 19888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 654,
+       "id": 651,
        "name": "｛華碩 ROG Strix XG32UCWMG｝〈2H1P1C/OLED/HDR400/HDMI 2.1〉4K-240Hz/FHD-480Hz一鍵切換",
        "price": 22618,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 655,
+       "id": 652,
        "name": "｛華碩 ROG Strix XG32UQDMS｝〈2H1P/OLED/240Hz/HDR400/HDMI 2.1〉",
        "price": 19888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 656,
+       "id": 653,
        "name": "｛華碩 ROG Strix XG32UQDS｝〈2H1P/QD-OLED/180Hz/HDR10〉支援PIP / PBP 可升降",
        "price": 19888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 658,
+       "id": 655,
        "name": "｛華碩 ROG Strix XG32UQWMS｝〈2H1P/WOLED/240Hz/HDR500〉4K-240Hz/FHD-480Hz一鍵切換",
        "price": 22888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 659,
+       "id": 656,
        "name": "｛華碩 ROG Swift PG32UCDM3｝〈2H1P1C/OLED/240Hz/HDR500/DP 2.1〉",
        "price": 29888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 660,
+       "id": 657,
        "name": "｛華碩 ROG Swift PG32UCWM｝〈2H1P1C/WOLED/240Hz/HDR400〉4K-240Hz/FHD-480Hz",
        "price": 32888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 661,
+       "id": 658,
        "name": "｛華碩 ProArt PA329CRV｝〈2H2P1C/IPS/含喇叭/HDR400/無亮點〉可升降旋轉",
        "price": 14888,
        "list_price": 14988,
@@ -23640,21 +23623,21 @@
        ]
       },
       {
-       "id": 662,
+       "id": 659,
        "name": "｛華碩 ProArt PA32UCE｝〈2H2P1C/IPS/含喇叭/HDR600/無亮點〉內建電動翻轉校色器",
        "price": 23600,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 663,
+       "id": 660,
        "name": "｛華碩 ProArt PA329CDV｝〈1H2P1C/OLED/120Hz/含喇叭/KVM/HDR10〉可升降旋轉",
        "price": 29888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 664,
+       "id": 661,
        "name": "｛華碩 ProArt PA32USD｝〈2H1P1TB4/OLED/240Hz/HDR400/Thunderbolt 4〉可升降旋轉",
        "price": 86888,
        "list_price": null,
@@ -23666,14 +23649,14 @@
      "label": "32吋(6016*3384)(6K 16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 667,
+       "id": 664,
        "name": "｛Acer ProCreator PE320QXT｝〈2H1P1C/IPS/含喇叭/HDR600/8M視訊鏡頭/10點觸控/專業色彩認證〉",
        "price": 25980,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 669,
+       "id": 665,
        "name": "｛三星 Odyssey G8 S32HG806ES｝〈2H1P/IPS/HDR10〉6K-165Hz/3K-330Hz 雙模式",
        "price": 27900,
        "list_price": null,
@@ -23685,7 +23668,7 @@
      "label": "34吋(2560*1080)(21:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 672,
+       "id": 668,
        "name": "｛LG UltraWide 34U511A-B｝〈1H1P/IPS/100Hz/HDR400〉",
        "price": 7490,
        "list_price": null,
@@ -23697,7 +23680,7 @@
      "label": "34吋(3440*1440)(21:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 676,
+       "id": 672,
        "name": "｛MSI PRO MP341CQW E12｝〈2H1P/VA曲面/1500R/120Hz/含喇叭/白色〉▼下殺到 12/21 23:59",
        "price": 5988,
        "list_price": 6588,
@@ -23708,28 +23691,28 @@
        ]
       },
       {
-       "id": 677,
+       "id": 673,
        "name": "｛MSI Modern MD342CQP｝〈2H1P1C/1ms/VA曲面/1500R/120Hz/含喇叭〉",
        "price": 7590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 678,
+       "id": 674,
        "name": "｛MSI Modern MD342CQPW｝〈2H1P1C/1ms/VA曲面/1500R/120Hz/含喇叭/白色〉",
        "price": 7990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 679,
+       "id": 675,
        "name": "｛MSI PRO MAX 341QPXW14G｝〈1H1P2C/ QD-OLED/KVM/144Hz/白色〉可升降",
        "price": 26900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 680,
+       "id": 676,
        "name": "｛MSI MAG 346CQ｝〈2H1P/VA曲面/1500R/180Hz〉",
        "price": 6666,
        "list_price": 6990,
@@ -23739,14 +23722,14 @@
        ]
       },
       {
-       "id": 681,
+       "id": 677,
        "name": "｛MSI MAG MAG 346CQDF E20｝〈2H1P/VA曲面/1500R〉2K-200Hz/HD-400Hz一鍵切換",
        "price": 7990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 682,
+       "id": 678,
        "name": "｛MSI MAG 345CQRF E20｝〈2H1P/VA曲面/1000R/200Hz〉",
        "price": 8392,
        "list_price": 8990,
@@ -23757,14 +23740,14 @@
        ]
       },
       {
-       "id": 683,
+       "id": 679,
        "name": "｛MSI MPG 346CQRF X24｝〈2H1P1C/VA曲面/1500R/240Hz/HDMI2.1〉",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 684,
+       "id": 680,
        "name": "｛MSI MAG 341CQP QD-OLED X28｝〈2H1P1C/OLED/280Hz/HDR500/HDMI 2.1〉",
        "price": 26900,
        "list_price": 29900,
@@ -23774,7 +23757,7 @@
        ]
       },
       {
-       "id": 685,
+       "id": 681,
        "name": "｛MSI MPG 341CQR QD-OLED X36｝〈2H1P1C/OLED曲面/1800R/360Hz/HDR500〉",
        "price": 32888,
        "list_price": 34888,
@@ -23784,14 +23767,14 @@
        ]
       },
       {
-       "id": 686,
+       "id": 682,
        "name": "｛Acer Nitro ED343CUR J0｝〈2H2P/VA曲面/1000R/120Hz/含喇叭/HDR10〉",
        "price": 5999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 687,
+       "id": 683,
        "name": "｛Acer Nitro ED340CUR J0｝〈2H1P/VA曲面/1500R/120Hz/含喇叭/HDR10〉",
        "price": 5888,
        "list_price": 5999,
@@ -23801,7 +23784,7 @@
        ]
       },
       {
-       "id": 688,
+       "id": 684,
        "name": "｛Acer Nitro ED340CUR X0｝〈2H2P/VA曲面/1500R/200Hz/含喇叭/HDR10〉",
        "price": 6599,
        "list_price": 6999,
@@ -23811,14 +23794,14 @@
        ]
       },
       {
-       "id": 689,
+       "id": 685,
        "name": "｛Acer Nitro XV345CUR X0｝〈2H2P/VA曲面/1000R/200Hz/含喇叭/HDR10〉",
        "price": 7299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 690,
+       "id": 686,
        "name": "｛Acer Nitro ED340CUR W0｝〈2H1P/VA曲面/1500R/240Hz/含喇叭/HDR10〉",
        "price": 7211,
        "list_price": 8499,
@@ -23828,7 +23811,7 @@
        ]
       },
       {
-       "id": 691,
+       "id": 687,
        "name": "｛Acer Nitro XZ340CUR W0｝〈2H1P/VA曲面/1500R/240Hz/含喇叭/HDR10〉可升降",
        "price": 7711,
        "list_price": 8699,
@@ -23838,77 +23821,77 @@
        ]
       },
       {
-       "id": 692,
+       "id": 688,
        "name": "｛Acer Predator X34 P3｝〈2H1P/曲面/1800R/144Hz/QD-OLED/HDR500〉可升降",
        "price": 20888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 694,
+       "id": 690,
        "name": "｛AOC CU34G4｝〈2H1P/VA/曲面/1500R/180Hz/HDR10〉",
        "price": 6499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 696,
+       "id": 692,
        "name": "｛AOC CU34G4H｝〈2H1P/VA/曲面/1500R/200Hz〉可升降 支援 PIP/PBP 智慧分割",
        "price": 6888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 698,
+       "id": 694,
        "name": "｛DELL P3424WE｝〈1H1P1C/IPS曲面/3800R/無亮點/四年保〉RJ-45介面",
        "price": 26888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 699,
+       "id": 695,
        "name": "｛LG UltraGear 34GX90SA-W｝〈2H1P1C/OLED曲面/800R/240Hz/含喇叭/HDR400/HDMI 2.1/白色/二年保〉智慧螢幕",
        "price": 29610,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 700,
+       "id": 696,
        "name": "｛技嘉 GS34WQCA｝〈2H1P/VA曲面/1500R/120Hz/HDR10〉",
        "price": 5990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 701,
+       "id": 697,
        "name": "｛技嘉 G34WQC2｝〈2H2P/VA曲面/1500R/200Hz/HDR400/含喇叭〉可升降",
        "price": 7990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 702,
+       "id": 698,
        "name": "｛ViewSonic VX3480-2K-PRO｝〈2H1P/VA/165Hz/HDR10/無亮點〉",
        "price": 9088,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 703,
+       "id": 699,
        "name": "｛三星 ViewFinity S6 S34C652UAC｝〈1H1P1C/VA曲面/1000R/100Hz/含喇叭/HDR10〉",
        "price": 13490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 704,
+       "id": 700,
        "name": "｛三星 Odyssey G5 S34HG552EC｝〈1H1P/VA曲面/1000R/180Hz/HDR10〉",
        "price": 8990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 705,
+       "id": 701,
        "name": "｛三星 Odyssey G8 S34DG852SC｝〈2H1P/OLED/曲面/1800R/175Hz/含喇叭〉智慧螢幕",
        "price": 22900,
        "list_price": null,
@@ -23917,42 +23900,42 @@
        ]
       },
       {
-       "id": 706,
+       "id": 702,
        "name": "｛華碩 TUF Gaming VG34WQML5A｝〈2H2P/VA曲面/1500R/250Hz/含喇叭/HDR400/HDMI 2.1〉可升降",
        "price": 9977,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 707,
+       "id": 703,
        "name": "｛華碩 TUF Gaming VG34WQ5A｝〈2H2P/VA曲面/含喇叭/HDR400〉WQHD-200Hz/HD-400Hz 雙模式",
        "price": 6988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 708,
+       "id": 704,
        "name": "｛華碩 TUF Gaming VG34WQ5F｝〈2H2P/VA曲面/含喇叭/HDR10〉WQHD-200Hz/HD-400Hz 雙模式",
        "price": 7988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 709,
+       "id": 705,
        "name": "｛華碩 TUF Gaming VG34WQL5A｝〈2H2P/VA曲面/含喇叭/HDR400/可升降〉WQHD-200Hz/HD-400Hz 雙模式",
        "price": 8618,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 710,
+       "id": 706,
        "name": "｛華碩 ROG Strix XG34WCDMS｝〈2H1P1C/OLED曲面/1800R/280Hz/HDR500〉",
        "price": 26888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 711,
+       "id": 707,
        "name": "｛華碩 ROG Strix XG34WCDMTG｝〈2H1P1C/OLED曲面/1800R/240Hz/HDR400〉智慧螢幕",
        "price": 29888,
        "list_price": null,
@@ -23964,7 +23947,7 @@
      "label": "34吋(5120*2160)(21:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 714,
+       "id": 710,
        "name": "｛Acer Nitro XZ340CKR P｝〈2H1P/VA曲面/1500R/180Hz/含喇叭/HDR10〉可升降",
        "price": 14900,
        "list_price": null,
@@ -23976,21 +23959,21 @@
      "label": "37吋(3840*2160)(16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 717,
+       "id": 713,
        "name": "｛三星 ViewFinity S7 S37D702EAC｝〈1H1P/VA/HDR10〉",
        "price": 12900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 718,
+       "id": 714,
        "name": "｛三星 ViewFinity S8 S37D802UAC｝〈1H1P1C/VA/HDR10〉可升降",
        "price": 14900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 719,
+       "id": 715,
        "name": "｛三星 Odyssey G7 S37FG752EC｝〈2H1P/VA曲面/1000R/165Hz/HDR600〉",
        "price": 16888,
        "list_price": null,
@@ -24002,7 +23985,7 @@
      "label": "39吋(5120*2160)(21:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 721,
+       "id": 717,
        "name": "｛LG UltraGear 39GX950B-B ｝〈2H1P1C/OLED曲面/HDR500〉5K-165Hz/2K-330Hz",
        "price": 45900,
        "list_price": 46900,
@@ -24012,7 +23995,7 @@
        ]
       },
       {
-       "id": 722,
+       "id": 718,
        "name": "｛DELL Alienware AW3926QW｝〈2H1P1C/OLED曲面/HDR500〉5K-165Hz/2K-330Hz一鍵切換",
        "price": 42888,
        "list_price": null,
@@ -24024,14 +24007,14 @@
      "label": "40吋(5120*2160)(21:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 724,
+       "id": 720,
        "name": "｛三星 ViewFinity S8 S40H850TAC｝〈1H1P/VA曲面/1000R/144Hz/含喇叭/Thunderbolt 5〉",
        "price": 27900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 725,
+       "id": 721,
        "name": "｛三星 Odyssey G7 S40FG752EC｝〈2H1P/VA曲面/1000R/180Hz/HDR600〉",
        "price": 22900,
        "list_price": 24900,
@@ -24041,7 +24024,7 @@
        ]
       },
       {
-       "id": 726,
+       "id": 722,
        "name": "｛LG UltraFine 40U990A-W｝〈2H1P1C/IPS曲面/2500R/HDR600/Thunderbolt 5〉可升降 客訂",
        "price": 39900,
        "list_price": null,
@@ -24053,21 +24036,21 @@
      "label": "43吋(3840*2160)(16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 730,
+       "id": 725,
        "name": "｛三星 Smart M7 S43FM702UC｝〈2H1C/VA/含喇叭/HDR10〉智慧螢幕",
        "price": 13990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 731,
+       "id": 726,
        "name": "｛三星 Smart M7 S43FM703UC｝〈2H1C/VA/含喇叭/HDR10/白色〉智慧螢幕",
        "price": 13690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 732,
+       "id": 727,
        "name": "｛三星 Smart M7 S43FM703UC-FollowMe Pro｝〈2H1C/VA/含喇叭/HDR10/白色〉移動式智慧聯網螢幕組▼下殺到 12/6 23:59",
        "price": 15900,
        "list_price": 17600,
@@ -24082,7 +24065,7 @@
      "label": "45吋(5120x2160)(21:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 734,
+       "id": 729,
        "name": "｛LG UltraGear 45GX950A-B｝〈2H1P1C/OLED曲面/800R/含喇叭/HDR400/5K-165Hz/WFHD-330Hz 雙模式",
        "price": 49900,
        "list_price": 52900,
@@ -24097,7 +24080,7 @@
      "label": "49吋(3840*1080)(32:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 737,
+       "id": 732,
        "name": "｛華碩 ROG Strix XG49VQ｝〈2H1P/VA曲面/1800R/144Hz/含喇叭/HDR400〉",
        "price": 19388,
        "list_price": null,
@@ -24109,28 +24092,28 @@
      "label": "49吋(5120*1440)(32:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 741,
+       "id": 736,
        "name": "｛MSI MPG 491CQP QD-OLED｝〈2H1P1C/OLED曲面/1800R/144Hz/HDR400/HDMI 2.1〉",
        "price": 32900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 742,
+       "id": 737,
        "name": "｛MSI MPG 491CQPX QD-OLED｝〈2H1P1C/OLED曲面/1800R/240Hz/HDR400/HDMI 2.1〉",
        "price": 36700,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 743,
+       "id": 738,
        "name": "｛PHILIPS Evnia 49M2C8900L｝〈2H1P1C/OLED曲面/1800R/144Hz/含喇叭/HDR400〉*客訂",
        "price": 33888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 744,
+       "id": 739,
        "name": "｛Acer EI491CUR S ｝〈2H2P/VA曲面/1800R/120Hz/含喇叭/HDR400〉",
        "price": 16111,
        "list_price": 18888,
@@ -24141,28 +24124,28 @@
        ]
       },
       {
-       "id": 745,
+       "id": 740,
        "name": "｛AOC AGON PD49｝〈2H1P1C/OLED曲面/1800R/240Hz/含喇叭/HDR400/HDMI 2.1〉*客訂",
        "price": 43800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 747,
+       "id": 741,
        "name": "｛三星 Odyssey G9 S49FG916EC｝〈2H1P/VA曲面/1000R/144Hz/HDR600/HDMI 2.1〉",
        "price": 22900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 748,
+       "id": 742,
        "name": "｛三星 Odyssey G9 S49DG932SC｝〈2H1P/OLED曲面/1800R/240Hz/HDR10/HDMI 2.1〉",
        "price": 36900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 749,
+       "id": 743,
        "name": "｛三星 Odyssey G9 S49DG952SC｝〈2H1P/OLED曲面/1800R/240Hz/含喇叭/HDR10/HDMI 2.1〉智慧螢幕",
        "price": 39900,
        "list_price": null,
@@ -24174,133 +24157,133 @@
      "label": "觸控式螢幕、可攜式螢幕、遊戲TV",
      "items": [
       {
-       "id": 752,
+       "id": 746,
        "name": "｛BenQ J55-770 55型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝",
        "price": 22900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 753,
+       "id": 747,
        "name": "BenQ J55-770 55型 + 固定式壁掛支架 含安裝",
        "price": 24800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 754,
+       "id": 748,
        "name": "BenQ J55-770 55型 + 延伸式壁掛支架 含安裝",
        "price": 26500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 755,
+       "id": 749,
        "name": "｛BenQ J65-770 65型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝",
        "price": 32900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 756,
+       "id": 750,
        "name": "BenQ J65-770 65型 + 固定式壁掛支架 含安裝",
        "price": 35200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 757,
+       "id": 751,
        "name": "BenQ J65-770 65型 + 延伸式壁掛支架 含安裝",
        "price": 36800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 758,
+       "id": 752,
        "name": "｛BenQ J75-770 75型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝",
        "price": 44900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 759,
+       "id": 753,
        "name": "BenQ J75-770 75型 + 固定式壁掛支架 含安裝",
        "price": 49700,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 760,
+       "id": 754,
        "name": "BenQ J75-770 75型 + 延伸式壁掛支架 含安裝",
        "price": 56800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 761,
+       "id": 755,
        "name": "｛BenQ S65-960 65型 量子點遊戲Google TV｝〈重低音+天空聲道〉含基本安裝",
        "price": 44900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 762,
+       "id": 756,
        "name": "BenQ S65-960 65型 + 固定式壁掛支架 含安裝",
        "price": 47200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 763,
+       "id": 757,
        "name": "BenQ S65-960 65型 + 延伸式壁掛支架 含安裝",
        "price": 48800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 764,
+       "id": 758,
        "name": "｛BenQ S85-960 85型 量子點遊戲Google TV｝〈重低音+天空聲道〉含基本安裝",
        "price": 74900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 765,
+       "id": 759,
        "name": "BenQ S85-960 85型 + 固定式壁掛支架 含安裝",
        "price": 79700,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 766,
+       "id": 760,
        "name": "BenQ S85-960 85型 + 延伸式壁掛支架 含安裝",
        "price": 82000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 767,
+       "id": 761,
        "name": "｛MSI PRO MP165 E6｝〈15.6吋/1H2C/IPS/含喇叭〉",
        "price": 2588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 768,
+       "id": 762,
        "name": "｛MSI PRO MP161E6T｝〈15.6吋/1H2C/IPS/含喇叭〉10點觸控",
        "price": 3588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 769,
+       "id": 763,
        "name": "｛Acer PM131QT｝〈12.3吋/1H2C/IPS/含喇叭/HDR10〉可觸控",
        "price": 4299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 771,
+       "id": 765,
        "name": "｛Acer PM141W｝〈14吋/1H2C/IPS/含喇叭/HDR10〉",
        "price": 2211,
        "list_price": 2388,
@@ -24310,14 +24293,14 @@
        ]
       },
       {
-       "id": 772,
+       "id": 766,
        "name": "｛Acer PE140W｝〈14吋/1H3C/OLED/含喇叭/HDR10〉",
        "price": 5999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 773,
+       "id": 767,
        "name": "｛Acer PD143｝〈14吋/1H3C/IPS//含喇叭/雙摺疊螢幕〉",
        "price": 6411,
        "list_price": 6999,
@@ -24327,14 +24310,14 @@
        ]
       },
       {
-       "id": 774,
+       "id": 768,
        "name": "｛Acer PM161W｝〈16吋/1H2C/IPS//含喇叭/HDR10〉",
        "price": 2588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 775,
+       "id": 769,
        "name": "｛Acer PM161Q J｝〈15.6吋/1H2C/IPS/含喇叭/金色〉",
        "price": 2288,
        "list_price": 2477,
@@ -24344,189 +24327,189 @@
        ]
       },
       {
-       "id": 776,
+       "id": 770,
        "name": "｛Acer PG161Q P｝〈15.6吋/1H2C/IPS/165Hz/含喇叭/藍色〉",
        "price": 3388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 777,
+       "id": 771,
        "name": "｛Acer PG161W P1｝〈16吋/1H2C/IPS/144Hz/含喇叭/HDR10〉內洽驚喜價",
        "price": 3388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 778,
+       "id": 772,
        "name": "｛Acer PD243Y E｝〈23.8吋/1H2C/IPS/100Hz/含喇叭〉可攜式雙螢幕 內洽驚喜價",
        "price": 8999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 779,
+       "id": 773,
        "name": "｛AOC 16T20｝〈15.6吋/1H2C/IPS/含喇叭〉",
        "price": 2388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 780,
+       "id": 774,
        "name": "｛AOPEN 16PM1Q J｝〈15.6吋/1H2C/IPS/含喇叭〉【優惠洽門市】",
        "price": 2211,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 781,
+       "id": 775,
        "name": "｛AOPEN 16PM1QT｝〈15.6吋/1H2C/IPS//含喇叭/HDR10〉10點觸控 (不支援APPLE)",
        "price": 3288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 782,
+       "id": 776,
        "name": "｛AOPEN 16PD3Q｝〈15.6吋/1H2C/IPS/含喇叭〉可攜式雙螢幕",
        "price": 6799,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 783,
+       "id": 777,
        "name": "｛MNN HSP156P4(LT)｝〈15.6吋/1H2C/IPS/含喇叭〉",
        "price": 1999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 784,
+       "id": 778,
        "name": "｛LG gram+view 16MR70｝〈16吋/2C/IPS〉抗反光面板",
        "price": 9700,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 785,
+       "id": 779,
        "name": "｛LG gram+view 17MT70｝〈17吋/1H2C/IPS〉",
        "price": 11900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 786,
+       "id": 780,
        "name": "｛ViewSonic VA1655-3｝〈15.6吋/1H2C/IPS/含喇叭〉",
        "price": 3088,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 787,
+       "id": 781,
        "name": "｛ViewSonic VA1650｝〈15.6吋/1H2C/IPS/含喇叭〉",
        "price": 2687,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 788,
+       "id": 782,
        "name": "｛ViewSonic VG1655｝〈15.6吋/1H1C/IPS/含喇叭/無亮點/五年保〉",
        "price": 5688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 789,
+       "id": 783,
        "name": "｛ViewSonic VX1654｝〈15.6吋/1H2C/IPS/144Hz/含喇叭〉",
        "price": 5280,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 790,
+       "id": 784,
        "name": "｛華碩 ZenScreen MB14AC｝〈14吋/1C/IPS〉",
        "price": 5388,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 791,
+       "id": 785,
        "name": "｛華碩 ZenScreen MB169CK｝〈15.6吋/1H2C/IPS〉360度支架",
        "price": 2888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 792,
+       "id": 786,
        "name": "｛華碩 ZenScreen MB16AHVE｝〈15.6吋/1H2C/IPS〉",
        "price": 3988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 793,
+       "id": 787,
        "name": "｛華碩 ZenScreen MB16AHV｝〈15.6吋/1H2C/IPS〉可折疊支架",
        "price": 5988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 794,
+       "id": 788,
        "name": "｛華碩 ZenScreen MB16AHG｝〈15.6吋/1H2C/IPS/144Hz〉可折疊支架",
        "price": 6618,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 795,
+       "id": 789,
        "name": "｛華碩 ZenScreen MB16AMTR｝〈15.6吋/1H1C/IPS/含喇叭〉10點觸控.可折疊支架",
        "price": 8488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 796,
+       "id": 790,
        "name": "｛華碩 ZenScreen MB16FC｝〈16吋/1H2C/IPS〉可折疊支架",
        "price": 4590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 797,
+       "id": 791,
        "name": "｛華碩 ZenScreen MB16NCG｝〈16吋/1H2C/IPS/155Hz/〉可折疊支架",
        "price": 7286,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 798,
+       "id": 792,
        "name": "｛華碩 ZenScreen MB16QHG｝〈16吋/1H2C/IPS/120Hz/HDR400〉L形支架",
        "price": 10573,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 799,
+       "id": 793,
        "name": "｛華碩 ZenScreen MB14FCD｝〈14吋/1H2C/IPS/360度摺疊設計〉可攜式雙螢幕",
        "price": 9688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 800,
+       "id": 794,
        "name": "｛華碩 ZenScreen MB17AHG｝〈17.3吋/1H2C/IPS/144Hz〉L形支架",
        "price": 9592,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 801,
+       "id": 795,
        "name": "｛華碩 ZenScreen OLED MQ16FC｝〈16吋/1H2C/OLED〉三腳支架",
        "price": 8990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 802,
+       "id": 796,
        "name": "｛華碩 ROG Strix XG129C｝〈12.3吋/2C/IPS/75Hz/24:9長寬比/10 點觸控〉可調式支架",
        "price": 6790,
        "list_price": null,
@@ -24542,7 +24525,7 @@
      "label": "ACER 宏碁投影機",
      "items": [
       {
-       "id": 805,
+       "id": 799,
        "name": "｛ACER PL3510ATV｝雷射LED/1080P/5000 ANSI Im/家庭劇院投影機",
        "price": 33900,
        "list_price": 34500,
@@ -24557,7 +24540,7 @@
      "label": "BenQ 投影機",
      "items": [
       {
-       "id": 807,
+       "id": 801,
        "name": "｛BenQ GV32｝1080P/500 ANSI 智慧微型行動投影機 *隨貨送專用收納包▼下殺到 12/15 23:59",
        "price": 18500,
        "list_price": 19900,
@@ -24567,7 +24550,7 @@
        ]
       },
       {
-       "id": 808,
+       "id": 802,
        "name": "｛BenQ GV50｝雷射/1080P/500 ANSI 智慧微型投影機 *送專用收納包▼下殺到 12/15 23:59",
        "price": 22900,
        "list_price": 24900,
@@ -24577,35 +24560,35 @@
        ]
       },
       {
-       "id": 809,
+       "id": 803,
        "name": "｛BenQ MX560｝XGA/4000流明/會議投影機",
        "price": 16500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 811,
+       "id": 805,
        "name": "｛BenQ MX560C｝XGA/4000流明/會議投影機",
        "price": 14500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 812,
+       "id": 806,
        "name": "｛BenQ MH560｝1080P/3800流明/商用投影機",
        "price": 19900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 814,
+       "id": 808,
        "name": "｛BenQ TK710｝4K/3200 ANSI 雷射遊戲投影機",
        "price": 49500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 815,
+       "id": 809,
        "name": "｛BenQ TK705I｝4K/3000 ANSI 智慧調光投影機 *隨貨附專用收納包▼下殺到 12/15 23:59",
        "price": 41900,
        "list_price": 42900,
@@ -24615,7 +24598,7 @@
        ]
       },
       {
-       "id": 817,
+       "id": 811,
        "name": "｛BenQ TK705STI｝4K/3000 ANSI 短焦智慧調光投影機 *隨貨附專用收納包▼下殺到 12/15 23:59",
        "price": 44900,
        "list_price": 45900,
@@ -24634,21 +24617,21 @@
      "label": "BenQ 無線投影設備",
      "items": [
       {
-       "id": 821,
+       "id": 815,
        "name": "｛BenQ InstaShow WDC15｝ 4K 無線簡報系統",
        "price": 24900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 822,
+       "id": 816,
        "name": "｛BenQ InstaShow WDC25｝ 4K 無線多人簡報系統",
        "price": 45900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 823,
+       "id": 817,
        "name": "｛BenQ InstaShow VS25｝ 4K 無線多人會議系統",
        "price": 64900,
        "list_price": null,
@@ -24660,49 +24643,49 @@
      "label": "螢幕掛燈",
      "items": [
       {
-       "id": 825,
+       "id": 819,
        "name": "｛BenQ ScreenBar｝〈非對稱光型/環境光感應器/一鍵自動調光〉",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 826,
+       "id": 820,
        "name": "｛BenQ ScreenBar Pro｝〈非對稱光型/入席偵測自動開關燈/AA級均勻照明/銀色〉",
        "price": 4290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 827,
+       "id": 821,
        "name": "｛BenQ ScreenBar Halo 2｝〈非對稱光型/入席偵測自動開關燈/三區控光/無線控制旋鈕〉",
        "price": 5290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 828,
+       "id": 822,
        "name": "｛BenQ ScreenBar MAX 雙螢幕燈｝〈非對稱光型/夾桌式/入座即亮/全自動護眼〉",
        "price": 9490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 829,
+       "id": 823,
        "name": "｛BenQ ScreenBar Max 專屬桌用底座｝〈 適用多元空間 / 簡易安裝 〉",
        "price": 990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 830,
+       "id": 824,
        "name": "｛PHILIPS PAS351｝〈舒視光/手勢感應開關燈/AA級均勻照明/55cm超廣燈體〉",
        "price": 2650,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 831,
+       "id": 825,
        "name": "｛華碩 ROG Aura ALB01｝〈非對稱照明/專利夾具和磁性扣設計/Aura Sync同步技術〉",
        "price": 4588,
        "list_price": null,
@@ -24714,14 +24697,14 @@
      "label": "投影機支撐架",
      "items": [
       {
-       "id": 833,
+       "id": 827,
        "name": "｛Raymii LMC-6-A｝落地式 可升降投影機支架 最大承重6KG",
        "price": 1290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 834,
+       "id": 828,
        "name": "｛Raymii LMC-6-B｝落地式 可升降投影機支架 最大承重6KG",
        "price": 1290,
        "list_price": null,
@@ -24733,42 +24716,42 @@
      "label": "桌上型筆電支架/增高架",
      "items": [
       {
-       "id": 836,
+       "id": 830,
        "name": "｛銀欣 MR03｝螢幕增高架(可拆式手機架、耳機架、收納托盤/承重 20 公斤/黑色)",
        "price": 699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 837,
+       "id": 831,
        "name": "｛銀欣 MR03｝螢幕增高架(可拆式手機架、耳機架、收納托盤/承重 20 公斤/白色)",
        "price": 699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 838,
+       "id": 832,
        "name": "｛Raymii R17｝六段式隨身折疊鋁合金筆電架/通用於17吋以下筆電/折疊式設計/黑色",
        "price": 449,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 839,
+       "id": 833,
        "name": "｛Raymii R17｝六段式隨身折疊鋁合金筆電架/通用於17吋以下筆電/折疊式設計/銀色",
        "price": 449,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 840,
+       "id": 834,
        "name": "｛Raymii R64｝六段式 鋁合金筆電折疊增高支架/適用15.6吋以下筆電、平板/銀色",
        "price": 599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 841,
+       "id": 835,
        "name": "｛Raymii R64｝六段式 鋁合金筆電折疊增高支架/適用15.6吋以下筆電、平板/灰色",
        "price": 599,
        "list_price": null,
@@ -24780,21 +24763,21 @@
      "label": "周邊支架",
      "items": [
       {
-       "id": 843,
+       "id": 837,
        "name": "｛Raymii LGR-8｝夾桌式旋轉洞洞板 (收納架/耳機＆遊戲手把掛架/杯架)【紅黑色】",
        "price": 699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 844,
+       "id": 838,
        "name": "｛Raymii LGR-8｝夾桌式旋轉洞洞板 (收納架/耳機＆遊戲手把掛架/杯架)【全黑色】",
        "price": 699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 845,
+       "id": 839,
        "name": "｛Raymii OA1｝鋁合金電腦桌手臂支撐架 / 六段可調整 / 專業人體工學設計",
        "price": 849,
        "list_price": null,
@@ -24806,49 +24789,49 @@
      "label": "螢幕支撐架 (單螢幕專區)",
      "items": [
       {
-       "id": 852,
+       "id": 846,
        "name": "｛BenQ ERGO ARM BSL01 黑色｝單螢幕/穿夾兩用/承載11KG/三年保",
        "price": 2290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 853,
+       "id": 847,
        "name": "｛BenQ ERGO ARM BSH01 黑色｝單螢幕/穿夾兩用/內附底座加固板/承載20KG/三年保",
        "price": 3490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 854,
+       "id": 848,
        "name": "｛BenQ ERGO ARM BSH02 白色｝單螢幕/穿夾兩用/內附底座加固板/承載20KG/三年保",
        "price": 3090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 855,
+       "id": 849,
        "name": "｛華碩 ROG Ergo AAS01｝單螢幕/夾桌/機械彈簧/承載11.5KG/支援最大39吋",
        "price": 5888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 856,
+       "id": 850,
        "name": "｛華碩 ROG Ergo AAS01R｝單螢幕/夾桌/機械彈簧/承載13.5KG/支援最大49吋",
        "price": 5990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 857,
+       "id": 851,
        "name": "微星｛MPG MT201RG｝單螢幕/穿夾兩用/氣壓彈簧/RGB/承載20KG/支援最大49吋",
        "price": 4590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 859,
+       "id": 853,
        "name": "｛威世波 WST-MNT001｝電競Style 鋁合金支架 夾桌式/承載9.5KG/17-35吋【暗夜黑】",
        "price": 3280,
        "list_price": null,
@@ -24857,7 +24840,7 @@
        ]
       },
       {
-       "id": 860,
+       "id": 854,
        "name": "｛威世波 WST-MNT002｝電競Style 鋁合金支架 夾桌式/承載9.5KG/17-35吋【冰川銀】",
        "price": 3280,
        "list_price": null,
@@ -24866,7 +24849,7 @@
        ]
       },
       {
-       "id": 861,
+       "id": 855,
        "name": "｛威世波 WST-MNT003｝電競Style 鋁合金支架 夾桌式/承載9.5KG/17-35吋【冰雪白】",
        "price": 3280,
        "list_price": null,
@@ -24875,42 +24858,42 @@
        ]
       },
       {
-       "id": 862,
+       "id": 856,
        "name": "｛Raymii LS-73-A-W｝鋁合金螢幕壁掛支架 (單螢幕/壁掛式/13-42吋/承載15KG)",
        "price": 719,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 863,
+       "id": 857,
        "name": "｛Raymii MH2｝單螢幕/屏風懸掛式/關節式 承載8KG/13-34吋/適合辦公室螢幕支架",
        "price": 949,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 864,
+       "id": 858,
        "name": "｛Raymii MH1｝單螢幕/桌上型/關節式 承載8KG/15-32吋/360度環繞旋轉，方便橫看，豎看",
        "price": 995,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 865,
+       "id": 859,
        "name": "｛Raymii LS10｝黑 單螢幕/穿夾兩用/氣壓式/承載9KG / 17-32吋",
        "price": 890,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 866,
+       "id": 860,
        "name": "｛Raymii LS10 PLUS｝黑 單螢幕/穿夾兩用/氣壓式/可調式傾仰阻尼/承載9KG / 15-32吋",
        "price": 999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 867,
+       "id": 861,
        "name": "｛Raymii LS10｝白 單螢幕/穿夾兩用/氣壓式/承載9KG / 17-32吋 有色差",
        "price": 999,
        "list_price": null,
@@ -24919,28 +24902,28 @@
        ]
       },
       {
-       "id": 869,
+       "id": 863,
        "name": "｛Raymii LSU4｝單螢幕/穿夾兩用/機械彈簧 承載9KG/15-32吋/USB3.0/銀色",
        "price": 1090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 870,
+       "id": 864,
        "name": "｛Raymii LSU4｝單螢幕/穿夾兩用/機械彈簧 承載9KG/15-32吋/USB3.0/灰色",
        "price": 1090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 871,
+       "id": 865,
        "name": "｛Raymii L-U9-1M｝單螢幕/穿夾兩用/機械彈簧 承載10KG/17-32吋/USB3.0/TYPE C",
        "price": 1200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 872,
+       "id": 866,
        "name": "｛Raymii KORE LS-137-U1｝黑 單螢幕/穿夾兩用/彈簧式/17-40吋/承載12KG/usb3.0/ TYPE C",
        "price": 1349,
        "list_price": null,
@@ -24949,7 +24932,7 @@
        ]
       },
       {
-       "id": 873,
+       "id": 867,
        "name": "｛Raymii KORE LS-137-U1｝白 單螢幕/穿夾兩用/彈簧式/17-40吋/承載12KG/usb3.0/ TYPE C",
        "price": 1349,
        "list_price": null,
@@ -24958,98 +24941,91 @@
        ]
       },
       {
-       "id": 874,
-       "name": "｛Raymii VS5｝黑 單螢幕/穿夾兩用/關節式/中柱設計高低好調整 承載8KG/15-32吋",
-       "price": 1349,
-       "list_price": null,
-       "flags": []
-      },
-      {
-       "id": 875,
+       "id": 868,
        "name": "｛Raymii VS1｝單螢幕/鎖牆面/氣壓式/雙延伸臂 承載8KG/15-32吋",
        "price": 1599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 876,
+       "id": 869,
        "name": "｛Raymii BEAR VS-91-M1 ｝黑 單螢幕/氣壓式/單向軸承/承載12KG/最大42吋",
        "price": 1399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 878,
+       "id": 871,
        "name": "｛Raymii LS5U｝黑 單螢幕/穿夾兩用/高負重氣壓/USB3.0*2/17-43吋/承載18KG",
        "price": 1499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 879,
+       "id": 872,
        "name": "｛Raymii VS59｝黑 單螢幕/穿夾兩用/氣壓式/承載12KG/13-36吋/鋁合金支架",
        "price": 1599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 880,
+       "id": 873,
        "name": "｛Raymii VS59｝白 單螢幕/穿夾兩用/氣壓式/承載12KG/13-36吋/鋁合金支架",
        "price": 1599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 881,
+       "id": 874,
        "name": "｛Raymii BEAR VS-90-M1 ｝黑 單螢幕/氣壓式/單向軸承/承載18KG/最大49吋",
        "price": 1999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 883,
+       "id": 876,
        "name": "｛Raymii BEAR VS-90-W1｝黑 單螢幕/壁掛氣壓式/單向軸承/承載18KG/最大49吋",
        "price": 1999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 885,
+       "id": 878,
        "name": "｛Raymii BEAR VS-90-P1｝黑 單螢幕/立柱型氣壓式/單向軸承/承載18KG最大45吋",
        "price": 1999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 887,
+       "id": 880,
        "name": "｛Raymii HALO-1M1 ｝黑 單螢幕/穿夾兩用/氣壓式/承載20KG/15-42吋/ USB3.0*2",
        "price": 1999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 888,
+       "id": 881,
        "name": "｛Raymii HALO-1M1 ｝白 單螢幕/穿夾兩用/氣壓式/承載20KG/15-42吋/ USB3.0*2",
        "price": 1999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 889,
+       "id": 882,
        "name": "｛Raymii VS59 V2｝黑 單螢幕/穿夾兩用/氣壓式/單向軸承/承載15KG/最大49吋",
        "price": 1999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 890,
+       "id": 883,
        "name": "｛Raymii LS-96-M1｝白色 單螢幕/穿夾兩用/氣壓式/承載20KG/17-49吋/USB3.0＆TYPE C",
        "price": 2499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 891,
+       "id": 884,
        "name": "｛Raymii HALO-MAX2-1M｝白色 單螢幕/穿夾兩用/氣壓式承載27KG/15-57吋/USB3.0*2)",
        "price": 2799,
        "list_price": null,
@@ -25058,7 +25034,7 @@
        ]
       },
       {
-       "id": 892,
+       "id": 885,
        "name": "｛Raymii HALO-MAX2-1M｝黑色 單螢幕/穿夾兩用/氣壓式承載27KG/15-57吋/USB3.0*2",
        "price": 2799,
        "list_price": null,
@@ -25067,7 +25043,7 @@
        ]
       },
       {
-       "id": 893,
+       "id": 886,
        "name": "｛Raymii LS8-PRO｝單螢幕/穿夾兩用/氣壓式)承載15KG/17-35吋/PD快充/TYPE-C/USB-A",
        "price": 2890,
        "list_price": null,
@@ -25076,7 +25052,7 @@
        ]
       },
       {
-       "id": 894,
+       "id": 887,
        "name": "｛Raymii LS-140-M1 RGB｝黑色 單螢幕/氣壓式 承載12KG/17-35吋/可與主板同步燈效",
        "price": 1999,
        "list_price": 2399,
@@ -25086,21 +25062,23 @@
        ]
       },
       {
-       "id": 895,
+       "id": 888,
        "name": "｛Raymii VADER LS61-OB｝單螢幕/穿夾兩用/氣壓式 承載20KG/17-49吋 支援G9",
        "price": 2699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 896,
+       "id": 889,
        "name": "｛Raymii VADER LS61-OB｝單螢幕/穿夾兩用/氣壓式 承載20KG/17-49吋 外箱微擠壓",
        "price": 1699,
        "list_price": null,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
-       "id": 897,
+       "id": 890,
        "name": "｛Raymii VADER LS61-M1｝RGB 白色 單螢幕/穿夾兩用/氣壓式 承載20KG/17-49吋",
        "price": 2099,
        "list_price": 2650,
@@ -25110,28 +25088,28 @@
        ]
       },
       {
-       "id": 898,
+       "id": 891,
        "name": "｛Raymii LS-116-M1｝黑灰色 單螢幕/穿夾兩用/氣壓式/承載30KG/24-57吋 高承重電競款",
        "price": 2999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 899,
+       "id": 892,
        "name": "｛Raymii LS-116-M1｝白藍色 單螢幕/穿夾兩用/氣壓式/承載30KG/24-57吋 高承重電競款",
        "price": 2999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 900,
+       "id": 893,
        "name": "｛Raymii VS30-NB｝單螢幕+筆電托盤/穿夾兩用/氣壓式 每隻承載8KG/15-32吋/筆電19吋",
        "price": 2464,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 901,
+       "id": 894,
        "name": "｛銀欣 SST-ARM13｝單螢幕/機械彈簧設計/穿夾兩用/最大32吋 or 9公斤",
        "price": 1990,
        "list_price": null,
@@ -25140,7 +25118,7 @@
        ]
       },
       {
-       "id": 902,
+       "id": 895,
        "name": "｛銀欣 SST-ARM14 白色｝單螢幕/氣壓彈簧設計/穿夾兩用/最大49吋 or 20KG",
        "price": 2990,
        "list_price": null,
@@ -25149,14 +25127,14 @@
        ]
       },
       {
-       "id": 903,
+       "id": 896,
        "name": "｛銀欣 SST-ARM15 黑色｝單螢幕 / 氣壓彈簧設計 / 穿夾兩用 / 最大57吋 or 27KG",
        "price": 2699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 904,
+       "id": 897,
        "name": "｛irocks MS01 銀色｝ (單螢幕/夾桌式/中柱設計高低好調整/承載9KG/17-32吋 ) 客訂指送",
        "price": 3290,
        "list_price": null,
@@ -25168,28 +25146,28 @@
      "label": "螢幕支撐架 (雙螢幕專區)",
      "items": [
       {
-       "id": 906,
+       "id": 899,
        "name": "微星｛MPG MT201DRG｝雙螢幕/穿夾兩用/氣壓彈簧/RGB/承載20KG/支援最大49吋",
        "price": 7990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 907,
+       "id": 900,
        "name": "｛Raymii LS57-2M｝銀 雙螢幕/鋁合金懸臂/中柱設計高低好調整/承載8KG/17-32吋",
        "price": 1599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 908,
+       "id": 901,
        "name": "｛Raymii LS11 PLUS｝黑 雙螢幕/穿夾兩用/氣壓式/可調式傾仰阻尼/承載9KG / 15-32吋",
        "price": 1899,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 909,
+       "id": 902,
        "name": "｛Raymii KORE LS-137-U2｝雙螢幕/穿夾兩用/彈簧式/17-35吋/承載12KG/usb3.0/ TYPE C",
        "price": 2249,
        "list_price": null,
@@ -25198,49 +25176,49 @@
        ]
       },
       {
-       "id": 910,
+       "id": 903,
        "name": "｛Raymii VS31｝雙螢幕/穿夾兩用/氣壓式 每隻承載8KG/15-32吋",
        "price": 2299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 911,
+       "id": 904,
        "name": "｛Raymii BEAR VS-90-M2｝黑 雙螢幕/氣壓式/單向軸承/承載18KG/最大45吋",
        "price": 3399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 913,
+       "id": 906,
        "name": "｛Raymii BEAR VS-90-M2｝白 雙螢幕/氣壓式/單向軸承/承載18KG/最大45吋",
        "price": 3399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 915,
+       "id": 908,
        "name": "｛Raymii BEAR VS-90-P2｝黑 雙螢幕/立柱型氣壓式/單向軸承/承載18KG/最大45吋",
        "price": 3399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 917,
+       "id": 910,
        "name": "｛Raymii BEAR VS-90-P2｝白 雙螢幕/立柱型氣壓式/單向軸承/承載18KG/最大45吋",
        "price": 3399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 919,
+       "id": 912,
        "name": "｛Raymii VS60｝白色 雙螢幕/穿夾兩用/氣壓式 單隻承載9KG/13-32吋/鋁合金支架",
        "price": 3500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 920,
+       "id": 913,
        "name": "｛Raymii LS-140-M2 RGB｝黑 雙螢幕/氣壓式 承載12KG/17-35吋/可與主板同步燈效",
        "price": 2999,
        "list_price": 3899,
@@ -25250,21 +25228,21 @@
        ]
       },
       {
-       "id": 921,
+       "id": 914,
        "name": "｛Raymii HALO-1M2-PRO｝黑 雙螢幕/穿夾兩用/氣壓式 承載20KG/15-42吋/USB3.0*2",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 922,
+       "id": 915,
        "name": "｛Raymii HALO-1M2-PRO｝白 雙螢幕/穿夾兩用/氣壓式 承載20KG/15-42吋/USB3.0*2",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 923,
+       "id": 916,
        "name": "｛Raymii VADER LS61-M2 RGB｝黑色 雙螢幕/穿夾兩用/氣壓式 承載20KG/17-35吋",
        "price": 2499,
        "list_price": 4590,
@@ -25274,7 +25252,7 @@
        ]
       },
       {
-       "id": 924,
+       "id": 917,
        "name": "｛Raymii VADER LS61-M2 RGB｝白色 雙螢幕/穿夾兩用/氣壓式 承載20KG/17-35吋",
        "price": 2499,
        "list_price": 4590,
@@ -25284,21 +25262,21 @@
        ]
       },
       {
-       "id": 925,
+       "id": 918,
        "name": "｛Raymii LS-116-M2｝黑灰色 雙螢幕/中柱設計高低好調整/氣壓式/承載27KG/24-57吋",
        "price": 5299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 926,
+       "id": 919,
        "name": "｛Raymii LS-116-M2｝白藍色 雙螢幕/中柱設計高低好調整/氣壓式/承載27KG/24-57吋",
        "price": 5299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 927,
+       "id": 920,
        "name": "｛銀欣 SST-ARM25｝雙螢幕/機械彈簧設計/穿夾兩用/最大支援32吋 or 9KG",
        "price": 3290,
        "list_price": null,
@@ -25307,14 +25285,14 @@
        ]
       },
       {
-       "id": 928,
+       "id": 921,
        "name": "｛銀欣 SST-ARM22SC｝雙螢幕桌上型懸掛架/可調扭力式懸臂/銀/台製",
        "price": 4190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 929,
+       "id": 922,
        "name": "｛irocks MD01 銀色｝ (雙螢幕/夾桌式/中柱設計高低好調整/承載9KG/17-32吋 ) 客訂指送",
        "price": 5990,
        "list_price": null,
@@ -25326,7 +25304,7 @@
      "label": "螢幕支撐架 (三螢幕專區) 廠商直送",
      "items": [
       {
-       "id": 931,
+       "id": 924,
        "name": "｛Raymii VS40｝黑色 三螢幕/穿夾兩用/中柱設計/承載8KG/13-27吋 客訂指送",
        "price": 1999,
        "list_price": null,
@@ -25338,7 +25316,7 @@
      "label": "螢幕支撐架 (六螢幕專區) 廠商直送",
      "items": [
       {
-       "id": 933,
+       "id": 926,
        "name": "｛Raymii VS41｝黑色 六螢幕/穿夾兩用/中柱設計/承載8KG/15-27吋 客訂指送",
        "price": 3999,
        "list_price": null,
