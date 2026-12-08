@@ -1,6 +1,6 @@
 {
  "source": "evaluate.php",
- "quote_date": "2026/12/7 21:03",
+ "quote_date": "2026/12/8 9:53",
  "categories": [
   {
    "id": 1,
@@ -1894,10 +1894,13 @@
       },
       {
        "id": 67,
-       "name": "Acer Aspire Lite Ultra 5-125H/16G/512G/15.6吋/銀｛AL15-74P-51ZG｝",
-       "price": 25900,
-       "list_price": null,
-       "flags": []
+       "name": "Acer Aspire Lite Ultra 5-125H/16G/512G/15.6吋/銀｛AL15-74P-51ZG｝▼下殺到 12/8 23:59",
+       "price": 24900,
+       "list_price": 25900,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "id": 68,
@@ -2366,10 +2369,13 @@
       },
       {
        "id": 140,
-       "name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/鳶尾紫｛SFA14-71M-51BC｝",
-       "price": 33900,
-       "list_price": null,
-       "flags": []
+       "name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/鳶尾紫｛SFA14-71M-51BC｝▼下殺到 12/13 23:59",
+       "price": 32111,
+       "list_price": 33900,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "id": 141,
@@ -11918,10 +11924,13 @@
       },
       {
        "id": 8,
-       "name": "Seagate 8TB【新梭魚】(256M/5400轉/3年保)｛ST8000DM004｝【少量到貨】",
-       "price": 10890,
-       "list_price": null,
-       "flags": []
+       "name": "Seagate 8TB【新梭魚】(256M/5400轉/3年保)｛ST8000DM004｝【少量到貨】▼下殺到 12/14 23:59",
+       "price": 9150,
+       "list_price": 10890,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "id": 9,
@@ -12256,11 +12265,13 @@
       },
       {
        "id": 54,
-       "name": "Seagate 8TB【那嘶狼】256M/5400轉/3年保/3年 Rescue｛ST8000VN002｝【少量到貨】",
-       "price": 12890,
-       "list_price": null,
+       "name": "Seagate 8TB【那嘶狼】256M/5400轉/3年保/3年 Rescue｛ST8000VN002｝【少量到貨】▼下殺到 12/14 23:59",
+       "price": 11150,
+       "list_price": 12890,
        "flags": [
-        "熱賣"
+        "熱賣",
+        "價格異動",
+        "下殺"
        ]
       },
       {
@@ -16553,10 +16564,13 @@
      "items": [
       {
        "id": 184,
-       "name": "｛快睿 RHEO 360 睿歐 水冷｝無限鏡水冷頭/加大純銅底座/厚:5.2/3年【WXZ】",
-       "price": 1690,
-       "list_price": null,
-       "flags": []
+       "name": "｛快睿 RHEO 360 睿歐 水冷｝無限鏡水冷頭/加大純銅底座/厚:5.2/3年【WXZ】▼下殺到 12/13 20:30",
+       "price": 990,
+       "list_price": 1690,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "id": 185,
@@ -46727,13 +46741,10 @@
       },
       {
        "id": 177,
-       "name": "｛華碩 RT-BE92U｝BE9700/Wi-Fi 7/三頻/4*2.5Gb/10Gb/三年換新▼下殺到 12/7 23:59",
-       "price": 7899,
-       "list_price": 8699,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "name": "｛華碩 RT-BE92U｝BE9700/Wi-Fi 7/三頻/4*2.5Gb/10Gb/三年換新-[內洽驚喜價]",
+       "price": 8699,
+       "list_price": null,
+       "flags": []
       },
       {
        "id": 178,
