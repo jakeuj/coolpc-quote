@@ -1,12 +1,12 @@
-# 原價屋估價單 (報價日期 2026/12/15 17:38)
+# 原價屋估價單 (報價日期 2026/12/16 19:42)
 
-| | 入門遊戲 · AMD — R5 9600X／32G／RTX5050，1080p 大部分 3D 遊戲<br>**27,808** | 主流遊戲 · AMD — R7 9700X／32G／RTX5060，1080p～2K 大作<br>**49,508** | 高階 · AMD — R9 9950X3D／64G／RTX5070Ti，2K～4K 特效全開<br>**96,108** | 入門遊戲 · Intel — U5-245KF／32G／RTX5050，1080p 大部分 3D 遊戲<br>**20,558** | 主流遊戲 · Intel — U7-265K／32G／RTX5060，1080p～2K 大作<br>**39,658** | 高階 · Intel — U9-285K／64G／RTX5070Ti，2K～4K 特效全開<br>**93,658** | 文書 · Intel — U5-225／32G／內顯，文書、2D 遊戲、4K 影片<br>**19,568** |
+| | 入門遊戲 · AMD — R5 9600X／32G／RTX5050，1080p 大部分 3D 遊戲<br>**27,808** | 主流遊戲 · AMD — R7 9700X／32G／RTX5060，1080p～2K 大作<br>**49,208** | 高階 · AMD — R9 9950X3D／64G／RTX5070Ti，2K～4K 特效全開<br>**96,108** | 入門遊戲 · Intel — U5-245KF／32G／RTX5050，1080p 大部分 3D 遊戲<br>**20,558** | 主流遊戲 · Intel — U7-265K／32G／RTX5060，1080p～2K 大作<br>**39,358** | 高階 · Intel — U9-285K／64G／RTX5070Ti，2K～4K 特效全開<br>**93,868** | 文書 · Intel — U5-225／32G／內顯，文書、2D 遊戲、4K 影片<br>**19,568** |
 |---|---|---|---|---|---|---|---|
 | CPU | AMD R5 9600X 7,250 | AMD R7 9700X 10,350 | AMD R9 9950X3D 23,950 | （已下架）Intel Core Ultra 5 245KF | （已下架）Intel Core Ultra 7 265K | Intel Core Ultra 9 285K 21,500 | （已下架）Intel Core Ultra 5 225 |
-| MB | 華碩 B850M AYW GAMING WIFI 4,590 | 微星 B850 GAMING PLUS WIFI 5,990 | 華碩 TUF GAMING B850-PLUS WIFI 7,090 | 華碩 B860M AYW GAMING WIFI 4,590 | 微星 B860 GAMING PLUS WIFI 6,590 | 微星 PRO Z890-S WIFI 7,090 | 華碩 B860M AYW GAMING WIFI 4,590 |
+| MB | 華碩 B850M AYW GAMING WIFI 4,590 | 微星 B850 GAMING PLUS WIFI 5,990 | 華碩 TUF GAMING B850-PLUS WIFI 7,090 | 華碩 B860M AYW GAMING WIFI 4,590 | 微星 B860 GAMING PLUS WIFI 6,590 | 微星 PRO Z890-S WIFI 7,490 | 華碩 B860M AYW GAMING WIFI 4,590 |
 | RAM | （已下架）Micron Crucial PRO 超頻 32GB(雙通16GB*2) DDR | （已下架）Micron Crucial PRO 超頻 32GB(雙通16GB*2) DDR | （已下架）Micron Crucial 64GB(雙通32GB*2) DDR5 5600 | （已下架）Micron Crucial PRO 超頻 32GB(雙通16GB*2) DDR | （已下架）Micron Crucial PRO 超頻 32GB(雙通16GB*2) DDR | （已下架）Micron Crucial 64GB(雙通32GB*2) DDR5 5600 | （已下架）Micron Crucial PRO 超頻 32GB(雙通16GB*2) DDR |
 | SSD | 致態 ZhiTai TiPlus7100s 1TB 10,798 ×2 | 致態 ZhiTai TiPlus7100s 1TB 10,798 ×2 | 致態 ZhiTai TiPlus7100s 1TB 10,798 ×2 | 致態 ZhiTai TiPlus7100s 1TB 10,798 ×2 | 致態 ZhiTai TiPlus7100s 1TB 10,798 ×2 | 致態 ZhiTai TiPlus7100s 1TB 10,798 ×2 | 致態 ZhiTai TiPlus7100s 1TB 10,798 ×2 |
-| VGA | （已下架）技嘉 RTX5050 WINDFORCE OC 8G | 技嘉 RTX5060 WINDFORCE OC 8G 17,490 | 微星 RTX5070Ti 16G INSPIRE 3X OC 47,990 | （已下架）技嘉 RTX5050 WINDFORCE OC 8G | 技嘉 RTX5060 WINDFORCE OC 8G 17,490 | 微星 RTX5070Ti 16G INSPIRE 3X OC 47,990 | — |
+| VGA | （已下架）技嘉 RTX5050 WINDFORCE OC 8G | 技嘉 RTX5060 WINDFORCE OC 8G 16,690 | 微星 RTX5070Ti 16G INSPIRE 3X OC 47,990 | （已下架）技嘉 RTX5050 WINDFORCE OC 8G | 技嘉 RTX5060 WINDFORCE OC 8G 16,690 | 微星 RTX5070Ti 16G INSPIRE 3X OC 47,990 | — |
 | PSU | 保銳 CyberG II 650W 1,790 | 保銳 CyberG II 750W 2,090 | 保銳 CyberG II 850W 2,390 | 保銳 CyberG II 650W 1,790 | 保銳 CyberG II 750W 2,090 | 保銳 CyberG II 850W 2,390 | 保銳 EB550-C 550W 1,490 |
 | CASE | Antec P10C 靜音機殼 2,690 | Antec P10C 靜音機殼 2,690 | Antec P10C 靜音機殼 2,690 | Antec P10C 靜音機殼 2,690 | Antec P10C 靜音機殼 2,690 | Antec P10C 靜音機殼 2,690 | Antec P10C 靜音機殼 2,690 |
 | COOLER | 利民 Assassin King 120 SE 690 | 利民 Assassin King 120 SE 690 | 利民 Phantom Spirit 120 1,490 | 利民 Assassin King 120 SE 690 | 利民 Assassin King 120 SE 690 | 利民 Phantom Spirit 120 1,490 | — |
@@ -16,7 +16,7 @@
 
 | 項目 | 品名 | 單價 | 數量 | 小計 | 備註 |
 |---|---|---:|---:|---:|---|
-| CPU | ｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /帶內顯 | 7,250 | 1 | 7,250 |  |
+| CPU | ｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /帶內顯~任搭價~ | 7,250 | 1 | 7,250 | 熱賣 搭板專案 |
 | MB | ｛華碩 B850M AYW GAMING WIFI｝M-ATX/2.5G+無線/註五年/8+2+1相 | 4,590 | 1 | 4,590 | 價格異動 下殺 (原價4990) |
 | RAM | （已下架）｛Micron Crucial PRO 超頻 32GB(雙通16GB*2) DDR5 6000｝ | – | 1 | – | 不計入總計 |
 | SSD | ｛致態 ZhiTai TiPlus7100s 1TB｝/Gen4/PCIe 4.0/讀7400/寫6900/TLC【五年保】~送疾風暴力吹塵器~ | 5,399 | 2 | 10,798 | 熱賣 |
@@ -31,16 +31,16 @@
 
 | 項目 | 品名 | 單價 | 數量 | 小計 | 備註 |
 |---|---|---:|---:|---:|---|
-| CPU | ｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /帶內顯 | 10,350 | 1 | 10,350 |  |
+| CPU | ｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /帶內顯~任搭價~ | 10,350 | 1 | 10,350 | 熱賣 搭板專案 |
 | MB | ｛微星 B850 GAMING PLUS WIFI｝/ATX/5G+Wi-Fi7/註五年/12+2+1相 | 5,990 | 1 | 5,990 | 任搭折90 |
 | RAM | （已下架）｛Micron Crucial PRO 超頻 32GB(雙通16GB*2) DDR5 6000｝ | – | 1 | – | 不計入總計 |
 | SSD | ｛致態 ZhiTai TiPlus7100s 1TB｝/Gen4/PCIe 4.0/讀7400/寫6900/TLC【五年保】~送疾風暴力吹塵器~ | 5,399 | 2 | 10,798 | 熱賣 |
-| VGA | ｛技嘉 RTX5060 WINDFORCE OC 8G｝2512MHz/20cm/雙風扇/註冊四年 | 17,490 | 1 | 17,490 | 任搭折500 |
+| VGA | ｛技嘉 RTX5060 WINDFORCE OC 8G｝2512MHz/20cm/雙風扇/註冊四年 | 16,690 | 1 | 16,690 |  |
 | PSU | ｛保銳 CyberG II 750W｝雙8/金牌/直出扁線/ATX3.1(PCIe 5.1)/全日系/7年 | 2,090 | 1 | 2,090 |  |
 | CASE | ｛Antec P10C 靜音機殼｝顯卡長40.5/CPU高17.5/前置Type-C/內建風速切換/ATX | 2,690 | 1 | 2,690 |  |
 | COOLER | ｛利民 Assassin King 120 SE｝5導管(6mm)/高14.8cm/AGHP 逆重力導管【WXZ】 | 690 | 1 | 690 |  |
-| **總計** | | | | **50,098** | |
-| 任搭折扣 (估價頁未扣, 結帳時再減) | | | | -590 | 實付約 49,508 |
+| **總計** | | | | **49,298** | |
+| 任搭折扣 (估價頁未扣, 結帳時再減) | | | | -90 | 實付約 49,208 |
 
 ## 高階 · AMD — R9 9950X3D／64G／RTX5070Ti，2K～4K 特效全開
 > 依歐飛 2026/10〈每月組裝說明〉「U9/R9 高階機」：R9 9950X3D＋64G＋1TB SSD ×2＋RTX5070TI 以上。配雙塔散熱、850W 金牌電源。
@@ -82,12 +82,12 @@
 | MB | ｛微星 B860 GAMING PLUS WIFI｝/ATX/Intel 5G+Wi-Fi7/註五年/12+1+1+1相 | 6,590 | 1 | 6,590 | 任搭折190 |
 | RAM | （已下架）｛Micron Crucial PRO 超頻 32GB(雙通16GB*2) DDR5 6000｝ | – | 1 | – | 不計入總計 |
 | SSD | ｛致態 ZhiTai TiPlus7100s 1TB｝/Gen4/PCIe 4.0/讀7400/寫6900/TLC【五年保】~送疾風暴力吹塵器~ | 5,399 | 2 | 10,798 | 熱賣 |
-| VGA | ｛技嘉 RTX5060 WINDFORCE OC 8G｝2512MHz/20cm/雙風扇/註冊四年 | 17,490 | 1 | 17,490 | 任搭折500 |
+| VGA | ｛技嘉 RTX5060 WINDFORCE OC 8G｝2512MHz/20cm/雙風扇/註冊四年 | 16,690 | 1 | 16,690 |  |
 | PSU | ｛保銳 CyberG II 750W｝雙8/金牌/直出扁線/ATX3.1(PCIe 5.1)/全日系/7年 | 2,090 | 1 | 2,090 |  |
 | CASE | ｛Antec P10C 靜音機殼｝顯卡長40.5/CPU高17.5/前置Type-C/內建風速切換/ATX | 2,690 | 1 | 2,690 |  |
 | COOLER | ｛利民 Assassin King 120 SE｝5導管(6mm)/高14.8cm/AGHP 逆重力導管【WXZ】 | 690 | 1 | 690 |  |
-| **總計** | | | | **40,348** | |
-| 任搭折扣 (估價頁未扣, 結帳時再減) | | | | -690 | 實付約 39,658 |
+| **總計** | | | | **39,548** | |
+| 任搭折扣 (估價頁未扣, 結帳時再減) | | | | -190 | 實付約 39,358 |
 
 ## 高階 · Intel — U9-285K／64G／RTX5070Ti，2K～4K 特效全開
 > 依歐飛 2026/10〈每月組裝說明〉「U9/R9 高階機」：U9-285K＋64G＋1TB SSD ×2＋RTX5070TI 以上。配雙塔散熱、850W 金牌電源。
@@ -95,15 +95,15 @@
 | 項目 | 品名 | 單價 | 數量 | 小計 | 備註 |
 |---|---|---:|---:|---:|---|
 | CPU | ｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /帶內顯.K版無扇【代理盒裝】 | 21,500 | 1 | 21,500 |  |
-| MB | ｛微星 PRO Z890-S WIFI｝/ATX/2.5G+Wi-Fi7/註四年/12+1+1+1相 | 7,090 | 1 | 7,090 |  |
+| MB | ｛微星 PRO Z890-S WIFI｝/ATX/2.5G+Wi-Fi7/註四年/12+1+1+1相 | 7,490 | 1 | 7,490 | 任搭折190 |
 | RAM | （已下架）｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝ | – | 1 | – | 不計入總計 |
 | SSD | ｛致態 ZhiTai TiPlus7100s 1TB｝/Gen4/PCIe 4.0/讀7400/寫6900/TLC【五年保】~送疾風暴力吹塵器~ | 5,399 | 2 | 10,798 | 熱賣 |
 | VGA | 限搭機｛微星 RTX5070Ti 16G INSPIRE 3X OC｝2497MHz/29cm/三風扇/註五年 | 47,990 | 1 | 47,990 | 熱賣 限搭機 任搭折290 |
 | PSU | ｛保銳 CyberG II 850W｝雙8/金牌/直出扁線/ATX3.1(PCIe 5.1)/全日系/7年 | 2,390 | 1 | 2,390 |  |
 | CASE | ｛Antec P10C 靜音機殼｝顯卡長40.5/CPU高17.5/前置Type-C/內建風速切換/ATX | 2,690 | 1 | 2,690 |  |
 | COOLER | ｛利民 Phantom Spirit 120｝7導管(6mm)/雙塔雙扇/高15.7cm/陽極黑上蓋【WXZ】 | 1,490 | 1 | 1,490 |  |
-| **總計** | | | | **93,948** | |
-| 任搭折扣 (估價頁未扣, 結帳時再減) | | | | -290 | 實付約 93,658 |
+| **總計** | | | | **94,348** | |
+| 任搭折扣 (估價頁未扣, 結帳時再減) | | | | -480 | 實付約 93,868 |
 
 ## 文書 · Intel — U5-225／32G／內顯，文書、2D 遊戲、4K 影片
 > 依歐飛 2026/10〈每月組裝說明〉「U5 文書機」：U5-225＋32G＋1TB SSD ×2，不裝顯示卡（內顯就能看 4K 影片、跑 2D 遊戲）。CPU 附原廠風扇，用組裝價。
