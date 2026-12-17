@@ -1,4 +1,4 @@
-# 04 處理器 CPU  (報價日期 2026/12/16 19:42)
+# 04 處理器 CPU  (報價日期 2026/12/17 11:59)
 # price	id	flags	name
 
 ## Intel Core Ultra 200S系列1851 腳位【內建 NPU 支援 AI】
@@ -39,12 +39,11 @@
 31450	33		｛AMD R9 9950X3D2｝代理盒裝【16核/32緒】4.3G(↑5.6G)200W /帶內顯
 
 ## AMD Ryzen Threadripper TRX50系列 (不含散熱器)
-51960	35		｛AMD Ryzen TR 9960X盒｝代理盒裝【24核/48緒】4.2G(↑5.4G)350W/128M/4nm
-173550	36		｛AMD Ryzen TR 9980X盒｝代理盒裝【64核/128緒】3.2G(↑5.4G)350W/256M/4nm
+173550	35		｛AMD Ryzen TR 9980X盒｝代理盒裝【64核/128緒】3.2G(↑5.4G)350W/256M/4nm
 
 ## AMD Ryzen Threadripper WRX90系列 (不含散熱器)
-56750	38		｛AMD Ryzen TR PRO 9955WX｝代理盒裝【16核/32緒】4.5G(↑5.4G)350W/64M/4nm
-99950	39		｛AMD Ryzen TR PRO 9965WX｝代理盒裝【24核/48緒】4.2G(↑5.4G)350W/128M/4nm
-143250	40		｛AMD Ryzen TR PRO 9975WX｝代理盒裝【32核/64緒】4.0G(↑5.4G)350W/128M/4nm
-276850	41		｛AMD Ryzen TR PRO 9985WX｝代理盒裝【64核/128緒】3.2G(↑5.4G)350W/256M/4nm
-392000	42		｛AMD Ryzen TR PRO 9995WX｝代理盒裝【96核/192緒】2.5G(↑5.4G)350W/384M/4nm
+56750	37		｛AMD Ryzen TR PRO 9955WX｝代理盒裝【16核/32緒】4.5G(↑5.4G)350W/64M/4nm
+99950	38		｛AMD Ryzen TR PRO 9965WX｝代理盒裝【24核/48緒】4.2G(↑5.4G)350W/128M/4nm
+143250	39		｛AMD Ryzen TR PRO 9975WX｝代理盒裝【32核/64緒】4.0G(↑5.4G)350W/128M/4nm
+276850	40		｛AMD Ryzen TR PRO 9985WX｝代理盒裝【64核/128緒】3.2G(↑5.4G)350W/256M/4nm
+392000	41		｛AMD Ryzen TR PRO 9995WX｝代理盒裝【96核/192緒】2.5G(↑5.4G)350W/384M/4nm
