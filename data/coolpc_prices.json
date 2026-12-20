@@ -1,6 +1,6 @@
 {
  "source": "evaluate.php",
- "quote_date": "2026/12/20 12:06",
+ "quote_date": "2026/12/20 15:07",
  "categories": [
   {
    "id": 1,
@@ -4132,7 +4132,7 @@
       {
        "id": 429,
        "name": "微星 Crosshair 18 HX AI Ultra 9-275HX/RTX5060/16G/1T/18吋 黑｛A2XWFKG-058TW｝",
-       "price": 64900,
+       "price": 74900,
        "list_price": null,
        "flags": []
       },
@@ -11994,7 +11994,7 @@
       },
       {
        "id": 84,
-       "name": "WD 16TB【Ultrastar DC HC560】512MB/7200轉/5年保｛WUH722016CLE6L4｝",
+       "name": "WD 16TB【Ultrastar DC HC555】512MB/7200轉/5年保｛WUH722016CLE6L4｝",
        "price": 35890,
        "list_price": null,
        "flags": []
@@ -15823,104 +15823,97 @@
      "items": [
       {
        "id": 139,
-       "name": "｛酷碼 MasterLiquid PL360 TR5-SP6 水冷｝銅底全覆蓋/Mobius 120風扇/5年【Y】客訂",
-       "price": 11990,
-       "list_price": null,
-       "flags": []
-      },
-      {
-       "id": 140,
        "name": "｛酷碼 MasterLiquid Core Nex 240 ARGB 黑 水冷｝無限鏡可旋轉上蓋/5年【WXZ】",
        "price": 1890,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 141,
+       "id": 140,
        "name": "｛酷碼 MasterLiquid Core Nex 240 ARGB 白 水冷｝無限鏡可旋轉上蓋/5年【WXZ】",
        "price": 1890,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 142,
+       "id": 141,
        "name": "｛酷碼 MasterLiquid Core Nex 360 ARGB 黑 水冷｝無限鏡可旋轉上蓋/5年【WXZ】",
        "price": 2290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 143,
+       "id": 142,
        "name": "｛酷碼 MasterLiquid Core Nex 360 ARGB 白 水冷｝無限鏡可旋轉上蓋/5年【WXZ】",
        "price": 2290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 144,
+       "id": 143,
        "name": "｛酷碼 MasterLiquid Core LCD 4\" 360 黑 水冷｝4吋液晶/可旋轉底座/5年【WXZ】",
        "price": 3290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 145,
+       "id": 144,
        "name": "｛酷碼 MasterLiquid Core LCD 4\" 360 白 水冷｝4吋液晶/可旋轉底座/5年【WXZ】",
        "price": 3290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 146,
+       "id": 145,
        "name": "｛酷碼 MasterLiquid Core LCD 6\" 240 黑 水冷｝6吋液晶/6年【WXZ】",
        "price": 3690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 147,
+       "id": 146,
        "name": "｛酷碼 MasterLiquid Core LCD 6\" 240 白 水冷｝6吋液晶/6年【WXZ】",
        "price": 3690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 148,
+       "id": 147,
        "name": "｛酷碼 MasterLiquid Core LCD 6\" 360 黑 水冷｝6吋液晶/6年【WXZ】",
        "price": 4290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 149,
+       "id": 148,
        "name": "｛酷碼 MasterLiquid Core LCD 6\" 360 白 水冷｝6吋液晶/6年【WXZ】",
        "price": 4290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 150,
+       "id": 149,
        "name": "｛酷碼 MasterLiquid 240 Atmos II Stealth 水冷｝VRM風扇/29mm厚排/6年【WXZ】",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 151,
+       "id": 150,
        "name": "｛酷碼 MasterLiquid 360 Atmos II Stealth 水冷｝VRM風扇/29mm厚排/6年【WXZ】",
        "price": 3490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 152,
+       "id": 151,
        "name": "｛酷碼 MasterLiquid 360 Atmos II LCD ARGB 黑色｝2.1吋液晶/一體式風扇/6年【WXZ】",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 153,
+       "id": 152,
        "name": "｛酷碼 MasterLiquid 360 Atmos II LCD ARGB 白色｝2.1吋液晶/一體式風扇/6年【WXZ】",
        "price": 3990,
        "list_price": null,
@@ -15932,56 +15925,56 @@
      "label": "幾何未來 Geometric Future",
      "items": [
       {
-       "id": 156,
+       "id": 155,
        "name": "｛幾何未來 Eskimo 愛斯基摩 Plus 36 黑 360水冷｝厚:5.7/龍鱗30mm厚扇/3年【WXZ】",
        "price": 2490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 157,
+       "id": 156,
        "name": "｛幾何未來 Eskimo 愛斯基摩 Plus 36 白 360水冷｝厚:5.7/龍鱗30mm厚扇/3年【WXZ】",
        "price": 2490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 158,
+       "id": 157,
        "name": "｛幾何未來 Eskimo 愛斯基摩 Pro 36 黑 360水冷｝厚:5.2/高光波紋漸變上蓋/3年【WXZ】",
        "price": 2490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 159,
+       "id": 158,
        "name": "｛幾何未來 Eskimo 愛斯基摩 Pro 36 白 360水冷｝厚:5.2/高光波紋漸變上蓋/3年【WXZ】",
        "price": 2490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 160,
+       "id": 159,
        "name": "｛幾何未來 Eskimo 愛斯基摩 Pro 42 黑 420水冷｝厚:5.2/高光波紋漸變上蓋/3年【WXZ】",
        "price": 3490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 161,
+       "id": 160,
        "name": "｛幾何未來 Eskimo 愛斯基摩 Pro 42 白 420水冷｝厚:5.2/高光波紋漸變上蓋/3年【WXZ】",
        "price": 3490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 162,
+       "id": 161,
        "name": "｛幾何未來 Eskimo 愛斯基摩 Ultra 42 黑 420水冷｝厚:5.7/積木式串接風扇/5年【WXZ】",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 163,
+       "id": 162,
        "name": "｛幾何未來 Eskimo 愛斯基摩 Ultra 42 白 420水冷｝厚:5.7/積木式串接風扇/5年【WXZ】",
        "price": 3990,
        "list_price": null,
@@ -15993,42 +15986,42 @@
      "label": "先馬 SAMA",
      "items": [
       {
-       "id": 166,
+       "id": 165,
        "name": "｛SAMA L50 240 BK(黑) 水冷｝點陣無限鏡冷頭/28mm風扇/厚:5.5/3年【WXZ】",
        "price": 1390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 167,
+       "id": 166,
        "name": "｛SAMA L50 240 WH(白) 水冷｝點陣無限鏡冷頭/28mm風扇/厚:5.5/3年【WXZ】",
        "price": 1390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 168,
+       "id": 167,
        "name": "｛SAMA L50 360 BK(黑) 水冷｝點陣無限鏡冷頭/28mm風扇/厚:5.5/3年【WXZ】",
        "price": 1690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 169,
+       "id": 168,
        "name": "｛SAMA L50 360 WH(白) 水冷｝點陣無限鏡冷頭/28mm風扇/厚:5.5/3年【WXZ】",
        "price": 1690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 170,
+       "id": 169,
        "name": "｛SAMA Q70 BK(黑) 360水冷｝2.8吋磁吸液晶(附外接套件)/LCP扇葉/厚:5.5/6年【WXZ】",
        "price": 3590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 171,
+       "id": 170,
        "name": "｛SAMA Q70 WH(白) 360水冷｝2.8吋磁吸液晶(附外接套件)/LCP扇葉/厚:5.5/6年【WXZ】",
        "price": 3590,
        "list_price": null,
@@ -16040,63 +16033,63 @@
      "label": "安鈦克 ANTEC",
      "items": [
       {
-       "id": 174,
+       "id": 173,
        "name": "｛Antec Vortex 360 白 ARGB 水冷｝懸浮螺旋意象冷頭/厚:5.2cm/3年【WXYZ】",
        "price": 2190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 175,
+       "id": 174,
        "name": "｛Antec Ultra 360 ARGB 水冷｝多層次鏡面燈效冷頭/厚:5.2cm/3年【WXZ】",
        "price": 1490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 176,
+       "id": 175,
        "name": "｛Antec Luna 360 ARGB 水冷｝無限鏡可旋轉冷頭/厚:5.2cm/3年【WXZ】",
        "price": 1590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 177,
+       "id": 176,
        "name": "｛Antec Skeleton 240 ARGB 水冷｝幾何骨架造型冷頭/厚:5.2cm/3年【WXZ】",
        "price": 1790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 178,
+       "id": 177,
        "name": "｛Antec Skeleton 360 ARGB 黑 水冷｝幾何骨架造型冷頭/厚:5.2cm/3年【WXZ】",
        "price": 2090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 179,
+       "id": 178,
        "name": "｛Antec Skeleton 360 ARGB 白 水冷｝幾何骨架造型冷頭/厚:5.2cm/3年【WXZ】",
        "price": 2090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 180,
+       "id": 179,
        "name": "｛Antec Skeleton Matrix 360 黑 水冷｝幾何骨架造型冷頭/一體式風扇/3年【WXZ】",
        "price": 2190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 181,
+       "id": 180,
        "name": "｛Antec Skeleton Matrix 360 白 水冷｝幾何骨架造型冷頭/一體式風扇/3年【WXZ】",
        "price": 2190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 182,
+       "id": 181,
        "name": "｛Antec Vortex View 360 水冷｝5.0吋 360度可旋轉液晶/Asetek 9th泵浦/6年【WXZ】",
        "price": 3990,
        "list_price": null,
@@ -16108,21 +16101,21 @@
      "label": "快睿 CRYORIG",
      "items": [
       {
-       "id": 185,
+       "id": 184,
        "name": "｛快睿 RHEO 360 睿歐 水冷｝無限鏡水冷頭/加大純銅底座/厚:5.2/3年【WXZ】",
        "price": 1690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 186,
+       "id": 185,
        "name": "｛快睿 CRYO 360 快睿歐(黑) 水冷｝2.8吋液晶/加大純銅底座/厚:5.2/6年【WXZ】",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 187,
+       "id": 186,
        "name": "｛快睿 CRYO 360 快睿歐(白) 水冷｝2.8吋液晶/加大純銅底座/厚:5.2/6年【WXZ】",
        "price": 3990,
        "list_price": null,
@@ -16134,35 +16127,35 @@
      "label": "追風者 Phanteks",
      "items": [
       {
-       "id": 190,
+       "id": 189,
        "name": "｛Phanteks Glacier One 360M25 G2(黑) 水冷｝無限鏡風扇網蓋冷頭/厚:5.2/5年【WXZ】",
        "price": 3390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 191,
+       "id": 190,
        "name": "｛Phanteks Glacier One 360M25 G2(白) 水冷｝無限鏡風扇網蓋冷頭/厚:5.2/5年【WXZ】",
        "price": 3390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 192,
+       "id": 191,
        "name": "｛Phanteks Glacier One 360M25 LCD(黑) 水冷｝6吋液晶/支援雙向顯示/5年【WXZ】",
        "price": 4690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 193,
+       "id": 192,
        "name": "｛Phanteks Glacier One 360M25 LCD(白) 水冷｝6吋液晶/支援雙向顯示/5年【WXZ】",
        "price": 4690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 194,
+       "id": 193,
        "name": "｛Phanteks Glacier One 360 D30 X2(黑) 水冷｝D-RGB 冷頭風扇/厚:5.7/5年【WXZ】",
        "price": 3810,
        "list_price": 4590,
@@ -16172,7 +16165,7 @@
        ]
       },
       {
-       "id": 195,
+       "id": 194,
        "name": "｛Phanteks Glacier One 360 D30 X2(白) 水冷｝D-RGB 冷頭風扇/厚:5.7/5年【WXZ】",
        "price": 4059,
        "list_price": 4890,
@@ -16187,21 +16180,21 @@
      "label": "恩傑 NZXT",
      "items": [
       {
-       "id": 198,
+       "id": 197,
        "name": "｛NZXT Kraken Core 240 RGB 水冷｝一體式風扇/5V-3Pin接頭/5年【WXZ】",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 199,
+       "id": 198,
        "name": "｛NZXT Kraken Core 360 RGB 水冷｝一體式風扇/5V-3Pin接頭/5年【WXZ】",
        "price": 3690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 200,
+       "id": 199,
        "name": "｛NZXT Kraken Plus 240 RGB 黑 水冷｝1.54吋液晶/一體式風扇/6年【WXZ】▼下殺到 12/31 20:00",
        "price": 3690,
        "list_price": 5590,
@@ -16211,7 +16204,7 @@
        ]
       },
       {
-       "id": 201,
+       "id": 200,
        "name": "｛NZXT Kraken Plus 240 RGB 白 水冷｝1.54吋液晶/一體式風扇/6年【WXZ】▼下殺到 12/31 20:00",
        "price": 3690,
        "list_price": 5590,
@@ -16221,42 +16214,42 @@
        ]
       },
       {
-       "id": 202,
+       "id": 201,
        "name": "｛NZXT Kraken Plus 360 RGB 白 水冷｝1.54吋液晶/一體式風扇/6年【WXZ】",
        "price": 6590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 203,
+       "id": 202,
        "name": "｛NZXT Kraken Elite 240 RGB 黑(V2) 水冷｝2.72吋液晶/一體式風扇/6年【WXZ】",
        "price": 8990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 204,
+       "id": 203,
        "name": "｛NZXT Kraken Elite 240 RGB 白(V2) 水冷｝2.72吋液晶/一體式風扇/6年【WXZ】",
        "price": 8990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 205,
+       "id": 204,
        "name": "｛NZXT Kraken Elite 280 RGB 黑(V2) 水冷｝2.72吋液晶/一體式風扇/6年【WXZ】",
        "price": 9490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 206,
+       "id": 205,
        "name": "｛NZXT Kraken Elite 280 RGB 白(V2) 水冷｝2.72吋液晶/一體式風扇/6年【WXZ】",
        "price": 9490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 207,
+       "id": 206,
        "name": "｛NZXT Kraken Elite 360 RGB 黑(V2) 水冷｝2.72吋液晶/一體式風扇/6年【WXZ】▼下殺到 12/31 20:00",
        "price": 8990,
        "list_price": 9900,
@@ -16266,7 +16259,7 @@
        ]
       },
       {
-       "id": 208,
+       "id": 207,
        "name": "｛NZXT Kraken Elite 360 RGB 白(V2) 水冷｝2.72吋液晶/一體式風扇/6年【WXZ】▼下殺到 12/31 20:00",
        "price": 8990,
        "list_price": 9900,
@@ -16276,14 +16269,14 @@
        ]
       },
       {
-       "id": 209,
+       "id": 208,
        "name": "｛NZXT Kraken Elite 420 RGB 黑 水冷｝2.72吋液晶/一體式風扇/6年【WXZ】",
        "price": 10900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 210,
+       "id": 209,
        "name": "｛NZXT Kraken Elite 420 RGB 白 水冷｝2.72吋液晶/一體式風扇/6年【WXZ】",
        "price": 10900,
        "list_price": null,
@@ -16295,7 +16288,7 @@
      "label": "美商艾湃電競(首利) Apexgaming",
      "items": [
       {
-       "id": 214,
+       "id": 213,
        "name": "｛Apexgaming NANCOOL PRO 魔立方360 黑｝A.RGB/厚:5.2/3年【WXZ】原價$2990！",
        "price": 1490,
        "list_price": null,
@@ -16307,21 +16300,21 @@
      "label": "銀欣 SILVERSTONE",
      "items": [
       {
-       "id": 217,
+       "id": 216,
        "name": "｛銀欣 XE360-4677 水冷｝LGA 4677腳位專用/銅底全覆蓋/3年保【客訂】",
        "price": 10900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 218,
+       "id": 217,
        "name": "｛銀欣 XE360-TR5-V2 水冷｝sTR5/SP6 腳位專用/銅底全覆蓋/3年保【Y】客訂",
        "price": 10500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 219,
+       "id": 218,
        "name": "｛銀欣 NovaPeak 240 ARGB 水冷｝模組化線材/微凸銅底/3年保【WXZ】原價$2590",
        "price": 1790,
        "list_price": null,
@@ -16330,7 +16323,7 @@
        ]
       },
       {
-       "id": 220,
+       "id": 219,
        "name": "｛銀欣 NovaPeak 360 ARGB 水冷｝模組化線材/微凸銅底/3年保【WXZ】原價$2990",
        "price": 2190,
        "list_price": null,
@@ -16339,7 +16332,7 @@
        ]
       },
       {
-       "id": 221,
+       "id": 220,
        "name": "｛銀欣 IceMyst 360 水冷｝堆疊式冷頭風扇(選購)/3年保【WXZ】加送 IMF70冷頭扇*1",
        "price": 2990,
        "list_price": null,
@@ -16348,7 +16341,7 @@
        ]
       },
       {
-       "id": 222,
+       "id": 221,
        "name": "｛銀欣 IMF70 ARGB 水冷｝IceMyst系列專用/ARGB/堆疊式卡扣/320度旋轉設計",
        "price": 390,
        "list_price": null,
@@ -16360,98 +16353,98 @@
      "label": "利民 Thermalright(索摩樂)",
      "items": [
       {
-       "id": 225,
+       "id": 224,
        "name": "｛利民 Frozen Warframe 360 SE BLACK ARGB｝2吋可轉向磁吸液晶/5年【WXZ】",
        "price": 2790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 226,
+       "id": 225,
        "name": "｛利民 Frozen Warframe 360 SE WHITE ARGB｝2吋可轉向磁吸液晶/5年【WXZ】",
        "price": 2890,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 227,
+       "id": 226,
        "name": "｛利民 Frozen Warframe 240 BLACK ARGB｝2.4吋可轉向磁吸液晶/5年【WXZ】",
        "price": 2790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 228,
+       "id": 227,
        "name": "｛利民 Frozen Warframe 240 WHITE ARGB｝2.4吋可轉向磁吸液晶/5年【WXZ】",
        "price": 2890,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 229,
+       "id": 228,
        "name": "｛利民 Frozen Warframe 360 BLACK ARGB｝2.4吋可轉向磁吸液晶/5年【WXZ】",
        "price": 3190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 230,
+       "id": 229,
        "name": "｛利民 Frozen Warframe 360 WHITE ARGB｝2.4吋可轉向磁吸液晶/5年【WXZ】",
        "price": 3290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 231,
+       "id": 230,
        "name": "｛利民 Frozen Warframe 420 BLACK ARGB｝2.4吋可轉向磁吸液晶/5年【WXZ】",
        "price": 4090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 232,
+       "id": 231,
        "name": "｛利民 Frozen Warframe 420 WHITE ARGB｝ 2.4吋可轉向磁吸液晶/5年【WXZ】",
        "price": 4390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 233,
+       "id": 232,
        "name": "｛利民 Grand Vision 360 ARGB BLACK｝3.4吋可轉向磁吸液晶/5年【WXZ】",
        "price": 3890,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 234,
+       "id": 233,
        "name": "｛利民 Grand Vision 360 ARGB WHITE｝3.4吋可轉向磁吸液晶/5年【WXZ】",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 235,
+       "id": 234,
        "name": "｛利民 Trofeo Vision 360 ARGB BLACK｝6.86吋磁吸液晶/一體式風扇/6年【WXZ】",
        "price": 4890,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 236,
+       "id": 235,
        "name": "｛利民 Trofeo Vision 360 ARGB WHITE｝6.86吋磁吸液晶/一體式風扇/6年【WXZ】",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 237,
+       "id": 236,
        "name": "｛利民 Wonder Vision 360 UB ARGB BLACK｝6.67吋曲面液晶/一體式風扇/6年【WXZ】",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 238,
+       "id": 237,
        "name": "｛利民 Wonder Vision 360 UB ARGB WHITE｝6.67吋曲面液晶/一體式風扇/6年【WXZ】",
        "price": 7090,
        "list_price": null,
@@ -16463,77 +16456,77 @@
      "label": "聯力工業 LIAN LI【6年/漏液依年限折舊/曲面屏3年】",
      "items": [
       {
-       "id": 241,
+       "id": 240,
        "name": "｛聯力 HydroShift II LCD-C 360N 黑 裸排水冷｝風扇選購/2.1吋/側置水冷管/6年【XZ】",
        "price": 4799,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 242,
+       "id": 241,
        "name": "｛聯力 HydroShift II LCD-S 360N 黑 裸排水冷｝風扇選購/3.4吋/側置水冷管/6年【XZ】",
        "price": 4999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 243,
+       "id": 242,
        "name": "｛聯力 HydroShift II LCD-S 360N 白 裸排水冷｝風扇選購/3.4吋/側置水冷管/6年【XZ】",
        "price": 4999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 244,
+       "id": 243,
        "name": "｛聯力 HydroShift II LCD-S 360TL 黑｝TL-Flex風扇+控制器/3.4吋/側置水冷管/6年【XZ】",
        "price": 7699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 245,
+       "id": 244,
        "name": "｛聯力 HydroShift II LCD-S 360TL 白｝TL-Flex風扇+控制器/3.4吋/側置水冷管/6年【XZ】",
        "price": 7699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 246,
+       "id": 245,
        "name": "｛聯力 HydroShift II OLED Curved 360N 黑 裸排｝風扇選購/6.67吋電動曲面液晶/6年【XZ】",
        "price": 8499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 247,
+       "id": 246,
        "name": "｛聯力 HydroShift II OLED Curved 360N 白 裸排｝風扇選購/6.67吋電動曲面液晶/6年【XZ】",
        "price": 8499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 248,
+       "id": 247,
        "name": "｛聯力 HydroShift II OLED Curved 360P 黑｝P28 V2風扇/6.67吋電動曲面液晶/6年【XZ】",
        "price": 9399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 249,
+       "id": 248,
        "name": "｛聯力 HydroShift II OLED Curved 360P 白｝P28 V2風扇/6.67吋電動曲面液晶/6年【XZ】",
        "price": 9399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 250,
+       "id": 249,
        "name": "｛聯力 HydroShift II OLED Curved 360TL 黑｝TL Flex風扇/6.67吋電動曲面液晶/6年【XZ】",
        "price": 10599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 251,
+       "id": 250,
        "name": "｛聯力 HydroShift II OLED Curved 360TL 白｝TL Flex風扇/6.67吋電動曲面液晶/6年【XZ】",
        "price": 10599,
        "list_price": null,
@@ -16545,49 +16538,49 @@
      "label": "技嘉 GIGABYTE",
      "items": [
       {
-       "id": 254,
+       "id": 253,
        "name": "｛技嘉 EAGLE 360 黑 水冷｝磁吸式可轉向上蓋/預鎖高靜壓風扇/(註冊3+2年)【WXZ】",
        "price": 2490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 255,
+       "id": 254,
        "name": "｛技嘉 EAGLE 360 ICE(白) 水冷｝磁吸式可轉向上蓋/預鎖高靜壓風扇/(註冊3+2年)【WXZ】",
        "price": 2490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 256,
+       "id": 255,
        "name": "｛技嘉 GAMING 360 黑 飛鷹水冷｝磁吸式可轉向上蓋/滑扣風扇/(註冊3+2年)【WXZ】",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 258,
+       "id": 257,
        "name": "｛技嘉 GAMING 360 ICE(白) 飛鷹水冷｝磁吸式可轉向上蓋/滑扣風扇/(註冊3+2年)【WXZ】",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 260,
+       "id": 259,
        "name": "｛技嘉 AORUS WATERFORCE II 360 鷹魂二代｝可旋轉冷頭/卡扣風扇/5年【WXZ】",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 261,
+       "id": 260,
        "name": "｛技嘉 AORUS WATERFORCE II 360 ICE(白) 鷹魂二代｝可轉冷頭/卡扣風扇/5年【WXZ】",
        "price": 4490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 262,
+       "id": 261,
        "name": "｛技嘉 AORUS WATERFORCE X II 360 鷹神二代｝LCD顯示/磁吸串接風扇/6年【WXYZ】▼下殺到 12/31 20:00",
        "price": 7778,
        "list_price": 8990,
@@ -16597,7 +16590,7 @@
        ]
       },
       {
-       "id": 263,
+       "id": 262,
        "name": "｛技嘉 AORUS WATERFORCE X II 360 ICE(白) 鷹神二代｝LCD/磁吸風扇/6年【WXYZ】▼下殺到 12/31 20:00",
        "price": 8278,
        "list_price": 9490,
@@ -16612,21 +16605,21 @@
      "label": "華擎 ASRock",
      "items": [
       {
-       "id": 266,
+       "id": 265,
        "name": "｛ASRock Pro 360 ARGB(黑) 水冷｝環形葉片預裝風扇/0dB低負載停轉/6年【XZ】",
        "price": 2390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 267,
+       "id": 266,
        "name": "｛ASRock Steel Legend Dark 360 LCD(黑) 水冷｝3.4吋液晶/VRM風扇/LCP扇葉/6年【XZ】",
        "price": 5790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 268,
+       "id": 267,
        "name": "｛ASRock Steel Legend 360 LCD(白) 水冷｝3.4吋液晶/VRM風扇/LCP扇葉/6年【XZ】",
        "price": 5790,
        "list_price": null,
@@ -16638,28 +16631,28 @@
      "label": "全漢 FSP",
      "items": [
       {
-       "id": 271,
+       "id": 270,
        "name": "｛全漢 AE24 黑 240水冷｝無限鏡燈效/日本製雙滾珠風扇/厚:5.2/3年【WXZ】",
        "price": 1790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 272,
+       "id": 271,
        "name": "｛全漢 AE24 白 240水冷｝無限鏡燈效/日本製雙滾珠風扇/厚:5.2/3年【WXZ】",
        "price": 1790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 273,
+       "id": 272,
        "name": "｛全漢 AE36 黑 360水冷｝無限鏡燈效/日本製雙滾珠風扇/厚:5.2/3年【WXZ】",
        "price": 2290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 274,
+       "id": 273,
        "name": "｛全漢 AE36 白 360水冷｝無限鏡燈效/日本製雙滾珠風扇/厚:5.2/3年【WXZ】",
        "price": 2290,
        "list_price": null,
@@ -16671,70 +16664,70 @@
      "label": "創氪星系 TRYX【水冷/無光扇(6年保) 螢幕/ARGB扇(2年保】",
      "items": [
       {
-       "id": 277,
+       "id": 276,
        "name": "｛TRYX HOLO 360 ARGB 黑 水冷｝全息投影/一體式風扇/Asetek泵浦/6年【WXZ】",
        "price": 6490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 278,
+       "id": 277,
        "name": "｛TRYX HOLO 360 ARGB 白 水冷｝全息投影/一體式風扇/Asetek泵浦/6年【WXZ】",
        "price": 6490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 279,
+       "id": 278,
        "name": "｛TRYX STAGE 360 ARGB 黑 水冷｝4.0吋雙螢幕/Asetek泵浦/6年【WXZ】",
        "price": 7990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 280,
+       "id": 279,
        "name": "｛TRYX STAGE 360 ARGB 白 水冷｝4.0吋雙螢幕/Asetek泵浦/6年【WXZ】",
        "price": 7990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 281,
+       "id": 280,
        "name": "｛TRYX Panorama SE 240 ARGB 黑｝6.5曲面可旋轉螢幕/Asetek泵浦/6年【WXZ】",
        "price": 7690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 282,
+       "id": 281,
        "name": "｛TRYX Panorama SE 240 ARGB 白｝6.5曲面可旋轉螢幕/Asetek泵浦/6年【WXZ】",
        "price": 7690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 283,
+       "id": 282,
        "name": "｛TRYX Panorama SE 360 ARGB 黑｝6.5曲面可旋轉螢幕/Asetek泵浦/6年【WXZ】",
        "price": 8990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 284,
+       "id": 283,
        "name": "｛TRYX Panorama 240 ARGB 黑｝6.5曲面螢幕/VRM風扇/Asetek8 v2/6年【WXZ】",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 285,
+       "id": 284,
        "name": "｛TRYX Panorama 240 ARGB 白｝6.5曲面螢幕/VRM風扇/Asetek8 v2/6年【WXZ】",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 286,
+       "id": 285,
        "name": "｛TRYX Panorama 360 ARGB 黑｝6.5曲面螢幕/VRM風扇/Asetek8 v2/6年【WXZ】",
        "price": 11490,
        "list_price": null,
@@ -16743,7 +16736,7 @@
        ]
       },
       {
-       "id": 288,
+       "id": 287,
        "name": "｛TRYX Panorama 360 ARGB 白｝6.5曲面螢幕/VRM風扇/Asetek8 v2/6年【WXZ】",
        "price": 11490,
        "list_price": null,
@@ -16752,7 +16745,7 @@
        ]
       },
       {
-       "id": 290,
+       "id": 289,
        "name": "｛TRYX Panorama 360 黑(無光)｝6.5曲面螢幕/VRM風扇/Asetek8 v2/6年【WXZ】",
        "price": 11490,
        "list_price": null,
@@ -16766,56 +16759,56 @@
      "label": "喬思伯 JONSBO【故障換新、漏液損害賠償】",
      "items": [
       {
-       "id": 294,
+       "id": 293,
        "name": "｛喬思伯 TH-240 黑色版｝A.RGB/溫度監控/一體式無限鏡風扇/厚:5.5cm/5年【WXZ】",
        "price": 2190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 295,
+       "id": 294,
        "name": "｛喬思伯 TH-240 白色版｝A.RGB/溫度監控/一體式無限鏡風扇/厚:5.5cm/5年【WXZ】",
        "price": 2190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 296,
+       "id": 295,
        "name": "｛喬思伯 TH-360 黑色版｝A.RGB/溫度監控/一體式無限鏡風扇/厚:5.5cm/5年【WXZ】",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 297,
+       "id": 296,
        "name": "｛喬思伯 TH-360 白色版｝A.RGB/溫度監控/一體式無限鏡風扇/厚:5.5cm/5年【WXZ】",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 298,
+       "id": 297,
        "name": "｛喬思伯 TX-360 黑色版｝3.95吋磁吸式液晶/一體式風扇/厚:5.5cm/5年【WXZ】",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 299,
+       "id": 298,
        "name": "｛喬思伯 TX-360 白色版｝3.95吋磁吸式液晶/一體式風扇/厚:5.5cm/5年【WXZ】",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 300,
+       "id": 299,
        "name": "｛喬思伯 TF3-360 黑色版｝4螢幕水冷/3.5吋液晶/一體式三螢幕風扇/厚:5.5/6年【WXZ】",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 301,
+       "id": 300,
        "name": "｛喬思伯 TF3-360 白色版｝4螢幕水冷/3.5吋液晶/一體式三螢幕風扇/厚:5.5/6年【WXZ】",
        "price": 6990,
        "list_price": null,
@@ -16827,7 +16820,7 @@
      "label": "水冷套件-水冷液【客訂商品】",
      "items": [
       {
-       "id": 303,
+       "id": 302,
        "name": "｛曜越 T1000 透明水冷液｝1000ml(CL-W245)【共7種顏色請詢問】",
        "price": 790,
        "list_price": null,
@@ -21443,20 +21436,27 @@
       },
       {
        "id": 402,
+       "name": "｛技嘉 MO27Q28G｝〈2H1P1C/WOLED/280Hz/含喇叭/HDR500/HDMI 2.1/霧面面板〉可升降旋轉",
+       "price": 14990,
+       "list_price": null,
+       "flags": []
+      },
+      {
+       "id": 403,
        "name": "｛技嘉 MO27Q2A｝〈2H1P1C/OLED/280Hz/含喇叭/HDR400/HDMI 2.1〉可升降旋轉",
        "price": 14190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 403,
+       "id": 404,
        "name": "｛技嘉 MO27Q28GR｝〈2H1P1C/WOLED/280Hz/含喇叭/HDR500/HDMI 2.1/鏡面面板〉可升降旋轉",
        "price": 14211,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 404,
+       "id": 405,
        "name": "｛技嘉 FO27Q28G｝〈2H1P1C/WOLED/280Hz/HDR10/DP 2.1〉面板四年防烙印",
        "price": 16900,
        "list_price": 16990,
@@ -21466,21 +21466,21 @@
        ]
       },
       {
-       "id": 407,
+       "id": 408,
        "name": "｛華碩 VA27AQ｝〈1A1H1P/IPS/含喇叭/HDR10〉",
        "price": 3688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 408,
+       "id": 409,
        "name": "｛華碩 VA27AQSE｝〈1A1H1P/IPS/含喇叭/HDR10〉可升降旋轉",
        "price": 4550,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 409,
+       "id": 410,
        "name": "｛華碩 ProArt PA278QGV｝〈1H1P/IPS/120Hz/含喇叭/無亮點〉可升降旋轉",
        "price": 5878,
        "list_price": 5988,
@@ -21490,77 +21490,77 @@
        ]
       },
       {
-       "id": 410,
+       "id": 411,
        "name": "｛華碩 ProArt PA278CFRV｝〈1H2P1C/IPS/100Hz/含喇叭/HDR400/無亮點〉可升降旋轉",
        "price": 9888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 411,
+       "id": 412,
        "name": "｛華碩 ProArt PA278CGRV｝〈1H2P1C/IPS/144Hz/含喇叭HDR400〉可升降旋轉",
        "price": 9878,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 412,
+       "id": 413,
        "name": "｛華碩 TUF Gaming VG27AQ5A｝〈2H1P/IPS/210Hz/含喇叭/HDR10〉",
        "price": 4288,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 413,
+       "id": 414,
        "name": "｛華碩 TUF Gaming VG27AQL5A｝〈2H1P/IPS/210Hz/含喇叭/HDR400〉可升降旋轉",
        "price": 4688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 414,
+       "id": 415,
        "name": "｛華碩 TUF Gaming VG27AQL5A-W｝〈2H1P/IPS/210Hz/含喇叭/HDR400/白色〉可升降旋轉",
        "price": 4688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 415,
+       "id": 416,
        "name": "｛華碩 TUF Gaming VG27AQ5F｝〈2H1P/IPS/220Hz/含喇叭/HDR10〉",
        "price": 4588,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 416,
+       "id": 417,
        "name": "｛華碩 TUF Gaming VG27AQL5F｝〈2H1P/IPS/220Hz/含喇叭/HDR400〉",
        "price": 4988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 417,
+       "id": 418,
        "name": "｛華碩 TUF Gaming VG27AQME5F｝〈2H1P/IPS/255Hz/含喇叭/HDR10〉",
        "price": 5111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 418,
+       "id": 419,
        "name": "｛華碩 TUF Gaming VG27WQ5F｝〈2H1P/VA曲面/220Hz/含喇叭/HDR10〉三模切換",
        "price": 5988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 419,
+       "id": 420,
        "name": "｛華碩 TUF Gaming VG27AQM5A｝〈2H1P/IPS/300Hz/含喇叭/HDR10/HDMI 2.1〉",
        "price": 5988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 420,
+       "id": 421,
        "name": "｛華碩 TUF Gaming VG27AQM5F｝〈2H1P1C/IPS/320Hz/含喇叭/HDR10/HDMI 2.1〉",
        "price": 5988,
        "list_price": 6988,
@@ -21570,35 +21570,35 @@
        ]
       },
       {
-       "id": 421,
+       "id": 422,
        "name": "｛華碩 ROG Strix XG27ACSR｝〈1H1P1C/IPS/220Hz/HDR400〉",
        "price": 5688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 422,
+       "id": 423,
        "name": "｛華碩 ROG Strix XG27ACSR-W｝〈1H1P1C/IPS/220Hz/HDR400/白色〉",
        "price": 5688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 423,
+       "id": 424,
        "name": "｛華碩 ROG Strix XG27ACMES｝〈1H1P1C/IPS/255Hz/HDR400/〉",
        "price": 6618,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 424,
+       "id": 425,
        "name": "｛華碩 ROG Strix XG27ACMES-W｝〈1H1P1C/IPS/255Hz/HDR400/白色〉",
        "price": 6618,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 425,
+       "id": 426,
        "name": "｛華碩 ROG Strix XG27WCMS｝〈1H1P1C/VA曲面/1500R/280Hz/HDR400/HDMI 2.1〉",
        "price": 8111,
        "list_price": 9688,
@@ -21608,28 +21608,28 @@
        ]
       },
       {
-       "id": 427,
+       "id": 428,
        "name": "｛華碩 ROG Strix XG27ACMSR｝〈1H1P1C/IPS/360Hz/HDR400〉三模切換 可升降旋轉",
        "price": 8688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 429,
+       "id": 430,
        "name": "｛華碩 ROG Strix XG27AQDMES｝〈2H1P/OLED/240Hz/HDR10/HDMI2.1〉",
        "price": 9999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 430,
+       "id": 431,
        "name": "｛華碩 ROG Strix XG27ACNS｝〈1H1P1C/IPS/475Hz/HDR400〉三模切換 可升降旋轉",
        "price": 10988,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 432,
+       "id": 433,
        "name": "｛華碩 ROG Strix XG27AQDMGR｝〈2H1P/WOLED/240Hz/HDR400/HDMI 2.1〉可升降旋轉",
        "price": 12888,
        "list_price": 13888,
@@ -21639,35 +21639,42 @@
        ]
       },
       {
-       "id": 433,
+       "id": 434,
        "name": "｛華碩 ROG Strix XG27AQWMG｝〈2H1P/WOLED/280Hz/HDR500/HDMI 2.1〉可升降旋轉",
        "price": 13888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 434,
+       "id": 435,
        "name": "｛華碩 ROG Strix XG27ACDMS｝〈1H1P1C/OLED/280Hz/HDR400/HDMI 2.1〉可升降旋轉",
        "price": 13888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 435,
+       "id": 436,
+       "name": "｛華碩 ROG Strix XG27AQDNG｝〈2H1P/OLED/360Hz/HDR400/HDMI 2.1〉",
+       "price": 17888,
+       "list_price": null,
+       "flags": []
+      },
+      {
+       "id": 437,
        "name": "｛華碩 ROG Strix XG27AQNGV｝〈2H1P/Ultrafast IPS/360Hz/G-Sync Pulsar/電競雙模〉可升降旋轉",
        "price": 16888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 437,
+       "id": 439,
        "name": "｛華碩 ROG Strix XG27ACDMSR｝〈1H1P1C/OLED/320Hz/HDR10〉可升降旋轉",
        "price": 19888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 439,
+       "id": 441,
        "name": "｛華碩 ROG Swift PG27AQWP-G 20周年限定版｝〈2H1P/OLED/HDR500〉2K-540Hz/HD-720Hz切換",
        "price": 29888,
        "list_price": 32888,
@@ -21677,7 +21684,7 @@
        ]
       },
       {
-       "id": 440,
+       "id": 442,
        "name": "｛華碩 ROG Swift PG27AQWP-W｝〈2H1P/OLED/540Hz/HDR500/DP 2.1〉2K-540Hz/HD-720Hz切換",
        "price": 32888,
        "list_price": null,
@@ -21689,28 +21696,28 @@
      "label": "27吋(3840*2160)(4K 16:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "id": 444,
+       "id": 446,
        "name": "｛MSI PRO MP273UP E6｝〈2H1P/IPS/含喇叭〉",
        "price": 5488,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 445,
+       "id": 447,
        "name": "｛MSI Modern MD272UPHW｝〈2H1P1C/IPS/含喇叭/HDR400/白色〉可升降旋轉",
        "price": 7490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 446,
+       "id": 448,
        "name": "｛MSI Modern MD272UPSW｝〈1H1P1C/IPS/含喇叭/白色〉智慧螢幕.可升降旋轉",
        "price": 6490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 447,
+       "id": 449,
        "name": "｛MSI PRO MAX 271UPXW12G｝〈2H1P2C/OLED/120Hz/含喇叭/白色〉可升降旋轉",
        "price": 21900,
        "list_price": 23900,
@@ -21720,21 +21727,21 @@
        ]
       },
       {
-       "id": 448,
+       "id": 450,
        "name": "｛MSI MAG 275UPD E14｝〈2H1P/IPS/含喇叭/HDMI 2.1〉4K-144Hz/FHD-288Hz切換",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 449,
+       "id": 451,
        "name": "｛MSI MAG 274UPDF E16M｝〈2H1P1C/IPS/HDR1000/HDMI 2.1〉Mini-LED.4K-160Hz/FHD-320Hz切換",
        "price": 11111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 450,
+       "id": 452,
        "name": "｛MSI MPG 274URDFW E16M｝〈2H1P1C/IPS/HDR1000/HDMI 2.1/白色〉Mini-LED.4K-160Hz/FHD-320Hz切換",
        "price": 14900,
        "list_price": 15900,
@@ -21744,42 +21751,42 @@
        ]
       },
       {
-       "id": 451,
+       "id": 453,
        "name": "｛MSI MAG 272UP QD-OLED E16｝〈2H1P1C/OLED/165Hz/HDR400/HDMI 2.1〉",
        "price": 16900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 453,
+       "id": 455,
        "name": "｛MSI MAG 272UP QD-OLED X24｝〈2H1P1C/OLED/240Hz/HDR400/HDMI 2.1〉",
        "price": 19900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 455,
+       "id": 457,
        "name": "｛MSI MPG 272URX QD-OLED｝〈2H1P1C/OLED/240Hz/HDR400/HDMI 2.1/DP 2.1〉可升降旋轉",
        "price": 24888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 456,
+       "id": 458,
        "name": "｛PHILIPS 27M2N8800｝〈2H1P/QD-OLED/240Hz/HDR400〉可升降 客訂廠商直送",
        "price": 24888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 457,
+       "id": 459,
        "name": "｛AOC U27B35｝〈2H1P/IPS/HDR10〉",
        "price": 5190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 458,
+       "id": 460,
        "name": "｛AOC U27B3CF｝〈1H1C/IPS/HDR10/含喇叭〉可升降支架",
        "price": 6070,
        "list_price": 6399,
@@ -21789,7 +21796,7 @@
        ]
       },
       {
-       "id": 459,
+       "id": 461,
        "name": "｛AOC AGON AG277UX｝〈2H1P/IPS/HDR600〉4K-160Hz/FHD-320Hz 雙模 可升降旋轉",
        "price": 10800,
        "list_price": 12800,
@@ -21799,28 +21806,28 @@
        ]
       },
       {
-       "id": 460,
+       "id": 462,
        "name": "｛Acer SA272K｝〈2H1P/IPS/含喇叭〉",
        "price": 4688,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 461,
+       "id": 463,
        "name": "｛Acer Nitro VG270K L1｝〈2H1P/IPS/含喇叭/HDR10〉4K-72Hz/FHD-144Hz切換",
        "price": 4999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 462,
+       "id": 464,
        "name": "｛Acer Nitro VG272K V3｝〈2H1P/IPS/含喇叭/HDR400/HDMI 2.1〉",
        "price": 7999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 463,
+       "id": 465,
        "name": "｛Acer Nitro VG270K V4｝〈2H1P/IPS/含喇叭/HDR10/HDMI 2.1〉4K-160Hz/FHD-320Hz切換",
        "price": 6211,
        "list_price": 6688,
@@ -21830,7 +21837,7 @@
        ]
       },
       {
-       "id": 464,
+       "id": 466,
        "name": "｛Acer Nitro XV272K V5｝〈2H1P/IPS/含喇叭/HDR400/HDMI 2.1〉4K-160Hz/FHD-320Hz搖控器一鍵切換",
        "price": 7588,
        "list_price": 7699,
@@ -21840,21 +21847,21 @@
        ]
       },
       {
-       "id": 465,
+       "id": 467,
        "name": "｛Acer ProCreator PE270KT｝〈2H1P1C/IPS/含喇叭/HDR400/觸控〉4K-72Hz/FHD-144Hz 雙模式",
        "price": 15980,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 466,
+       "id": 468,
        "name": "｛Acer Predator XB273K V7｝〈1H1P1C/160Hz/含喇叭/HDR400〉可升降旋轉",
        "price": 8999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 468,
+       "id": 470,
        "name": "｛Acer Predator X27 G2｝〈2H1P/QD-OLED/120Hz/含喇叭/HDR400〉可升降旋轉",
        "price": 17999,
        "list_price": 19999,
@@ -21864,7 +21871,7 @@
        ]
       },
       {
-       "id": 469,
+       "id": 471,
        "name": "｛BenQ MOBIUZ EX271UZ｝〈2H1P1C/OLED/240Hz/HDR400/HDMI 2.1/白色〉",
        "price": 26618,
        "list_price": 26888,
@@ -21875,7 +21882,7 @@
        ]
       },
       {
-       "id": 472,
+       "id": 474,
        "name": "｛BenQ MA270U｝〈2H1C/IPS/含喇叭/HDR400〉可升降旋轉.即插即準的Mac顯色",
        "price": 14100,
        "list_price": 14888,
@@ -21885,14 +21892,14 @@
        ]
       },
       {
-       "id": 473,
+       "id": 475,
        "name": "｛BenQ MA270UP｝〈2H1C/IPS/含喇叭/HDR400/鏡面面板〉可升降旋轉.即插即準的Mac顯色",
        "price": 14798,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 474,
+       "id": 476,
        "name": "｛BenQ PD2705U｝〈1H1P1C/IPS/含喇叭/HDR10〉可升降旋轉.ICCsync色彩模式調整",
        "price": 9988,
        "list_price": 10888,
@@ -21902,7 +21909,7 @@
        ]
       },
       {
-       "id": 475,
+       "id": 477,
        "name": "｛BenQ PD2706U｝〈1H1P1C/IPS/含喇叭/HDR400〉可升降旋轉",
        "price": 12888,
        "list_price": 13888,
@@ -21912,14 +21919,14 @@
        ]
       },
       {
-       "id": 476,
+       "id": 478,
        "name": "｛BenQ PD2725U｝〈2H1P1C/IPS/含喇叭/HDR400〉可升降旋轉.高度Mac相容色彩",
        "price": 19888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 477,
+       "id": 479,
        "name": "｛BenQ PD2732U｝〈1H1P1C/IPS/HDR10〉可升降旋轉.高度Mac相容色彩",
        "price": 25888,
        "list_price": 26888,
@@ -21929,17 +21936,7 @@
        ]
       },
       {
-       "id": 478,
-       "name": "｛BenQ PD2770U｝〈2H1P1C/IPS/HDR10〉可升降旋轉.內建校色器 (客訂)",
-       "price": 49888,
-       "list_price": 58888,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "id": 479,
+       "id": 480,
        "name": "｛BenQ SW272U｝〈2H1P1C/IPS/HDR10〉數位紙技術.SDI轉HDMI設備兼容性",
        "price": 48888,
        "list_price": null,
@@ -21949,7 +21946,7 @@
        ]
       },
       {
-       "id": 482,
+       "id": 483,
        "name": "｛DELL P2723QE｝〈1H1P1C/IPS/四年保〉RJ-45介面.可升降旋轉",
        "price": 15200,
        "list_price": 15788,
@@ -21959,14 +21956,14 @@
        ]
       },
       {
-       "id": 483,
+       "id": 484,
        "name": "｛DELL P2725QE｝〈1H1P1C/IPS/100Hz/無亮點/四年保〉RJ-45介面.可升降旋轉",
        "price": 14111,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 484,
+       "id": 485,
        "name": "｛DELL S2725QS｝〈2H1P/IPS/120Hz/含喇叭/HDMI 2.1/無亮點/四年保〉可升降旋轉",
        "price": 9599,
        "list_price": null,
@@ -21975,37 +21972,30 @@
        ]
       },
       {
-       "id": 485,
+       "id": 486,
        "name": "｛DELL U2725QE｝〈1H1P1C/IPS/120Hz/HDR600/HDMI 2.1/無亮點/四年保〉RJ-45介面.可升降旋轉",
        "price": 24888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 486,
+       "id": 487,
        "name": "｛DELL Alienware AW2725Q｝〈2H1P/OLED/240Hz/HDR400/HDMI 2.1/無亮點〉可升降旋轉",
        "price": 32888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 487,
+       "id": 488,
        "name": "｛LG UltraFine 27UP850K-W｝〈2H1P1C/IPS/含喇叭/HDR400〉可升降旋轉",
        "price": 11900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 488,
+       "id": 489,
        "name": "｛LG 27U730SA-W｝〈2H1C/IPS/含喇叭/HDR10/白色〉智慧螢幕.支援Airplay",
        "price": 9810,
-       "list_price": null,
-       "flags": []
-      },
-      {
-       "id": 489,
-       "name": "｛LG UltraGear 27G850A-B｝〈2H1P/IPS/HDR600/HDMI 2.1/DP 2.1〉4K-240Hz/FHD-480Hz切換",
-       "price": 14900,
        "list_price": null,
        "flags": []
       },
@@ -24247,34 +24237,41 @@
       },
       {
        "id": 843,
-       "name": "｛BenQ ScreenBar Pro｝〈非對稱光型/入席偵測自動開關燈/AA級均勻照明/銀色〉",
+       "name": "｛BenQ ScreenBar Pro｝〈非對稱光型/入席偵測自動開關燈/AA級均勻照明/黑色〉",
        "price": 4290,
        "list_price": null,
        "flags": []
       },
       {
        "id": 844,
+       "name": "｛BenQ ScreenBar Pro｝〈非對稱光型/入席偵測自動開關燈/AA級均勻照明/銀色〉",
+       "price": 4290,
+       "list_price": null,
+       "flags": []
+      },
+      {
+       "id": 845,
        "name": "｛BenQ ScreenBar MAX 雙螢幕燈｝〈非對稱光型/夾桌式/入座即亮/全自動護眼〉",
        "price": 9490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 845,
+       "id": 846,
        "name": "｛BenQ ScreenBar Max 專屬桌用底座｝〈 適用多元空間 / 簡易安裝 〉",
        "price": 990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 846,
+       "id": 847,
        "name": "｛PHILIPS PAS351｝〈舒視光/手勢感應開關燈/AA級均勻照明/55cm超廣燈體〉",
        "price": 2650,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 847,
+       "id": 848,
        "name": "｛華碩 ROG Aura ALB01｝〈非對稱照明/專利夾具和磁性扣設計/Aura Sync同步技術〉",
        "price": 4588,
        "list_price": null,
@@ -24286,14 +24283,14 @@
      "label": "投影機支撐架",
      "items": [
       {
-       "id": 849,
+       "id": 850,
        "name": "｛Raymii LMC-6-A｝落地式 可升降投影機支架 最大承重6KG",
        "price": 1290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 850,
+       "id": 851,
        "name": "｛Raymii LMC-6-B｝落地式 可升降投影機支架 最大承重6KG",
        "price": 1290,
        "list_price": null,
@@ -24305,42 +24302,42 @@
      "label": "桌上型筆電支架/增高架",
      "items": [
       {
-       "id": 852,
+       "id": 853,
        "name": "｛銀欣 MR03｝螢幕增高架(可拆式手機架、耳機架、收納托盤/承重 20 公斤/黑色)",
        "price": 699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 853,
+       "id": 854,
        "name": "｛銀欣 MR03｝螢幕增高架(可拆式手機架、耳機架、收納托盤/承重 20 公斤/白色)",
        "price": 699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 854,
+       "id": 855,
        "name": "｛Raymii R17｝六段式隨身折疊鋁合金筆電架/通用於17吋以下筆電/折疊式設計/黑色",
        "price": 449,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 855,
+       "id": 856,
        "name": "｛Raymii R17｝六段式隨身折疊鋁合金筆電架/通用於17吋以下筆電/折疊式設計/銀色",
        "price": 449,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 856,
+       "id": 857,
        "name": "｛Raymii R64｝六段式 鋁合金筆電折疊增高支架/適用15.6吋以下筆電、平板/銀色",
        "price": 599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 857,
+       "id": 858,
        "name": "｛Raymii R64｝六段式 鋁合金筆電折疊增高支架/適用15.6吋以下筆電、平板/灰色",
        "price": 599,
        "list_price": null,
@@ -24352,14 +24349,14 @@
      "label": "周邊支架",
      "items": [
       {
-       "id": 859,
+       "id": 860,
        "name": "｛Raymii LGR-8｝夾桌式旋轉洞洞板 (收納架/耳機＆遊戲手把掛架/杯架)【紅黑色】",
        "price": 699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 860,
+       "id": 861,
        "name": "｛Raymii LGR-8｝夾桌式旋轉洞洞板 (收納架/耳機＆遊戲手把掛架/杯架)【全黑色】",
        "price": 699,
        "list_price": null,
@@ -24371,49 +24368,49 @@
      "label": "螢幕支撐架 (單螢幕專區)",
      "items": [
       {
-       "id": 866,
+       "id": 867,
        "name": "｛BenQ ERGO ARM BSL01 黑色｝單螢幕/穿夾兩用/承載11KG/三年保",
        "price": 2290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 867,
+       "id": 868,
        "name": "｛BenQ ERGO ARM BSH01 黑色｝單螢幕/穿夾兩用/內附底座加固板/承載20KG/三年保",
        "price": 3490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 868,
+       "id": 869,
        "name": "｛BenQ ERGO ARM BSH02 白色｝單螢幕/穿夾兩用/內附底座加固板/承載20KG/三年保",
        "price": 3090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 869,
+       "id": 870,
        "name": "｛華碩 ROG Ergo AAS01｝單螢幕/夾桌/機械彈簧/承載11.5KG/支援最大39吋",
        "price": 5888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 870,
+       "id": 871,
        "name": "｛華碩 ROG Ergo AAS01R｝單螢幕/夾桌/機械彈簧/承載13.5KG/支援最大49吋",
        "price": 5990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 871,
+       "id": 872,
        "name": "微星｛MPG MT201RG｝單螢幕/穿夾兩用/氣壓彈簧/RGB/承載20KG/支援最大49吋",
        "price": 4590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 873,
+       "id": 874,
        "name": "｛威世波 WST-MNT001｝電競Style 鋁合金支架 夾桌式/承載9.5KG/17-35吋【暗夜黑】",
        "price": 2480,
        "list_price": 3280,
@@ -24423,7 +24420,7 @@
        ]
       },
       {
-       "id": 874,
+       "id": 875,
        "name": "｛威世波 WST-MNT002｝電競Style 鋁合金支架 夾桌式/承載9.5KG/17-35吋【冰川銀】",
        "price": 2480,
        "list_price": 3280,
@@ -24433,7 +24430,7 @@
        ]
       },
       {
-       "id": 875,
+       "id": 876,
        "name": "｛威世波 WST-MNT003｝電競Style 鋁合金支架 夾桌式/承載9.5KG/17-35吋【冰雪白】",
        "price": 2480,
        "list_price": 3280,
@@ -24443,42 +24440,42 @@
        ]
       },
       {
-       "id": 876,
+       "id": 877,
        "name": "｛Raymii LS-73-A-W｝鋁合金螢幕壁掛支架 (單螢幕/壁掛式/13-42吋/承載15KG)",
        "price": 719,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 877,
+       "id": 878,
        "name": "｛Raymii MH2｝單螢幕/屏風懸掛式/關節式 承載8KG/13-34吋/適合辦公室螢幕支架",
        "price": 949,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 878,
+       "id": 879,
        "name": "｛Raymii MH1｝單螢幕/桌上型/關節式 承載8KG/15-32吋/360度環繞旋轉，方便橫看，豎看",
        "price": 995,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 879,
+       "id": 880,
        "name": "｛Raymii LS10｝黑 單螢幕/穿夾兩用/氣壓式/承載9KG / 17-32吋",
        "price": 890,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 880,
+       "id": 881,
        "name": "｛Raymii LS10 PLUS｝黑 單螢幕/穿夾兩用/氣壓式/可調式傾仰阻尼/承載9KG / 15-32吋",
        "price": 999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 881,
+       "id": 882,
        "name": "驚喜價｛Raymii LS10｝白 單螢幕/穿夾兩用/氣壓式/承載9KG / 17-32吋 有色差",
        "price": 999,
        "list_price": null,
@@ -24487,21 +24484,21 @@
        ]
       },
       {
-       "id": 883,
+       "id": 884,
        "name": "｛Raymii LSU4｝單螢幕/穿夾兩用/機械彈簧 承載9KG/15-32吋/USB3.0/銀色",
        "price": 1090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 884,
+       "id": 885,
        "name": "｛Raymii L-U9-1M｝單螢幕/穿夾兩用/機械彈簧 承載10KG/17-32吋/USB3.0/TYPE C",
        "price": 1200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 885,
+       "id": 886,
        "name": "｛Raymii KORE LS-137-U1｝黑 單螢幕/穿夾兩用/彈簧式/17-40吋/承載12KG/usb3.0/ TYPE C",
        "price": 1349,
        "list_price": null,
@@ -24510,7 +24507,7 @@
        ]
       },
       {
-       "id": 886,
+       "id": 887,
        "name": "｛Raymii KORE LS-137-U1｝白 單螢幕/穿夾兩用/彈簧式/17-40吋/承載12KG/usb3.0/ TYPE C",
        "price": 1349,
        "list_price": null,
@@ -24519,91 +24516,91 @@
        ]
       },
       {
-       "id": 887,
+       "id": 888,
        "name": "｛Raymii VS1｝單螢幕/鎖牆面/氣壓式/雙延伸臂 承載8KG/15-32吋",
        "price": 1599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 888,
+       "id": 889,
        "name": "｛Raymii BEAR VS-91-M1 ｝黑 單螢幕/氣壓式/單向軸承/承載12KG/最大42吋",
        "price": 1399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 890,
+       "id": 891,
        "name": "｛Raymii LS5U｝黑 單螢幕/穿夾兩用/高負重氣壓/USB3.0*2/17-43吋/承載18KG",
        "price": 1499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 891,
+       "id": 892,
        "name": "｛Raymii VS59｝黑 單螢幕/穿夾兩用/氣壓式/承載12KG/13-36吋/鋁合金支架",
        "price": 1599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 892,
+       "id": 893,
        "name": "｛Raymii VS59｝白 單螢幕/穿夾兩用/氣壓式/承載12KG/13-36吋/鋁合金支架",
        "price": 1599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 893,
+       "id": 894,
        "name": "｛Raymii BEAR VS-90-M1 ｝黑 單螢幕/氣壓式/單向軸承/承載18KG/最大49吋",
        "price": 1999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 895,
+       "id": 896,
        "name": "｛Raymii BEAR VS-90-W1｝黑 單螢幕/壁掛氣壓式/單向軸承/承載18KG/最大49吋",
        "price": 1999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 897,
+       "id": 898,
        "name": "｛Raymii BEAR VS-90-P1｝黑 單螢幕/立柱型氣壓式/單向軸承/承載18KG最大45吋",
        "price": 1999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 899,
+       "id": 900,
        "name": "｛Raymii HALO-1M1 ｝黑 單螢幕/穿夾兩用/氣壓式/承載20KG/15-42吋/ USB3.0*2",
        "price": 1999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 900,
+       "id": 901,
        "name": "｛Raymii HALO-1M1 ｝白 單螢幕/穿夾兩用/氣壓式/承載20KG/15-42吋/ USB3.0*2",
        "price": 1999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 901,
+       "id": 902,
        "name": "｛Raymii VS59 V2｝黑 單螢幕/穿夾兩用/氣壓式/單向軸承/承載15KG/最大49吋",
        "price": 1999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 902,
+       "id": 903,
        "name": "｛Raymii LS-96-M1｝白色 單螢幕/穿夾兩用/氣壓式/承載20KG/17-49吋/USB3.0＆TYPE C",
        "price": 2499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 903,
+       "id": 904,
        "name": "｛Raymii HALO-MAX2-1M｝白色 單螢幕/穿夾兩用/氣壓式承載27KG/15-57吋/USB3.0*2)",
        "price": 2799,
        "list_price": null,
@@ -24612,7 +24609,7 @@
        ]
       },
       {
-       "id": 904,
+       "id": 905,
        "name": "｛Raymii HALO-MAX2-1M｝黑色 單螢幕/穿夾兩用/氣壓式承載27KG/15-57吋/USB3.0*2",
        "price": 2799,
        "list_price": null,
@@ -24621,7 +24618,7 @@
        ]
       },
       {
-       "id": 905,
+       "id": 906,
        "name": "｛Raymii LS8-PRO｝單螢幕/穿夾兩用/氣壓式)承載15KG/17-35吋/PD快充/TYPE-C/USB-A",
        "price": 2890,
        "list_price": null,
@@ -24630,7 +24627,7 @@
        ]
       },
       {
-       "id": 906,
+       "id": 907,
        "name": "｛Raymii LS-140-M1 RGB｝黑色 單螢幕/氣壓式 承載12KG/17-35吋/可與主板同步燈效",
        "price": 1999,
        "list_price": 2399,
@@ -24640,14 +24637,14 @@
        ]
       },
       {
-       "id": 907,
+       "id": 908,
        "name": "｛Raymii VADER LS61-OB｝單螢幕/穿夾兩用/氣壓式 承載20KG/17-49吋 支援G9",
        "price": 2699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 908,
+       "id": 909,
        "name": "｛Raymii VADER LS61-OB｝單螢幕/穿夾兩用/氣壓式 承載20KG/17-49吋 外箱微擠壓",
        "price": 1699,
        "list_price": null,
@@ -24656,7 +24653,7 @@
        ]
       },
       {
-       "id": 909,
+       "id": 910,
        "name": "｛Raymii VADER LS61-M1｝RGB 白色 單螢幕/穿夾兩用/氣壓式 承載20KG/17-49吋",
        "price": 2099,
        "list_price": 2650,
@@ -24666,28 +24663,28 @@
        ]
       },
       {
-       "id": 910,
+       "id": 911,
        "name": "｛Raymii LS-116-M1｝黑灰色 單螢幕/穿夾兩用/氣壓式/承載30KG/24-57吋 高承重電競款",
        "price": 2999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 911,
+       "id": 912,
        "name": "｛Raymii LS-116-M1｝白藍色 單螢幕/穿夾兩用/氣壓式/承載30KG/24-57吋 高承重電競款",
        "price": 2999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 912,
+       "id": 913,
        "name": "｛Raymii VS30-NB｝單螢幕+筆電托盤/穿夾兩用/氣壓式 每隻承載8KG/15-32吋/筆電19吋",
        "price": 2464,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 913,
+       "id": 914,
        "name": "｛銀欣 SST-ARM13｝單螢幕/機械彈簧設計/穿夾兩用/最大32吋 or 9公斤",
        "price": 1990,
        "list_price": null,
@@ -24696,7 +24693,7 @@
        ]
       },
       {
-       "id": 914,
+       "id": 915,
        "name": "｛銀欣 SST-ARM14 白色｝單螢幕/氣壓彈簧設計/穿夾兩用/最大49吋 or 20KG",
        "price": 2990,
        "list_price": null,
@@ -24705,14 +24702,14 @@
        ]
       },
       {
-       "id": 915,
+       "id": 916,
        "name": "｛銀欣 SST-ARM15 黑色｝單螢幕 / 氣壓彈簧設計 / 穿夾兩用 / 最大57吋 or 27KG",
        "price": 2699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 916,
+       "id": 917,
        "name": "｛irocks MS01 銀色｝ (單螢幕/夾桌式/中柱設計高低好調整/承載9KG/17-32吋 ) 客訂指送",
        "price": 3290,
        "list_price": null,
@@ -24724,28 +24721,28 @@
      "label": "螢幕支撐架 (雙螢幕專區)",
      "items": [
       {
-       "id": 918,
+       "id": 919,
        "name": "微星｛MPG MT201DRG｝雙螢幕/穿夾兩用/氣壓彈簧/RGB/承載20KG/支援最大49吋",
        "price": 7990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 919,
+       "id": 920,
        "name": "｛Raymii LS57-2M｝銀 雙螢幕/鋁合金懸臂/中柱設計高低好調整/承載8KG/17-32吋",
        "price": 1599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 920,
+       "id": 921,
        "name": "｛Raymii LS11 PLUS｝黑 雙螢幕/穿夾兩用/氣壓式/可調式傾仰阻尼/承載9KG / 15-32吋",
        "price": 1899,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 921,
+       "id": 922,
        "name": "｛Raymii KORE LS-137-U2｝雙螢幕/穿夾兩用/彈簧式/17-35吋/承載12KG/usb3.0/ TYPE C",
        "price": 2249,
        "list_price": null,
@@ -24754,49 +24751,49 @@
        ]
       },
       {
-       "id": 922,
+       "id": 923,
        "name": "｛Raymii VS31｝雙螢幕/穿夾兩用/氣壓式 每隻承載8KG/15-32吋",
        "price": 2299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 923,
+       "id": 924,
        "name": "｛Raymii BEAR VS-90-M2｝黑 雙螢幕/氣壓式/單向軸承/承載18KG/最大45吋",
        "price": 3399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 925,
+       "id": 926,
        "name": "｛Raymii BEAR VS-90-M2｝白 雙螢幕/氣壓式/單向軸承/承載18KG/最大45吋",
        "price": 3399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 927,
+       "id": 928,
        "name": "｛Raymii BEAR VS-90-P2｝黑 雙螢幕/立柱型氣壓式/單向軸承/承載18KG/最大45吋",
        "price": 3399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 929,
+       "id": 930,
        "name": "｛Raymii BEAR VS-90-P2｝白 雙螢幕/立柱型氣壓式/單向軸承/承載18KG/最大45吋",
        "price": 3399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 931,
+       "id": 932,
        "name": "｛Raymii VS60｝白色 雙螢幕/穿夾兩用/氣壓式 單隻承載9KG/13-32吋/鋁合金支架",
        "price": 3500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 932,
+       "id": 933,
        "name": "｛Raymii LS-140-M2 RGB｝黑 雙螢幕/氣壓式 承載12KG/17-35吋/可與主板同步燈效",
        "price": 2999,
        "list_price": 3899,
@@ -24806,21 +24803,21 @@
        ]
       },
       {
-       "id": 933,
+       "id": 934,
        "name": "｛Raymii HALO-1M2-PRO｝黑 雙螢幕/穿夾兩用/氣壓式 承載20KG/15-42吋/USB3.0*2",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 934,
+       "id": 935,
        "name": "｛Raymii HALO-1M2-PRO｝白 雙螢幕/穿夾兩用/氣壓式 承載20KG/15-42吋/USB3.0*2",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 935,
+       "id": 936,
        "name": "｛Raymii VADER LS61-M2 RGB｝黑色 雙螢幕/穿夾兩用/氣壓式 承載20KG/17-35吋",
        "price": 2499,
        "list_price": 4590,
@@ -24830,7 +24827,7 @@
        ]
       },
       {
-       "id": 936,
+       "id": 937,
        "name": "｛Raymii VADER LS61-M2 RGB｝白色 雙螢幕/穿夾兩用/氣壓式 承載20KG/17-35吋",
        "price": 2499,
        "list_price": 4590,
@@ -24840,21 +24837,21 @@
        ]
       },
       {
-       "id": 937,
+       "id": 938,
        "name": "｛Raymii LS-116-M2｝黑灰色 雙螢幕/中柱設計高低好調整/氣壓式/承載27KG/24-57吋",
        "price": 5299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 938,
+       "id": 939,
        "name": "｛Raymii LS-116-M2｝白藍色 雙螢幕/中柱設計高低好調整/氣壓式/承載27KG/24-57吋",
        "price": 5299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 939,
+       "id": 940,
        "name": "｛銀欣 SST-ARM25｝雙螢幕/機械彈簧設計/穿夾兩用/最大支援32吋 or 9KG",
        "price": 3290,
        "list_price": null,
@@ -24863,14 +24860,14 @@
        ]
       },
       {
-       "id": 940,
+       "id": 941,
        "name": "｛銀欣 SST-ARM22SC｝雙螢幕桌上型懸掛架/可調扭力式懸臂/銀/台製",
        "price": 4190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 941,
+       "id": 942,
        "name": "｛irocks MD01 銀色｝ (雙螢幕/夾桌式/中柱設計高低好調整/承載9KG/17-32吋 ) 客訂指送",
        "price": 5990,
        "list_price": null,
@@ -24882,7 +24879,7 @@
      "label": "螢幕支撐架 (三螢幕專區) 廠商直送",
      "items": [
       {
-       "id": 943,
+       "id": 944,
        "name": "｛Raymii VS40｝黑色 三螢幕/穿夾兩用/中柱設計/承載8KG/13-27吋 客訂指送",
        "price": 1999,
        "list_price": null,
@@ -24894,7 +24891,7 @@
      "label": "螢幕支撐架 (六螢幕專區) 廠商直送",
      "items": [
       {
-       "id": 945,
+       "id": 946,
        "name": "｛Raymii VS41｝黑色 六螢幕/穿夾兩用/中柱設計/承載8KG/15-27吋 客訂指送",
        "price": 3999,
        "list_price": null,
@@ -31872,27 +31869,41 @@
       },
       {
        "id": 229,
+       "name": "｛酷碼 ELITE PLATINUM 1000W 白色｝雙8/白金牌/全模組/ATX3.1(PCIe 5.1)全日系/12年",
+       "price": 4990,
+       "list_price": null,
+       "flags": []
+      },
+      {
+       "id": 230,
        "name": "｛酷碼 ELITE PLATINUM 1300W 黑色｝雙8/白金牌/全模組/ATX3.1(PCIe 5.1)全日系/12年",
        "price": 5990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 230,
+       "id": 231,
        "name": "｛酷碼 ELITE PLATINUM 1300W 白色｝雙8/白金牌/全模組/ATX3.1(PCIe 5.1)全日系/12年",
        "price": 5990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 231,
+       "id": 232,
+       "name": "｛酷碼 V Platinum V2 1600W｝雙8/白金/全模組/ATX3.1(PCIe 5.1垂直線)/12年",
+       "price": 10750,
+       "list_price": null,
+       "flags": []
+      },
+      {
+       "id": 233,
        "name": "｛酷碼 V Platinum 3000W Workstation｝白金/ATX3.1(4組PCIe 5.1)12年(限220V T型插座)",
        "price": 28900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 232,
+       "id": 234,
        "name": "｛酷碼 X Silent Max Platinum 1300W｝雙8/白金/全模組/數位電源/ATX3.1(PCIe 5.0)/15年",
        "price": 11990,
        "list_price": null,
@@ -31904,56 +31915,56 @@
      "label": "威剛 XPG【保內原廠展服快換】",
      "items": [
       {
-       "id": 234,
+       "id": 236,
        "name": "｛XPG CORE PYLON II 550W｝雙8/銅牌/ATX3.1(PCIe 5.1)/5年保",
        "price": 1590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 235,
+       "id": 237,
        "name": "｛XPG CORE PYLON II 650W｝雙8/銅牌/ATX3.1(PCIe 5.1)/5年保",
        "price": 1790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 236,
+       "id": 238,
        "name": "｛XPG CORE PYLON II 750W｝雙8/銅牌/ATX3.1(PCIe 5.1)/5年保",
        "price": 1990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 237,
+       "id": 239,
        "name": "｛XPG CORE SHIFT II VE 750W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
        "price": 2090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 238,
+       "id": 240,
        "name": "｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
        "price": 2390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 239,
+       "id": 241,
        "name": "｛XPG KYBER II 750W｝雙8/金牌/半模/ATX3.1(PCIe 5.1)/主日系/5年保",
        "price": 2290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 240,
+       "id": 242,
        "name": "｛XPG KYBER II 850W｝雙8/金牌/半模/ATX3.1(PCIe 5.1)/主日系/5年保",
        "price": 2590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 241,
+       "id": 243,
        "name": "｛XPG CORE REACTOR II VE 750W｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/7年保 原價$3190",
        "price": 2790,
        "list_price": null,
@@ -31962,7 +31973,7 @@
        ]
       },
       {
-       "id": 242,
+       "id": 244,
        "name": "｛XPG CORE REACTOR II VE 850W｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/7年保 原價$3490",
        "price": 3190,
        "list_price": null,
@@ -31971,42 +31982,42 @@
        ]
       },
       {
-       "id": 243,
+       "id": 245,
        "name": "｛XPG CORE REACTOR II 850W｝雙8/金牌/全模組/ATX3.0(PCIe 5.0)/全日系/10年保",
        "price": 3690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 244,
+       "id": 246,
        "name": "｛XPG CORE REACTOR II 850W 白色｝雙8/金牌/全模/ATX3.0(PCIe 5.0)/全日系/10年保",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 245,
+       "id": 247,
        "name": "｛XPG CORE REACTOR III 750W｝金牌/全模/GPU斷電保護/ATX3.1(PCIe 5.1)/10年",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 246,
+       "id": 248,
        "name": "｛XPG CORE REACTOR III 850W｝金牌/全模/GPU斷電保護/ATX3.1(PCIe 5.1)/10年",
        "price": 3490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 247,
+       "id": 249,
        "name": "｛XPG CORE REACTOR III 1000W｝金牌/全模/GPU斷電保護/ATX3.1(PCIe 5.1)/10年",
        "price": 4690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 248,
+       "id": 250,
        "name": "｛XPG FUSION 1600W｝雙8/鈦金/全模組/ATX3.0(雙PCIe 5.0)/全日系/12年",
        "price": 19900,
        "list_price": null,
@@ -32018,140 +32029,140 @@
      "label": "全漢 FSP 電源供應器【原價屋售出 2年快換 電供就是穩 !!】",
      "items": [
       {
-       "id": 251,
+       "id": 253,
        "name": "｛全漢 金鋼彈 650W｝金牌/全模/全日系/DC-DC/10年保【SFX規格】",
        "price": 3290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 252,
+       "id": 254,
        "name": "｛全漢 金鋼彈 750W ATX3.1(PCIe 5.1)｝雙8/金牌/全模/主日系/10年保【SFX規格】",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 253,
+       "id": 255,
        "name": "｛全漢 金鋼彈 850W ATX3.1(PCIe 5.1)｝雙8/金牌/全模/主日系/10年保【SFX規格】",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 254,
+       "id": 256,
        "name": "｛全漢 金鋼彈 850W ATX3.0(PCIe 5.0) 白色｝雙8/金牌/全模/主日系/10年保【SFX規格】",
        "price": 4590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 255,
+       "id": 257,
        "name": "｛全漢 DAGGER PM 1200W(MIT)｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年【SFX-L】",
        "price": 7990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 256,
+       "id": 258,
        "name": "｛全漢 VIC BD+ 550W｝雙8/銅牌/ATX3.1/壓紋線/3+2年(憑發票)",
        "price": 1590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 257,
+       "id": 259,
        "name": "｛全漢 VIC BD+ 650W｝雙8/銅牌/ATX3.1/壓紋線/3+2年(憑發票)",
        "price": 1790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 258,
+       "id": 260,
        "name": "｛全漢 VIC GD 650W｝雙8/金牌/直出線/ATX3.1/壓紋線/3+2年(憑發票)",
        "price": 1890,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 259,
+       "id": 261,
        "name": "｛全漢 VIC GM 650W｝雙8/金牌/全模/ATX3.1/5年保",
        "price": 2390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 260,
+       "id": 262,
        "name": "｛全漢 VIC GM 750W｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/5年保",
        "price": 2690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 261,
+       "id": 263,
        "name": "｛全漢 VIC GM 850W｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/5年保",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 262,
+       "id": 264,
        "name": "｛全漢 VITA GD 750W(MIT)｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/5年保",
        "price": 2390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 263,
+       "id": 265,
        "name": "｛全漢 VITA GD 850W(MIT)｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/5年保",
        "price": 2690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 264,
+       "id": 266,
        "name": "｛全漢 VITA GM 650W(MIT) 白色版｝雙8/金牌/全模/ATX3.1/主日系/10年保",
        "price": 3090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 265,
+       "id": 267,
        "name": "｛全漢 VITA GM 750W(MIT) 白色版｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
        "price": 3490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 266,
+       "id": 268,
        "name": "｛全漢 VITA GM 850W(MIT) 白色版｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 267,
+       "id": 269,
        "name": "｛全漢 VITA GM 1000W(MIT) 白色版｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
        "price": 4890,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 268,
+       "id": 270,
        "name": "｛全漢 VITA PM 750W(MIT)｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
        "price": 3890,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 269,
+       "id": 271,
        "name": "｛全漢 VITA PM 850W(MIT)｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
        "price": 4390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 270,
+       "id": 272,
        "name": "｛全漢 VITA PM 1000W(MIT)｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
        "price": 5290,
        "list_price": null,
@@ -32160,49 +32171,49 @@
        ]
       },
       {
-       "id": 272,
+       "id": 274,
        "name": "｛全漢 VITA PM 1000W(MIT) 白色版｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
        "price": 5290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 273,
+       "id": 275,
        "name": "｛全漢 MEGA GM 850W(MIT)｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/全日系/防潮塗層/10年保",
        "price": 5290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 274,
+       "id": 276,
        "name": "｛全漢 MEGA GM 1000W(MIT)｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/全日系/防潮塗層/10年保",
        "price": 6290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 275,
+       "id": 277,
        "name": "｛全漢 MEGA GM 1200W(MIT)｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/全日系/防潮塗層/10年保",
        "price": 7290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 276,
+       "id": 278,
        "name": "｛全漢 MEGA TI 1350W(MIT)｝雙8/鈦金/全模/ATX3.1(雙PCIe 5.1)/全日系/防潮塗層/10年保",
        "price": 17500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 277,
+       "id": 279,
        "name": "｛全漢 MEGA TI 1650W(MIT)｝雙8/鈦金/全模/ATX3.1(雙PCIe 5.1)/全日系/防潮塗層/10年保",
        "price": 19500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 278,
+       "id": 280,
        "name": "｛全漢 CANNON PRO 2500W(MIT)｝白金/ATX3.1(4組PCIe 5.1)/3年(限220V T型插座)【無快換】",
        "price": 26900,
        "list_price": null,
@@ -32214,105 +32225,105 @@
      "label": "保銳 ENERMAX【原價屋售出 2年快換】",
      "items": [
       {
-       "id": 281,
+       "id": 283,
        "name": "｛保銳 SPG I SFX 850W 黑色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年保【SFX規格】",
        "price": 4590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 282,
+       "id": 284,
        "name": "｛保銳 SPG I SFX 850W 白色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年保【SFX規格】",
        "price": 4590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 283,
+       "id": 285,
        "name": "｛保銳 EB550-C 550W｝銅牌/直出壓紋線/ATX3.1/全日系/5年",
        "price": 1490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 284,
+       "id": 286,
        "name": "｛保銳 EB650-C 650W｝雙8/銅牌/直出壓紋線/ATX3.1/全日系/5年",
        "price": 1690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 285,
+       "id": 287,
        "name": "｛保銳 Cyberbron II 700W｝雙8/銅牌/直出扁線/主日系/5年",
        "price": 1690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 286,
+       "id": 288,
        "name": "｛保銳 CyberG II 650W｝雙8/金牌/直出扁線/ATX3.1/全日系/7年",
        "price": 1790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 287,
+       "id": 289,
        "name": "｛保銳 CyberG II 750W｝雙8/金牌/直出扁線/ATX3.1(PCIe 5.1)/全日系/7年",
        "price": 2090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 288,
+       "id": 290,
        "name": "｛保銳 CyberG II 850W｝雙8/金牌/直出扁線/ATX3.1(PCIe 5.1)/全日系/7年",
        "price": 2390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 289,
+       "id": 291,
        "name": "｛保銳 Revolution III 650W 黑色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/全日系/10年",
        "price": 2490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 290,
+       "id": 292,
        "name": "｛保銳 Revolution III 650W 白色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/全日系/10年",
        "price": 2490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 291,
+       "id": 293,
        "name": "｛保銳 Revolution III 750W 黑色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/全日系/10年",
        "price": 2790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 292,
+       "id": 294,
        "name": "｛保銳 Revolution III 750W 白色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/全日系/10年",
        "price": 2790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 293,
+       "id": 295,
        "name": "｛保銳 Revolution III 850W 黑色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/全日系/10年",
        "price": 3090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 294,
+       "id": 296,
        "name": "｛保銳 Revolution III 850W 白色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/全日系/10年",
        "price": 3090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 295,
+       "id": 297,
        "name": "｛保銳 Revolution III 1000W｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/全日系/10年",
        "price": 4290,
        "list_price": null,
@@ -32321,35 +32332,35 @@
        ]
       },
       {
-       "id": 297,
+       "id": 299,
        "name": "｛保銳 Revolution III S 1000W 黑色｝雙8/白金/全模/ATX3.1(PCIe 5.1)/全日系/13年保",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 298,
+       "id": 300,
        "name": "｛保銳 Revolution III S 1000W 白色｝雙8/白金/全模/ATX3.1(PCIe 5.1)/全日系/13年保",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 299,
+       "id": 301,
        "name": "｛保銳 PlatimaxII 1200DF(1200W) 黑色｝雙8/白金/全模/ATX3.1(PCIe 5.1)/全日系/13年保",
        "price": 5990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 300,
+       "id": 302,
        "name": "｛保銳 PlatimaxII 1200DF(1200W) 白色｝雙8/白金/全模/ATX3.1(PCIe 5.1)/全日系/13年保",
        "price": 5990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 301,
+       "id": 303,
        "name": "｛保銳 PlatiGemini 1200W｝雙8/白金/符合ATX12VO/全模/ATX3.1(PCIe 5.1)/全日系/10年",
        "price": 5990,
        "list_price": null,
@@ -32361,56 +32372,56 @@
      "label": "安鈦克 Antec 電源供應器 美國選購率第一【原價屋售出 2年快換!!】",
      "items": [
       {
-       "id": 304,
+       "id": 306,
        "name": "｛Antec CSK550DC(550W)｝雙8/銅牌/直出線/靜音風扇/DC-DC/5年保",
        "price": 1590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 305,
+       "id": 307,
        "name": "｛Antec CSK650DC(650W)｝雙8/銅牌/直出線/靜音風扇/DC-DC/5年保",
        "price": 1790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 306,
+       "id": 308,
        "name": "｛Antec CSK750DC(750W) 白色｝雙8/銅牌/直出線/PCIe 5.1/DC-DC/5年保",
        "price": 2190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 307,
+       "id": 309,
        "name": "｛Antec GSK 750W V2｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/溫控風扇/壓紋線/10年保",
        "price": 2790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 308,
+       "id": 310,
        "name": "｛Antec GSK 850W V2｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/溫控風扇/壓紋線/10年保",
        "price": 3090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 309,
+       "id": 311,
        "name": "｛Antec GSK 1000W｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/溫控風扇/壓紋線/10年保",
        "price": 3790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 310,
+       "id": 312,
        "name": "｛Antec NE750GM(750W)｝雙8/金牌/全模/全日系/智慧溫控風扇/10年保",
        "price": 2290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 311,
+       "id": 313,
        "name": "｛Antec NE850GM(850W) 白色｝雙8/黑色線材/金牌/全模/全日系/智慧溫控風扇/10年保",
        "price": 2490,
        "list_price": null,
@@ -32419,7 +32430,7 @@
        ]
       },
       {
-       "id": 312,
+       "id": 314,
        "name": "｛Antec NE1300G M ATX3.0(1300W)｝雙8/金牌/全模/PCIe 5.0/全日系/10年保",
        "price": 3990,
        "list_price": null,
@@ -32428,21 +32439,21 @@
        ]
       },
       {
-       "id": 313,
+       "id": 315,
        "name": "｛Antec NE850(850W) Platinum｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
        "price": 3690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 314,
+       "id": 316,
        "name": "｛Antec NE1000(1000W) Platinum｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
        "price": 4190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 315,
+       "id": 317,
        "name": "｛Antec NE1200(1200W) Platinum｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
        "price": 4790,
        "list_price": null,
@@ -32454,63 +32465,63 @@
      "label": "微星 MSI 【到府收件 兩年展服快換】",
      "items": [
       {
-       "id": 318,
+       "id": 320,
        "name": "｛微星 MAG A550BN 550W｝銅牌/DC-DC/5年保",
        "price": 1790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 319,
+       "id": 321,
        "name": "｛微星 MAG A650BN 650W｝銅牌/DC-DC/5年保",
        "price": 1990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 320,
+       "id": 322,
        "name": "｛微星 MAG A650BNL WHITE 650W 白｝銅牌/DC-DC/5年保",
        "price": 2090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 321,
+       "id": 323,
        "name": "｛微星 MAG A750BN PCIE5 III 750W｝雙8/銅牌/ATX3.1/5年保",
        "price": 2290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 322,
+       "id": 324,
        "name": "｛微星 MAG A650GL 650W｝雙8/金牌/全模組/DC-DC/7年保",
        "price": 3090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 323,
+       "id": 325,
        "name": "｛微星 MAG A750GL PCIE5 750W｝雙8/金牌/全模組/ATX3.0/7年保",
        "price": 3290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 324,
+       "id": 326,
        "name": "｛微星 MAG A850GL PCIE5 850W｝雙8/金牌/全模組/ATX3.0/7年保",
        "price": 3690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 325,
+       "id": 327,
        "name": "｛微星 MAG A850GL PCIE5 WHITE 850W 白｝雙8/金牌/全模組/ATX3.0/7年保",
        "price": 3790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 326,
+       "id": 328,
        "name": "｛微星 PRO A850PL PCIE5 850W｝雙8/白金/全模組/ATX3.1(PCIe 5.1)/7年▼下殺到 12/31 20:00",
        "price": 3890,
        "list_price": 4390,
@@ -32520,7 +32531,7 @@
        ]
       },
       {
-       "id": 327,
+       "id": 329,
        "name": "｛微星 PRO A1000PL PCIE5 1000W｝雙8/白金/全模組/ATX3.1(PCIe 5.1)/7年▼下殺到 12/31 20:00",
        "price": 4590,
        "list_price": 5290,
@@ -32530,7 +32541,7 @@
        ]
       },
       {
-       "id": 328,
+       "id": 330,
        "name": "｛微星 MAG A1000PLS PCIE5 1000W｝雙8/白金/全模組/ATX3.1(PCIe 5.1)/10年保▼下殺到 12/31 20:00",
        "price": 5790,
        "list_price": 6490,
@@ -32540,21 +32551,21 @@
        ]
       },
       {
-       "id": 329,
+       "id": 331,
        "name": "｛微星 MAG A1200PLS PCIE5 1200W｝雙8/白金/全模組/ATX3.1(PCIe 5.1)/10年保",
        "price": 7590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 330,
+       "id": 332,
        "name": "｛微星 MPG Ai1300TS PCIE5 1300W｝雙8/鈦金/全模/ATX3.1(雙PCIe 5)/軟體監控/12年",
        "price": 16490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 331,
+       "id": 333,
        "name": "｛微星 MPG Ai1600TS PCIE5 1600W｝雙8/鈦金/全模/ATX3.1(雙PCIe 5)/軟體監控/12年",
        "price": 18490,
        "list_price": null,
@@ -32566,21 +32577,21 @@
      "label": "DEEPCOOL 九州風神",
      "items": [
       {
-       "id": 334,
+       "id": 336,
        "name": "｛九州風神 PK550D(550W)｝雙8/銅牌/DC-DC/5年",
        "price": 1390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 335,
+       "id": 337,
        "name": "｛九州風神 PK650D(650W)｝雙8/銅牌/DC-DC/5年",
        "price": 1590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 336,
+       "id": 338,
        "name": "｛九州風神 PN650D(650W)｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/10年 送 快睿CR401 ARGB散熱器！",
        "price": 2190,
        "list_price": null,
@@ -32589,7 +32600,7 @@
        ]
       },
       {
-       "id": 337,
+       "id": 339,
        "name": "｛九州風神 PN750D(750W)｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/10年 送 快睿CR401 ARGB散熱器！",
        "price": 2490,
        "list_price": null,
@@ -32598,35 +32609,35 @@
        ]
       },
       {
-       "id": 338,
+       "id": 340,
        "name": "｛九州風神 PN850D(850W)｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/10年",
        "price": 2790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 339,
+       "id": 341,
        "name": "｛九州風神 PN650M(650W)｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/主日系/10年",
        "price": 2490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 340,
+       "id": 342,
        "name": "｛九州風神 PN750M(750W)｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/主日系/10年",
        "price": 2790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 341,
+       "id": 343,
        "name": "｛九州風神 PN850M(850W)｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/主日系/10年",
        "price": 3090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 342,
+       "id": 344,
        "name": "｛九州風神 PN850M WH(850W) 白色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/主日系/10年",
        "price": 3190,
        "list_price": null,
@@ -32638,70 +32649,70 @@
      "label": "技嘉 GIGABYTE",
      "items": [
       {
-       "id": 345,
+       "id": 347,
        "name": "｛技嘉 P550B(550W)｝銅牌/3年保",
        "price": 1690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 346,
+       "id": 348,
        "name": "｛技嘉 P650G PG5(650W)｝ 雙8/金牌/ATX3.1(PCIe 5.1)/主日系/5年保",
        "price": 2690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 347,
+       "id": 349,
        "name": "｛技嘉 UD750GM PG5 V2(750W)｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)全日系/10年",
        "price": 3290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 348,
+       "id": 350,
        "name": "｛技嘉 UD750GM PG5 V2 ICE(750W)｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)全日系/10年",
        "price": 3390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 349,
+       "id": 351,
        "name": "｛技嘉 UD850GM PG5 V2(850W)｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)全日系/10年",
        "price": 3890,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 350,
+       "id": 352,
        "name": "｛技嘉 UD850GM PG5 V2 ICE(850W)｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)全日系/10年",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 351,
+       "id": 353,
        "name": "｛技嘉 UD1000GM PG5 V2(1000W)｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)全日系/10年",
        "price": 5290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 352,
+       "id": 354,
        "name": "｛技嘉 UD1000GM PG5 V2 ICE(1000W)｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)全日系/10年",
        "price": 5390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 353,
+       "id": 355,
        "name": "｛技嘉 UD1600PM PG5(1600W)｝雙8/白金/全模組/ATX3.1(雙PCIe 5.1)主日系/10年",
        "price": 14990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 354,
+       "id": 356,
        "name": "｛技嘉 GAMING 1000GM PG5(1000W)｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)全日系/10年▼下殺到 12/27 20:00",
        "price": 5212,
        "list_price": 5990,
@@ -32711,7 +32722,7 @@
        ]
       },
       {
-       "id": 355,
+       "id": 357,
        "name": "｛技嘉 AORUS ELITE 1000W｝雙8/白金/全模組/ATX3.0(PCIe 5.0)全日系/10年▼下殺到 12/27 20:00",
        "price": 3990,
        "list_price": 6990,
@@ -32721,7 +32732,7 @@
        ]
       },
       {
-       "id": 356,
+       "id": 358,
        "name": "｛技嘉 AORUS ELITE 1000W ICE(白色)｝雙8/白金/全模組/ATX3.0(PCIe 5.0)全日系/10年▼下殺到 12/27 20:00",
        "price": 3990,
        "list_price": 6490,
@@ -32736,28 +32747,28 @@
      "label": "大飛 darkFlash",
      "items": [
       {
-       "id": 359,
+       "id": 361,
        "name": "｛darkFlash PMT 750W 黑色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/主日系/10年保",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 360,
+       "id": 362,
        "name": "｛darkFlash PMT 750W 白色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/主日系/10年保",
        "price": 3090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 361,
+       "id": 363,
        "name": "｛darkFlash PMT 850W 黑色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/主日系/10年保",
        "price": 3290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 362,
+       "id": 364,
        "name": "｛darkFlash PMT 850W 白色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/主日系/10年保",
        "price": 3390,
        "list_price": null,
@@ -32769,7 +32780,7 @@
      "label": "恩傑 NZXT【原價屋售出 2年快換】",
      "items": [
       {
-       "id": 365,
+       "id": 367,
        "name": "｛NZXT C750(750W) 銅牌｝雙8/直出線/ATX3.1(PCIe 5.1)/5年▼下殺到 12/31 20:00",
        "price": 2090,
        "list_price": 2490,
@@ -32779,35 +32790,35 @@
        ]
       },
       {
-       "id": 366,
+       "id": 368,
        "name": "｛NZXT C850(850W) CORE 黑｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)壓紋線/7年",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 367,
+       "id": 369,
        "name": "｛NZXT C850(850W) ATX3.1 白｝雙8/金牌/全模組/PCIe 5.1/全日系/10年",
        "price": 4290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 368,
+       "id": 370,
        "name": "｛NZXT C1000(1000W) ATX3.1 黑｝雙8/金牌/全模組/PCIe 5.1/全日系/10年",
        "price": 5490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 369,
+       "id": 371,
        "name": "｛NZXT C1000(1000W) ATX3.1 白｝雙8/金牌/全模組/PCIe 5.1/全日系/10年",
        "price": 5690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 370,
+       "id": 372,
        "name": "｛NZXT C1200(1200W) ATX3.1 黑｝雙8/金牌/全模組/PCIe 5.1/全日系/10年▼下殺到 12/31 20:00",
        "price": 6990,
        "list_price": 7390,
@@ -32817,7 +32828,7 @@
        ]
       },
       {
-       "id": 371,
+       "id": 373,
        "name": "｛NZXT C1500(1500W) ATX3.1｝雙8/白金/數位電源/全模組/雙PCIe 5.1/全日系/10年",
        "price": 11990,
        "list_price": null,
@@ -32829,28 +32840,28 @@
      "label": "華擎 ASRock",
      "items": [
       {
-       "id": 374,
+       "id": 376,
        "name": "｛ASRock SL-750G(750W) 黑｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/全日系/10年",
        "price": 3290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 375,
+       "id": 377,
        "name": "｛ASRock SL-850GW(850W) 白｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/全日系/10年",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 376,
+       "id": 378,
        "name": "｛ASRock SL-1000G(1000W) 黑｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/全日系/10年",
        "price": 4590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 377,
+       "id": 379,
        "name": "｛ASRock SL-1000GW(1000W) 白｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/全日系/10年",
        "price": 4690,
        "list_price": null,
@@ -32862,49 +32873,49 @@
      "label": "先馬 SAMA",
      "items": [
       {
-       "id": 380,
+       "id": 382,
        "name": "｛SAMA G750(750W｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/主日系",
        "price": 2590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 381,
+       "id": 383,
        "name": "｛SAMA G850(850W｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/主日系",
        "price": 2790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 382,
+       "id": 384,
        "name": "｛SAMA G1000(1000W｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/主日系",
        "price": 3290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 383,
+       "id": 385,
        "name": "｛SAMA P1000(1000W) 黑｝雙8/白金/全模組/ATX3.1(PCIe 5.1)/全日系",
        "price": 4190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 384,
+       "id": 386,
        "name": "｛SAMA P1000(1000W) 白｝雙8/白金/全模組/ATX3.1(PCIe 5.1)/全日系",
        "price": 4190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 385,
+       "id": 387,
        "name": "｛SAMA P1200(1200W) 黑｝雙8/白金/全模組/ATX3.1(PCIe 5.1)/全日系",
        "price": 4790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 386,
+       "id": 388,
        "name": "｛SAMA P1200(1200W) 白｝雙8/白金/全模組/ATX3.1(PCIe 5.1)/全日系",
        "price": 4790,
        "list_price": null,
@@ -32916,21 +32927,21 @@
      "label": "曜越 Thermaltake【原價屋售出 3年快換 !!】",
      "items": [
       {
-       "id": 389,
+       "id": 391,
        "name": "｛曜越 Toughpower GF A3 750W｝雙8/金牌/全模組/ATX3.0(PCIe 5.0)/主日系/10年保",
        "price": 2690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 390,
+       "id": 392,
        "name": "｛曜越 Toughpower GF A3 850W｝雙8/金牌/全模組/ATX3.0(PCIe 5.0)/主日系/10年保",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 391,
+       "id": 393,
        "name": "｛曜越 Toughpower GF3 1350W ATX3.0(PCIe 5.0)｝雙8/金牌/全模組/10年保",
        "price": 4390,
        "list_price": 4990,
@@ -32940,56 +32951,56 @@
        ]
       },
       {
-       "id": 392,
+       "id": 394,
        "name": "｛曜越 Toughpower GT 750W 黑色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年保",
        "price": 2790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 393,
+       "id": 395,
        "name": "｛曜越 Toughpower GT 750W 白色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年保",
        "price": 2790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 394,
+       "id": 396,
        "name": "｛曜越 Toughpower GT 850W 黑色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年保",
        "price": 3090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 395,
+       "id": 397,
        "name": "｛曜越 Toughpower GT 850W 白色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年保",
        "price": 3090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 396,
+       "id": 398,
        "name": "｛曜越 Dockpower FI 750W｝雙8/金牌/全模組/專利快拆模組/ATX3.1(PCIe 5.1)/10年保",
        "price": 3190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 397,
+       "id": 399,
        "name": "｛曜越 Dockpower FI 850W｝雙8/金牌/全模組/專利快拆模組/ATX3.1(PCIe 5.1)/10年保",
        "price": 3490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 398,
+       "id": 400,
        "name": "｛曜越 Dockpower FI 1000W｝雙8/金牌/全模組/專利快拆模組/ATX3.1(PCIe 5.1)/10年保",
        "price": 4290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 399,
+       "id": 401,
        "name": "｛曜越 Dockpower FI 1200W｝雙8/金牌/全模組/專利快拆模組/ATX3.1(PCIe 5.1)/10年保",
        "price": 4690,
        "list_price": null,
@@ -33001,77 +33012,77 @@
      "label": "聯力工業 LIAN LI",
      "items": [
       {
-       "id": 401,
+       "id": 403,
        "name": "｛聯力 RS1000G(1000W) 黑｝金牌/全模組/ATX3.1(PCIe 5.1)/USB Hub/雙向安裝/10年",
        "price": 4399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 402,
+       "id": 404,
        "name": "｛聯力 RS1000G(1000W) 白｝金牌/全模組/ATX3.1(PCIe 5.1)/USB Hub/雙向安裝/10年",
        "price": 4549,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 403,
+       "id": 405,
        "name": "｛聯力 RS1200G(1200W) 黑｝金牌/全模組/ATX3.1(PCIe 5.1)/USB Hub/雙向安裝/10年",
        "price": 5299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 404,
+       "id": 406,
        "name": "｛聯力 RS1200G(1200W) 白｝金牌/全模組/ATX3.1(PCIe 5.1)/USB Hub/雙向安裝/10年",
        "price": 5449,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 405,
+       "id": 407,
        "name": "｛聯力 EDGE 850W V2｝金牌/全模組/ATX3.1(PCIe 5.1)/10年(分艙機殼專用)",
        "price": 3199,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 406,
+       "id": 408,
        "name": "｛聯力 EDGE 1000W V2 黑｝金牌/全模/ATX3.1(PCIe 5.1)/USB Hub/10年(分艙機殼專用)",
        "price": 4449,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 407,
+       "id": 409,
        "name": "｛聯力 EDGE 1000W V2 白｝金牌/全模/ATX3.1(PCIe 5.1)/USB Hub/10年(分艙機殼專用)",
        "price": 4449,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 408,
+       "id": 410,
        "name": "｛聯力 EDGE 1200W V2 黑｝白金/全模/ATX3.1(PCIe 5.1)/USB Hub/10年(分艙機殼專用)",
        "price": 5799,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 409,
+       "id": 411,
        "name": "｛聯力 EDGE 1200W V2 白｝白金/全模/ATX3.1(PCIe 5.1)/USB Hub/10年(分艙機殼專用)",
        "price": 5799,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 410,
+       "id": 412,
        "name": "｛聯力 EDGE 1350W V2 黑｝白金/全模/ATX3.1(PCIe 5.1溫度監控)/USB Hub/10年(分艙專用)",
        "price": 8299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 411,
+       "id": 413,
        "name": "｛聯力 EDGE 1350W V2 白｝白金/全模/ATX3.1(PCIe 5.1溫度監控)/USB Hub/10年(分艙專用)",
        "price": 8299,
        "list_price": null,
@@ -36038,35 +36049,29 @@
       {
        "id": 69,
        "name": "｛華碩 ROG Falchion Ace 75 HE｝磁軸鍵盤(黑)/有線/8000Hz/V2磁軸/霍爾感應器/六層消音結構",
-       "price": 6112,
-       "list_price": 7490,
+       "price": 7490,
+       "list_price": null,
        "flags": [
         "熱賣",
-        "價格異動",
-        "下殺",
         "酷幣300"
        ]
       },
       {
        "id": 71,
        "name": "｛華碩 ROG Falchion Ace 75 HE｝磁軸鍵盤(白)/有線/8000Hz/V2磁軸/霍爾感應器/六層消音結構",
-       "price": 6112,
-       "list_price": 7490,
+       "price": 7490,
+       "list_price": null,
        "flags": [
         "熱賣",
-        "價格異動",
-        "下殺",
         "酷幣300"
        ]
       },
       {
        "id": 73,
        "name": "｛華碩 ROG Falchion Ace 75 HE｝磁軸鍵盤(紅)/有線/8000Hz/V2磁軸/霍爾感應器/六層消音結構",
-       "price": 6112,
-       "list_price": 7490,
+       "price": 7490,
+       "list_price": null,
        "flags": [
-        "價格異動",
-        "下殺",
         "酷幣300"
        ]
       },
@@ -42198,36 +42203,30 @@
       {
        "id": 69,
        "name": "｛華碩 ROG Harpe II Ace｝ 三模滑鼠(黑)/有線/無線8k/藍牙/42000Dpi/AimPoint Pro 感應/48g",
-       "price": 3912,
-       "list_price": 4590,
+       "price": 4990,
+       "list_price": null,
        "flags": [
         "熱賣",
-        "價格異動",
-        "下殺",
         "酷幣300"
        ]
       },
       {
        "id": 70,
        "name": "｛華碩 ROG Harpe II Ace｝ 三模滑鼠(白)/有線/無線8k/藍牙/42000Dpi/AimPoint Pro 感應/48g",
-       "price": 3912,
-       "list_price": 4590,
+       "price": 4990,
+       "list_price": null,
        "flags": [
         "熱賣",
-        "價格異動",
-        "下殺",
         "酷幣300"
        ]
       },
       {
        "id": 71,
        "name": "｛華碩 ROG Harpe II Ace｝ 三模滑鼠(熔岩紅)/有線/無線8k/藍牙/42000Dpi/AimPoint Pro 感應/48g",
-       "price": 3912,
-       "list_price": 4590,
+       "price": 4990,
+       "list_price": null,
        "flags": [
         "熱賣",
-        "價格異動",
-        "下殺",
         "酷幣300"
        ]
       }
