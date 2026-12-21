@@ -1,4 +1,4 @@
-# 13 螢幕｜投影機｜壁掛  (報價日期 2026/12/20 15:07)
+# 13 螢幕｜投影機｜壁掛  (報價日期 2026/12/21 16:29)
 # price	id	flags	name
 
 ## 螢幕區(尺寸以整數標示)
@@ -18,7 +18,7 @@
 3777	14		【主機搭購】｛三星 S3 S27D362GAC｝〈1A1H/VA曲面/1800R/100Hz〉省$200
 5590	15		【主機搭購】｛三星 Odyssey G5 S27FG502EC｝〈1H1P/IPS/180Hz/HDR10〉可升降旋轉
 5190	16		【主機搭購】｛三星 Odyssey G5 S27HG552EC｝〈1H1P/VA曲面/1000R/180Hz/HDR10〉
-6690	17		【主機搭購】｛三星 Odyssey G5 S32CG552EC｝〈1H1P/VA曲面/1000R/165Hz/HDR10〉
+6690	17		【主機搭購】｛三星 Odyssey G5 S32HG552EC｝〈1H1P/VA曲面/1000R/180Hz/HDR10〉
 2999	18		【主機搭購】｛Acer Nitro ED270 P0｝〈1H1P/VA曲面/1500R/144Hz/含喇叭〉
 3588	19		【主機搭購】｛Acer Nitro ED270 W0｝〈2H1P/VA曲面/1500R/240Hz/含喇叭〉
 8599	20		【主機搭購】｛Acer PD243Y E｝〈23.8吋/1H2C/IPS/100Hz/含喇叭〉可攜式雙螢幕
@@ -54,7 +54,7 @@
 3590	51		｛MSI MAG 245PF X24｝〈2H1P/IPS/240Hz〉
 3290	52		｛MSI MAG 245F X24｝〈2H1P/IPS/240Hz〉
 12100(原14100)	53	價格異動 下殺	｛MSI MPG 242R X60N｝〈2H1P1C/TN/600Hz/HDR400〉
-2188	54		｛Acer EK241Y P6｝〈1A1H/IPS/144Hz〉
+2111(原2188)	54	價格異動 下殺	｛Acer EK241Y P6｝〈1A1H/IPS/144Hz〉
 2488	55		｛Acer SA243Y P0｝〈1A1H/VA/144Hz〉
 2488(原2588)	56	價格異動 下殺	｛Acer SA243Y P1b｝〈1A1H/IPS/144Hz/含喇叭/黑色〉
 2788	57		｛Acer SA243Y P1w｝〈1A1H/IPS/144Hz/含喇叭/白色〉
@@ -333,7 +333,7 @@
 6999	366		｛AOC Q27G4SL/WS｝〈2H1P/IPS/320Hz/HDR400/HDMI2.1/圓偏光認證/白色〉
 7388	367		｛AOC Q27G40XMN｝〈2H1P/VA/180Hz/Mini-LED〉
 7988	368		｛AOC Q27G4ZMN｝〈2H1P/VA/240Hz/HDR1000/Mini-LED〉可升降旋轉
-9111	369	熱賣	｛AOC Q27G40ZDF｝〈1H1P/OLED/240Hz/HDR10〉
+8999(原9111)	369	熱賣 價格異動 下殺	｛AOC Q27G40ZDF｝〈1H1P/OLED/240Hz/HDR10〉
 5111	371		｛DELL SE2726D｝〈1H1P/IPS/144Hz〉
 7499	373	熱賣	｛DELL S2725DSM｝〈1H1P/IPS/144Hz/含喇叭/無亮點/四年保〉可升降旋轉
 8488	374		｛DELL S2725DC｝〈1H1P1C/IPS/144Hz/含喇叭/無亮點/四年保〉可升降旋轉
@@ -372,27 +372,27 @@
 5878(原5988)	410	價格異動 下殺	｛華碩 ProArt PA278QGV｝〈1H1P/IPS/120Hz/含喇叭/無亮點〉可升降旋轉
 9888	411		｛華碩 ProArt PA278CFRV｝〈1H2P1C/IPS/100Hz/含喇叭/HDR400/無亮點〉可升降旋轉
 9878	412		｛華碩 ProArt PA278CGRV｝〈1H2P1C/IPS/144Hz/含喇叭HDR400〉可升降旋轉
-4288	413		｛華碩 TUF Gaming VG27AQ5A｝〈2H1P/IPS/210Hz/含喇叭/HDR10〉
-4688	414		｛華碩 TUF Gaming VG27AQL5A｝〈2H1P/IPS/210Hz/含喇叭/HDR400〉可升降旋轉
-4688	415		｛華碩 TUF Gaming VG27AQL5A-W｝〈2H1P/IPS/210Hz/含喇叭/HDR400/白色〉可升降旋轉
-4588	416		｛華碩 TUF Gaming VG27AQ5F｝〈2H1P/IPS/220Hz/含喇叭/HDR10〉
-4988	417		｛華碩 TUF Gaming VG27AQL5F｝〈2H1P/IPS/220Hz/含喇叭/HDR400〉
-5111	418		｛華碩 TUF Gaming VG27AQME5F｝〈2H1P/IPS/255Hz/含喇叭/HDR10〉
-5988	419		｛華碩 TUF Gaming VG27WQ5F｝〈2H1P/VA曲面/220Hz/含喇叭/HDR10〉三模切換
-5988	420		｛華碩 TUF Gaming VG27AQM5A｝〈2H1P/IPS/300Hz/含喇叭/HDR10/HDMI 2.1〉
-5988(原6988)	421	價格異動 下殺	｛華碩 TUF Gaming VG27AQM5F｝〈2H1P1C/IPS/320Hz/含喇叭/HDR10/HDMI 2.1〉
-5688	422		｛華碩 ROG Strix XG27ACSR｝〈1H1P1C/IPS/220Hz/HDR400〉
-5688	423		｛華碩 ROG Strix XG27ACSR-W｝〈1H1P1C/IPS/220Hz/HDR400/白色〉
-6618	424		｛華碩 ROG Strix XG27ACMES｝〈1H1P1C/IPS/255Hz/HDR400/〉
-6618	425		｛華碩 ROG Strix XG27ACMES-W｝〈1H1P1C/IPS/255Hz/HDR400/白色〉
-8111(原9688)	426	價格異動 下殺	｛華碩 ROG Strix XG27WCMS｝〈1H1P1C/VA曲面/1500R/280Hz/HDR400/HDMI 2.1〉
-8688	428		｛華碩 ROG Strix XG27ACMSR｝〈1H1P1C/IPS/360Hz/HDR400〉三模切換 可升降旋轉
-9999	430		｛華碩 ROG Strix XG27AQDMES｝〈2H1P/OLED/240Hz/HDR10/HDMI2.1〉
-10988	431		｛華碩 ROG Strix XG27ACNS｝〈1H1P1C/IPS/475Hz/HDR400〉三模切換 可升降旋轉
-12888(原13888)	433	價格異動 下殺	｛華碩 ROG Strix XG27AQDMGR｝〈2H1P/WOLED/240Hz/HDR400/HDMI 2.1〉可升降旋轉
-13888	434		｛華碩 ROG Strix XG27AQWMG｝〈2H1P/WOLED/280Hz/HDR500/HDMI 2.1〉可升降旋轉
-13888	435		｛華碩 ROG Strix XG27ACDMS｝〈1H1P1C/OLED/280Hz/HDR400/HDMI 2.1〉可升降旋轉
-17888	436		｛華碩 ROG Strix XG27AQDNG｝〈2H1P/OLED/360Hz/HDR400/HDMI 2.1〉
+3899(原3988)	413	價格異動 下殺	｛華碩 TUF Gaming VG27AQE5A｝〈2H1P/IPS/165Hz/含喇叭〉
+4288	414		｛華碩 TUF Gaming VG27AQ5A｝〈2H1P/IPS/210Hz/含喇叭/HDR10〉
+4688	415		｛華碩 TUF Gaming VG27AQL5A｝〈2H1P/IPS/210Hz/含喇叭/HDR400〉可升降旋轉
+4688	416		｛華碩 TUF Gaming VG27AQL5A-W｝〈2H1P/IPS/210Hz/含喇叭/HDR400/白色〉可升降旋轉
+4588	417		｛華碩 TUF Gaming VG27AQ5F｝〈2H1P/IPS/220Hz/含喇叭/HDR10〉
+4988	418		｛華碩 TUF Gaming VG27AQL5F｝〈2H1P/IPS/220Hz/含喇叭/HDR400〉
+5111	419		｛華碩 TUF Gaming VG27AQME5F｝〈2H1P/IPS/255Hz/含喇叭/HDR10〉
+5988	420		｛華碩 TUF Gaming VG27WQ5F｝〈2H1P/VA曲面/220Hz/含喇叭/HDR10〉三模切換
+5988	421		｛華碩 TUF Gaming VG27AQM5A｝〈2H1P/IPS/300Hz/含喇叭/HDR10/HDMI 2.1〉
+5988(原6988)	422	價格異動 下殺	｛華碩 TUF Gaming VG27AQM5F｝〈2H1P1C/IPS/320Hz/含喇叭/HDR10/HDMI 2.1〉
+5688	423		｛華碩 ROG Strix XG27ACSR｝〈1H1P1C/IPS/220Hz/HDR400〉
+5688	424		｛華碩 ROG Strix XG27ACSR-W｝〈1H1P1C/IPS/220Hz/HDR400/白色〉
+6618	425		｛華碩 ROG Strix XG27ACMES｝〈1H1P1C/IPS/255Hz/HDR400/〉
+6618	426		｛華碩 ROG Strix XG27ACMES-W｝〈1H1P1C/IPS/255Hz/HDR400/白色〉
+8111(原9688)	427	價格異動 下殺	｛華碩 ROG Strix XG27WCMS｝〈1H1P1C/VA曲面/1500R/280Hz/HDR400/HDMI 2.1〉
+8688	429		｛華碩 ROG Strix XG27ACMSR｝〈1H1P1C/IPS/360Hz/HDR400〉三模切換 可升降旋轉
+9999	431		｛華碩 ROG Strix XG27AQDMES｝〈2H1P/OLED/240Hz/HDR10/HDMI2.1〉
+10988	432		｛華碩 ROG Strix XG27ACNS｝〈1H1P1C/IPS/475Hz/HDR400〉三模切換 可升降旋轉
+12888(原13888)	434	價格異動 下殺	｛華碩 ROG Strix XG27AQDMGR｝〈2H1P/WOLED/240Hz/HDR400/HDMI 2.1〉可升降旋轉
+13888	435		｛華碩 ROG Strix XG27AQWMG｝〈2H1P/WOLED/280Hz/HDR500/HDMI 2.1〉可升降旋轉
+13888	436		｛華碩 ROG Strix XG27ACDMS｝〈1H1P1C/OLED/280Hz/HDR400/HDMI 2.1〉可升降旋轉
 16888	437		｛華碩 ROG Strix XG27AQNGV｝〈2H1P/Ultrafast IPS/360Hz/G-Sync Pulsar/電競雙模〉可升降旋轉
 19888	439		｛華碩 ROG Strix XG27ACDMSR｝〈1H1P1C/OLED/320Hz/HDR10〉可升降旋轉
 29888(原32888)	441	價格異動 下殺	｛華碩 ROG Swift PG27AQWP-G 20周年限定版｝〈2H1P/OLED/HDR500〉2K-540Hz/HD-720Hz切換
@@ -433,7 +433,7 @@
 14111	484		｛DELL P2725QE｝〈1H1P1C/IPS/100Hz/無亮點/四年保〉RJ-45介面.可升降旋轉
 9599	485	熱賣	｛DELL S2725QS｝〈2H1P/IPS/120Hz/含喇叭/HDMI 2.1/無亮點/四年保〉可升降旋轉
 24888	486		｛DELL U2725QE｝〈1H1P1C/IPS/120Hz/HDR600/HDMI 2.1/無亮點/四年保〉RJ-45介面.可升降旋轉
-32888	487		｛DELL Alienware AW2725Q｝〈2H1P/OLED/240Hz/HDR400/HDMI 2.1/無亮點〉可升降旋轉
+27888(原32888)	487	價格異動 下殺	｛DELL Alienware AW2725Q｝〈2H1P/OLED/240Hz/HDR400/HDMI 2.1/無亮點〉可升降旋轉
 11900	488		｛LG UltraFine 27UP850K-W｝〈2H1P1C/IPS/含喇叭/HDR400〉可升降旋轉
 9810	489		｛LG 27U730SA-W｝〈2H1C/IPS/含喇叭/HDR10/白色〉智慧螢幕.支援Airplay
 8200	490		｛ViewSonic VA2708-4K-MHD｝〈2H1P/IPS/含喇叭/HDR10〉
@@ -493,7 +493,7 @@
 4799	556		｛AOPEN 32HC5QR W0｝〈2H1P/VA曲面/1500R/240Hz/含喇叭〉
 4490	557		｛ViewSonic VX3276-MHD-3｝〈1A1H1P/IPS/含喇叭/HDR10/無亮點〉金屬質感底座
 4688	558		｛ViewSonic VA3209-MH｝〈1A1H/IPS/含喇叭〉
-5688(原5988)	559	價格異動 下殺	｛華碩 VA329QG3｝〈1A2H/VA/180Hz/HDR10〉
+5688	559		｛華碩 VA329QG3｝〈2H1P/VA/180Hz/HDR10〉
 8990	561		｛三星 M5 S32FM500EC｝〈2H/VA/含喇叭/HDR10〉智慧螢幕
 8990	562		｛三星 M5 S32FM501EC｝〈2H/VA/含喇叭/HDR10/白色〉智慧螢幕
 11990	563		｛三星 M5 S32FM500EC-FollowMe｝〈2H/VA/含喇叭/HDR10〉移動式智慧聯網螢幕組
@@ -515,8 +515,8 @@
 6588	580		｛ViewSonic VX3276-2K-mhd-2｝〈2H2P/IPS/含喇叭/HDR10/無亮點〉金屬質感底座
 4999	581		｛ViewSonic VX3218C-2K｝〈1H1P/VA曲面/1500R/165Hz/含喇叭/HDR10/無亮點〉
 6990	582		｛三星 Odyssey G5 S32HG532EC｝〈2H1P/IPS/200Hz/HDR10〉
-6690	583		｛三星 Odyssey G5 S32CG552EC｝〈1H1P/VA曲面/1000R/165Hz/HDR10〉
-6990	584		｛三星 Odyssey G5 S32HG552EC｝〈1H1P/VA曲面/1000R/180Hz/HDR10〉
+6490	583		｛三星 Odyssey G5 S32CG552EC｝〈1H1P/VA曲面/1000R/165Hz/HDR10〉
+6990	584		｛三星 Odyssey G5 S32HG552EC｝〈1H1P/VA曲面/1000R/180Hz/HDR10〉 [內洽驚喜價]
 7490	585		｛三星 Odyssey G5 S32FG502EC｝〈1H1P/IPS/180Hz/HDR10〉可升降旋轉
 5990	586	熱賣	｛技嘉 GS32QCA｝〈2H1P/VA曲面/1500R/180Hz〉
 6121	587		｛華碩 TUF Gaming VG32WQ3B｝〈2H1P/VA曲面/1500R/180Hz/含喇叭/HDR10〉
@@ -613,251 +613,249 @@
 6390	691		｛AOC CU34G4｝〈2H1P/VA/曲面/1500R/180Hz/HDR10〉可升降
 6500(原6888)	693	價格異動 下殺	｛AOC CU34G4H｝〈2H1P/VA/曲面/1500R/200Hz〉可升降 支援 PIP/PBP 智慧分割
 26888	695		｛DELL P3424WE｝〈1H1P1C/IPS曲面/3800R/無亮點/四年保〉RJ-45介面
-29610	696		｛LG UltraGear 34GX90SA-W｝〈2H1P1C/OLED曲面/800R/240Hz/含喇叭/HDR400/HDMI 2.1/白色/二年保〉智慧螢幕
-5990	697		｛技嘉 GS34WQCA｝〈2H1P/VA曲面/1500R/120Hz/HDR10〉
-7591(原7990)	698	價格異動 下殺	｛技嘉 G34WQC2｝〈2H2P/VA曲面/1500R/200Hz/HDR400/含喇叭〉可升降
-9088	699		｛ViewSonic VX3480-2K-PRO｝〈2H1P/VA/165Hz/HDR10/無亮點〉
-13490	700		｛三星 ViewFinity S6 S34C652UAC｝〈1H1P1C/VA曲面/1000R/100Hz/含喇叭/HDR10〉
-8990	701		｛三星 Odyssey G5 S34HG552EC｝〈1H1P/VA曲面/1000R/180Hz/HDR10〉
-22700	702		｛三星 Odyssey G8 S34DG852SC｝〈2H1P/OLED/曲面/1800R/175Hz/含喇叭〉智慧螢幕
-9977	703		｛華碩 TUF Gaming VG34WQML5A｝〈2H2P/VA曲面/1500R/250Hz/含喇叭/HDR400/HDMI 2.1〉可升降
-6988	704		｛華碩 TUF Gaming VG34WQ5A｝〈2H2P/VA曲面/含喇叭/HDR400〉WQHD-200Hz/HD-400Hz 雙模式
-7988	705		｛華碩 TUF Gaming VG34WQ5F｝〈2H2P/VA曲面/含喇叭/HDR10〉WQHD-200Hz/HD-400Hz 雙模式
-8618	706		｛華碩 TUF Gaming VG34WQL5A｝〈2H2P/VA曲面/含喇叭/HDR400/可升降〉WQHD-200Hz/HD-400Hz 雙模式
-26888	707		｛華碩 ROG Strix XG34WCDMS｝〈2H1P1C/OLED曲面/1800R/280Hz/HDR500〉
-29888	708		｛華碩 ROG Strix XG34WCDMTG｝〈2H1P1C/OLED曲面/1800R/240Hz/HDR400〉智慧螢幕
+5990	696		｛技嘉 GS34WQCA｝〈2H1P/VA曲面/1500R/120Hz/HDR10〉
+7591(原7990)	697	價格異動 下殺	｛技嘉 G34WQC2｝〈2H2P/VA曲面/1500R/200Hz/HDR400/含喇叭〉可升降
+9088	698		｛ViewSonic VX3480-2K-PRO｝〈2H1P/VA/165Hz/HDR10/無亮點〉
+13490	699		｛三星 ViewFinity S6 S34C652UAC｝〈1H1P1C/VA曲面/1000R/100Hz/含喇叭/HDR10〉
+8990	700		｛三星 Odyssey G5 S34HG552EC｝〈1H1P/VA曲面/1000R/180Hz/HDR10〉
+22700	701		｛三星 Odyssey G8 S34DG852SC｝〈2H1P/OLED/曲面/1800R/175Hz/含喇叭〉智慧螢幕
+9977	702		｛華碩 TUF Gaming VG34WQML5A｝〈2H2P/VA曲面/1500R/250Hz/含喇叭/HDR400/HDMI 2.1〉可升降
+6988	703		｛華碩 TUF Gaming VG34WQ5A｝〈2H2P/VA曲面/含喇叭/HDR400〉WQHD-200Hz/HD-400Hz 雙模式
+7988	704		｛華碩 TUF Gaming VG34WQ5F｝〈2H2P/VA曲面/含喇叭/HDR10〉WQHD-200Hz/HD-400Hz 雙模式
+8618	705		｛華碩 TUF Gaming VG34WQL5A｝〈2H2P/VA曲面/含喇叭/HDR400/可升降〉WQHD-200Hz/HD-400Hz 雙模式
+26888	706		｛華碩 ROG Strix XG34WCDMS｝〈2H1P1C/OLED曲面/1800R/280Hz/HDR500〉
+29888	707		｛華碩 ROG Strix XG34WCDMTG｝〈2H1P1C/OLED曲面/1800R/240Hz/HDR400〉智慧螢幕
 
 ## 34吋(5120*2160)(21:9)〈亮暗點保固視廠商保固條款而定〉
-14900	711		｛Acer Nitro XZ340CKR P｝〈2H1P/VA曲面/1500R/180Hz/含喇叭/HDR10〉可升降
+14900	710		｛Acer Nitro XZ340CKR P｝〈2H1P/VA曲面/1500R/180Hz/含喇叭/HDR10〉可升降
 
 ## 37吋(3840*2160)(16:9)〈亮暗點保固視廠商保固條款而定〉
-12900	714		｛三星 ViewFinity S7 S37D702EAC｝〈1H1P/VA/HDR10〉
-14900	715		｛三星 ViewFinity S8 S37D802UAC｝〈1H1P1C/VA/HDR10〉可升降
-16700(原16888)	716	價格異動 下殺	｛三星 Odyssey G7 S37FG752EC｝〈2H1P/VA曲面/1000R/165Hz/HDR600〉
+12900	713		｛三星 ViewFinity S7 S37D702EAC｝〈1H1P/VA/HDR10〉
+14900	714		｛三星 ViewFinity S8 S37D802UAC｝〈1H1P1C/VA/HDR10〉可升降
+16700(原16888)	715	價格異動 下殺	｛三星 Odyssey G7 S37FG752EC｝〈2H1P/VA曲面/1000R/165Hz/HDR600〉
 
 ## 39吋(5120*2160)(21:9)〈亮暗點保固視廠商保固條款而定〉
-45900(原46900)	718	價格異動 下殺	｛LG UltraGear 39GX950B-B ｝〈2H1P1C/OLED曲面/HDR500〉5K-165Hz/2K-330Hz
-42888	719		｛DELL Alienware AW3926QW｝〈2H1P1C/OLED曲面/HDR500〉5K-165Hz/2K-330Hz一鍵切換
+45900(原46900)	717	價格異動 下殺	｛LG UltraGear 39GX950B-B ｝〈2H1P1C/OLED曲面/HDR500〉5K-165Hz/2K-330Hz
+42888	718		｛DELL Alienware AW3926QW｝〈2H1P1C/OLED曲面/HDR500〉5K-165Hz/2K-330Hz一鍵切換
 
 ## 40吋(5120*2160)(21:9)〈亮暗點保固視廠商保固條款而定〉
-27900	721	酷幣1000	｛三星 ViewFinity S8 S40H850TAC｝〈1H1P/VA曲面/1000R/144Hz/含喇叭/Thunderbolt 5〉
-22900(原24900)	722	價格異動 下殺	｛三星 Odyssey G7 S40FG752EC｝〈2H1P/VA曲面/1000R/180Hz/HDR600〉
-39900	723		｛LG UltraFine 40U990A-W｝〈2H1P1C/IPS曲面/2500R/HDR600/Thunderbolt 5〉可升降 客訂
+27900	720	酷幣1000	｛三星 ViewFinity S8 S40H850TAC｝〈1H1P/VA曲面/1000R/144Hz/含喇叭/Thunderbolt 5〉
+22900(原24900)	721	價格異動 下殺	｛三星 Odyssey G7 S40FG752EC｝〈2H1P/VA曲面/1000R/180Hz/HDR600〉
+39900	722		｛LG UltraFine 40U990A-W｝〈2H1P1C/IPS曲面/2500R/HDR600/Thunderbolt 5〉可升降 客訂
 
 ## 43吋(3840*2160)(16:9)〈亮暗點保固視廠商保固條款而定〉
-13990	726		｛三星 Smart M7 S43FM702UC｝〈2H1C/VA/含喇叭/HDR10〉智慧螢幕
-13690	727		｛三星 Smart M7 S43FM703UC｝〈2H1C/VA/含喇叭/HDR10/白色〉智慧螢幕
-16800(原17600)	728	價格異動 下殺	｛三星 Smart M7 S43FM703UC-FollowMe Pro｝〈2H1C/VA/含喇叭/HDR10/白色〉移動式智慧聯網螢幕組
+13990	725		｛三星 Smart M7 S43FM702UC｝〈2H1C/VA/含喇叭/HDR10〉智慧螢幕
+13690	726		｛三星 Smart M7 S43FM703UC｝〈2H1C/VA/含喇叭/HDR10/白色〉智慧螢幕
+16800(原17600)	727	價格異動 下殺	｛三星 Smart M7 S43FM703UC-FollowMe Pro｝〈2H1C/VA/含喇叭/HDR10/白色〉移動式智慧聯網螢幕組
 
 ## 45吋(5120x2160)(21:9)〈亮暗點保固視廠商保固條款而定〉
-49900(原52900)	730	價格異動 下殺	｛LG UltraGear 45GX950A-B｝〈2H1P1C/OLED曲面/800R/含喇叭/HDR400/5K-165Hz/WFHD-330Hz 雙模式
+49900(原52900)	729	價格異動 下殺	｛LG UltraGear 45GX950A-B｝〈2H1P1C/OLED曲面/800R/含喇叭/HDR400/5K-165Hz/WFHD-330Hz 雙模式
 
 ## 49吋(3840*1080)(32:9)〈亮暗點保固視廠商保固條款而定〉
-19388	733		｛華碩 ROG Strix XG49VQ｝〈2H1P/VA曲面/1800R/144Hz/含喇叭/HDR400〉
+19388	732		｛華碩 ROG Strix XG49VQ｝〈2H1P/VA曲面/1800R/144Hz/含喇叭/HDR400〉
 
 ## 49吋(5120*1440)(32:9)〈亮暗點保固視廠商保固條款而定〉
-32900	737		｛MSI MPG 491CQP QD-OLED｝〈2H1P1C/OLED曲面/1800R/144Hz/HDR400/HDMI 2.1〉
-36700	738		｛MSI MPG 491CQPX QD-OLED｝〈2H1P1C/OLED曲面/1800R/240Hz/HDR400/HDMI 2.1〉
-33888	739		｛PHILIPS Evnia 49M2C8900L｝〈2H1P1C/OLED曲面/1800R/144Hz/含喇叭/HDR400〉*客訂
-16111(原18888)	740	價格異動 下殺	｛Acer EI491CUR S ｝〈2H2P/VA曲面/1800R/120Hz/含喇叭/HDR400〉
-22900	741		｛三星 Odyssey G9 S49FG916EC｝〈2H1P/VA曲面/1000R/144Hz/HDR600/HDMI 2.1〉
-36900	742		｛三星 Odyssey G9 S49DG932SC｝〈2H1P/OLED曲面/1800R/240Hz/HDR10/HDMI 2.1〉
-39900	743		｛三星 Odyssey G9 S49DG952SC｝〈2H1P/OLED曲面/1800R/240Hz/含喇叭/HDR10/HDMI 2.1〉智慧螢幕
+32900	736		｛MSI MPG 491CQP QD-OLED｝〈2H1P1C/OLED曲面/1800R/144Hz/HDR400/HDMI 2.1〉
+36700	737		｛MSI MPG 491CQPX QD-OLED｝〈2H1P1C/OLED曲面/1800R/240Hz/HDR400/HDMI 2.1〉
+33888	738		｛PHILIPS Evnia 49M2C8900L｝〈2H1P1C/OLED曲面/1800R/144Hz/含喇叭/HDR400〉*客訂
+16111(原18888)	739	價格異動 下殺	｛Acer EI491CUR S ｝〈2H2P/VA曲面/1800R/120Hz/含喇叭/HDR400〉
+22900	740		｛三星 Odyssey G9 S49FG916EC｝〈2H1P/VA曲面/1000R/144Hz/HDR600/HDMI 2.1〉
+36900	741		｛三星 Odyssey G9 S49DG932SC｝〈2H1P/OLED曲面/1800R/240Hz/HDR10/HDMI 2.1〉
+39900	742		｛三星 Odyssey G9 S49DG952SC｝〈2H1P/OLED曲面/1800R/240Hz/含喇叭/HDR10/HDMI 2.1〉智慧螢幕
 
 ## 觸控式螢幕、可攜式螢幕 〈亮暗點保固視廠商保固條款而定〉
-2588	746		｛MSI PRO MP165 E6｝〈15.6吋/1H2C/IPS/含喇叭〉
-4299	747		｛Acer PM131QT｝〈12.3吋/1H2C/IPS/含喇叭/HDR10〉可觸控
-2211(原2388)	749	價格異動 下殺	｛Acer PM141W｝〈14吋/1H2C/IPS/含喇叭/HDR10〉
-5999	750		｛Acer PE140W｝〈14吋/1H3C/OLED/含喇叭/HDR10〉
-6411(原6999)	751	價格異動 下殺	｛Acer PD143｝〈14吋/1H3C/IPS//含喇叭/雙摺疊螢幕〉
-2588	752		｛Acer PM161W｝〈16吋/1H2C/IPS//含喇叭/HDR10〉
-2288(原2477)	753	價格異動 下殺	｛Acer PM161Q J｝〈15.6吋/1H2C/IPS/含喇叭/金色〉
-3188(原3388)	754	價格異動 下殺	｛Acer PG161Q P｝〈15.6吋/1H2C/IPS/165Hz/含喇叭/藍色〉
-3188	755		｛Acer PG161W P1｝〈16吋/1H2C/IPS/144Hz/含喇叭/HDR10〉內洽驚喜價
-8999	756		｛Acer PD243Y E｝〈23.8吋/1H2C/IPS/100Hz/含喇叭〉可攜式雙螢幕 內洽驚喜價
-2250(原2388)	757	價格異動 下殺	｛AOC 16T20｝〈15.6吋/1H2C/IPS/含喇叭〉
-2211	758		｛AOPEN 16PM1Q J｝〈15.6吋/1H2C/IPS/含喇叭〉【優惠洽門市】
-3188(原3288)	759	價格異動 下殺	｛AOPEN 16PM1QT｝〈15.6吋/1H2C/IPS//含喇叭/HDR10〉10點觸控 (不支援APPLE)
-6799	760		｛AOPEN 16PD3Q｝〈15.6吋/1H2C/IPS/含喇叭〉可攜式雙螢幕
-1999	761		｛MNN HSP156P4(LT)｝〈15.6吋/1H2C/IPS/含喇叭〉
-9700	762		｛LG gram+view 16MR70｝〈16吋/2C/IPS〉抗反光面板
-11900	763		｛LG gram+view 17MT70｝〈17吋/1H2C/IPS〉
-3088	764		｛ViewSonic VA1655-3｝〈15.6吋/1H2C/IPS/含喇叭〉
-2687	765		｛ViewSonic VA1650｝〈15.6吋/1H2C/IPS/含喇叭〉
-5688	766		｛ViewSonic VG1655｝〈15.6吋/1H1C/IPS/含喇叭/無亮點/五年保〉
-5388	767		｛華碩 ZenScreen MB14AC｝〈14吋/1C/IPS〉
-9688	768		｛華碩 ZenScreen MB14FCD｝〈14吋/1H2C/IPS/360度摺疊設計〉雙螢幕
-13988	769		｛華碩 ZenScreen MQ14FCDV｝〈14吋/1H2C/OLED/HDR10〉雙螢幕
-2888	770		｛華碩 ZenScreen MB169CK｝〈15.6吋/1H2C/IPS〉360度支架
-3988	771		｛華碩 ZenScreen MB16AHVE｝〈15.6吋/1H2C/IPS〉
-5988	772		｛華碩 ZenScreen MB16AHV｝〈15.6吋/1H2C/IPS〉可折疊支架
-6618	773		｛華碩 ZenScreen MB16AHG｝〈15.6吋/1H2C/IPS/144Hz〉可折疊支架
-4590	774		｛華碩 ZenScreen MB16FC｝〈16吋/1H2C/IPS〉可折疊支架
-10573	775		｛華碩 ZenScreen MB16QHG｝〈16吋/1H2C/IPS/120Hz/HDR400〉L形支架
-9592	776		｛華碩 ZenScreen MB17AHG｝〈17.3吋/1H2C/IPS/144Hz〉L形支架
-6790	777		｛華碩 ROG Strix XG129C｝〈12.3吋/2C/IPS/75Hz/24:9長寬比/10 點觸控〉可調式支架
+2588	745		｛MSI PRO MP165 E6｝〈15.6吋/1H2C/IPS/含喇叭〉
+4299	746		｛Acer PM131QT｝〈12.3吋/1H2C/IPS/含喇叭/HDR10〉可觸控
+2211(原2388)	748	價格異動 下殺	｛Acer PM141W｝〈14吋/1H2C/IPS/含喇叭/HDR10〉
+5999	749		｛Acer PE140W｝〈14吋/1H3C/OLED/含喇叭/HDR10〉
+6411(原6999)	750	價格異動 下殺	｛Acer PD143｝〈14吋/1H3C/IPS//含喇叭/雙摺疊螢幕〉
+2588	751		｛Acer PM161W｝〈16吋/1H2C/IPS//含喇叭/HDR10〉
+2288(原2477)	752	價格異動 下殺	｛Acer PM161Q J｝〈15.6吋/1H2C/IPS/含喇叭/金色〉
+3188(原3388)	753	價格異動 下殺	｛Acer PG161Q P｝〈15.6吋/1H2C/IPS/165Hz/含喇叭/藍色〉
+3188(原3388)	754	價格異動 下殺	｛Acer PG161W P1｝〈16吋/1H2C/IPS/144Hz/含喇叭/HDR10〉
+8999	755		｛Acer PD243Y E｝〈23.8吋/1H2C/IPS/100Hz/含喇叭〉可攜式雙螢幕 內洽驚喜價
+2250(原2388)	756	價格異動 下殺	｛AOC 16T20｝〈15.6吋/1H2C/IPS/含喇叭〉
+2211	757		｛AOPEN 16PM1Q J｝〈15.6吋/1H2C/IPS/含喇叭〉【優惠洽門市】
+3188(原3288)	758	價格異動 下殺	｛AOPEN 16PM1QT｝〈15.6吋/1H2C/IPS//含喇叭/HDR10〉10點觸控 (不支援APPLE)
+6799	759		｛AOPEN 16PD3Q｝〈15.6吋/1H2C/IPS/含喇叭〉可攜式雙螢幕
+1999	760		｛MNN HSP156P4(LT)｝〈15.6吋/1H2C/IPS/含喇叭〉
+9700	761		｛LG gram+view 16MR70｝〈16吋/2C/IPS〉抗反光面板
+11900	762		｛LG gram+view 17MT70｝〈17吋/1H2C/IPS〉
+3088	763		｛ViewSonic VA1655-3｝〈15.6吋/1H2C/IPS/含喇叭〉
+2687	764		｛ViewSonic VA1650｝〈15.6吋/1H2C/IPS/含喇叭〉
+5688	765		｛ViewSonic VG1655｝〈15.6吋/1H1C/IPS/含喇叭/無亮點/五年保〉
+5388	766		｛華碩 ZenScreen MB14AC｝〈14吋/1C/IPS〉
+9688	767		｛華碩 ZenScreen MB14FCD｝〈14吋/1H2C/IPS/360度摺疊設計〉雙螢幕
+13988	768		｛華碩 ZenScreen MQ14FCDV｝〈14吋/1H2C/OLED/HDR10〉雙螢幕
+2888	769		｛華碩 ZenScreen MB169CK｝〈15.6吋/1H2C/IPS〉360度支架
+3988	770		｛華碩 ZenScreen MB16AHVE｝〈15.6吋/1H2C/IPS〉
+5988	771		｛華碩 ZenScreen MB16AHV｝〈15.6吋/1H2C/IPS〉可折疊支架
+6618	772		｛華碩 ZenScreen MB16AHG｝〈15.6吋/1H2C/IPS/144Hz〉可折疊支架
+4590	773		｛華碩 ZenScreen MB16FC｝〈16吋/1H2C/IPS〉可折疊支架
+10573	774		｛華碩 ZenScreen MB16QHG｝〈16吋/1H2C/IPS/120Hz/HDR400〉L形支架
+9592	775		｛華碩 ZenScreen MB17AHG｝〈17.3吋/1H2C/IPS/144Hz〉L形支架
+6790	776		｛華碩 ROG Strix XG129C｝〈12.3吋/2C/IPS/75Hz/24:9長寬比/10 點觸控〉可調式支架
 
 ## 智慧螢幕 〈亮暗點保固視廠商保固條款而定〉
-5488	780		｛Acer CS272｝〈3H/IPS/含喇叭/HDR10/白色〉智慧螢幕.支援Airplay
-4888(原6999)	781	價格異動 下殺	｛Acer Nitro GA271U P｝〈1H1P1C/IPS/180Hz/含喇叭/白色〉智慧螢幕
-7666	782		｛技嘉 M27QS｝〈1H1P1C/IPS/180Hz/HDR400〉Google TV 智慧螢幕
-6490	783		｛MSI Modern MD272UPSW｝〈1H1P1C/IPS/含喇叭/白色〉智慧螢幕.可升降旋轉
-9810	784		｛LG 27U730SA-W｝〈2H1C/IPS/含喇叭/HDR10/白色〉智慧螢幕.支援Airplay
-8988	785		｛華碩 ZenScreen MS27UC｝〈1H1P1C/IPS/含喇叭/HDR400〉智慧螢幕
-8990	786		｛三星 M5 S32FM500EC｝〈2H/VA/含喇叭/HDR10〉智慧螢幕
-8990	787		｛三星 M5 S32FM501EC｝〈2H/VA/含喇叭/HDR10/白色〉智慧螢幕
-11990	788		｛三星 M5 S32FM500EC-FollowMe｝〈2H/VA/含喇叭/HDR10〉移動式智慧聯網螢幕組
-11990	789		｛三星 M5 S32FM501EC-FollowMe｝〈2H/VA/含喇叭/HDR10/白色〉移動式智慧聯網螢幕組
-21700(原21900)	790	價格異動 下殺	｛AOPEN amadana 32ACA1QK W｝〈1H1C/含喇叭/智慧螢幕/可以移動式支架〉
-11390	791		｛LG 32U720SA-W｝〈2H1C/VA/含喇叭/HDR10/白色〉智慧螢幕.支援Airplay
-10990	792		｛三星 Smart M7 S32FM702UC｝〈2H1C/VA/含喇叭/HDR10/〉智慧螢幕
-13990	793		｛三星 Smart M7 S32FM702UC-FollowMe｝〈2H1C/VA/含喇叭/HDR10/〉移動式智慧聯網螢幕組
-10990	794		｛三星 Smart M7 S32FM703UC｝〈2H1C/VA/含喇叭/HDR10/白色〉智慧螢幕
-13990	795		｛三星 Smart M7 S32FM703UC-FollowMe｝〈2H1C/VA/含喇叭/HDR10/白色〉移動式智慧聯網螢幕組
-12900	796		｛三星 Smart M8 S32FM803UC｝〈1H1C/VA/含喇叭/HDR10/白色〉AI智慧螢幕
-39990	797		｛三星 Smart M9 S32FM902SC｝〈1H1P1C/OLED/165Hz/含喇叭/HDR400〉AI智慧螢幕 *客訂
-29610	798		｛LG UltraGear 34GX90SA-W｝〈2H1P1C/OLED曲面/800R/240Hz/含喇叭/HDR400/HDMI 2.1/白色/二年保〉智慧螢幕
-22900	799	酷幣1000	｛三星 Odyssey G8 S34DG852SC｝〈2H1P/OLED/曲面/1800R/175Hz/含喇叭〉智慧螢幕
-29888	800		｛華碩 ROG Strix XG34WCDMTG｝〈2H1P1C/OLED曲面/1800R/240Hz/HDR400〉智慧螢幕
-13990	801		｛三星 Smart M7 S43FM702UC｝〈2H1C/VA/含喇叭/HDR10〉智慧螢幕
-13690	802		｛三星 Smart M7 S43FM703UC｝〈2H1C/VA/含喇叭/HDR10/白色〉智慧螢幕
-16800(原17600)	803	價格異動 下殺	｛三星 Smart M7 S43FM703UC-FollowMe Pro｝〈2H1C/VA/含喇叭/HDR10/白色〉移動式智慧聯網螢幕組
-39900	804		｛三星 Odyssey G9 S49DG952SC｝〈2H1P/OLED曲面/1800R/240Hz/含喇叭/HDR10/HDMI 2.1〉智慧螢幕
+5488	779		｛Acer CS272｝〈3H/IPS/含喇叭/HDR10/白色〉智慧螢幕.支援Airplay
+4888(原6999)	780	價格異動 下殺	｛Acer Nitro GA271U P｝〈1H1P1C/IPS/180Hz/含喇叭/白色〉智慧螢幕
+7666	781		｛技嘉 M27QS｝〈1H1P1C/IPS/180Hz/HDR400〉Google TV 智慧螢幕
+6490	782		｛MSI Modern MD272UPSW｝〈1H1P1C/IPS/含喇叭/白色〉智慧螢幕.可升降旋轉
+9810	783		｛LG 27U730SA-W｝〈2H1C/IPS/含喇叭/HDR10/白色〉智慧螢幕.支援Airplay
+8988	784		｛華碩 ZenScreen MS27UC｝〈1H1P1C/IPS/含喇叭/HDR400〉智慧螢幕
+8990	785		｛三星 M5 S32FM500EC｝〈2H/VA/含喇叭/HDR10〉智慧螢幕
+8990	786		｛三星 M5 S32FM501EC｝〈2H/VA/含喇叭/HDR10/白色〉智慧螢幕
+11990	787		｛三星 M5 S32FM500EC-FollowMe｝〈2H/VA/含喇叭/HDR10〉移動式智慧聯網螢幕組
+11990	788		｛三星 M5 S32FM501EC-FollowMe｝〈2H/VA/含喇叭/HDR10/白色〉移動式智慧聯網螢幕組
+21700(原21900)	789	價格異動 下殺	｛AOPEN amadana 32ACA1QK W｝〈1H1C/含喇叭/智慧螢幕/可以移動式支架〉
+11390	790		｛LG 32U720SA-W｝〈2H1C/VA/含喇叭/HDR10/白色〉智慧螢幕.支援Airplay
+10990	791		｛三星 Smart M7 S32FM702UC｝〈2H1C/VA/含喇叭/HDR10/〉智慧螢幕
+13990	792		｛三星 Smart M7 S32FM702UC-FollowMe｝〈2H1C/VA/含喇叭/HDR10/〉移動式智慧聯網螢幕組
+10990	793		｛三星 Smart M7 S32FM703UC｝〈2H1C/VA/含喇叭/HDR10/白色〉智慧螢幕
+13990	794		｛三星 Smart M7 S32FM703UC-FollowMe｝〈2H1C/VA/含喇叭/HDR10/白色〉移動式智慧聯網螢幕組
+12900	795		｛三星 Smart M8 S32FM803UC｝〈1H1C/VA/含喇叭/HDR10/白色〉AI智慧螢幕
+39990	796		｛三星 Smart M9 S32FM902SC｝〈1H1P1C/OLED/165Hz/含喇叭/HDR400〉AI智慧螢幕 *客訂
+22900	797	酷幣1000	｛三星 Odyssey G8 S34DG852SC｝〈2H1P/OLED/曲面/1800R/175Hz/含喇叭〉智慧螢幕
+29888	798		｛華碩 ROG Strix XG34WCDMTG｝〈2H1P1C/OLED曲面/1800R/240Hz/HDR400〉智慧螢幕
+13990	799		｛三星 Smart M7 S43FM702UC｝〈2H1C/VA/含喇叭/HDR10〉智慧螢幕
+13690	800		｛三星 Smart M7 S43FM703UC｝〈2H1C/VA/含喇叭/HDR10/白色〉智慧螢幕
+16800(原17600)	801	價格異動 下殺	｛三星 Smart M7 S43FM703UC-FollowMe Pro｝〈2H1C/VA/含喇叭/HDR10/白色〉移動式智慧聯網螢幕組
+39900	802		｛三星 Odyssey G9 S49DG952SC｝〈2H1P/OLED曲面/1800R/240Hz/含喇叭/HDR10/HDMI 2.1〉智慧螢幕
 
 ## 遊戲TV 〈亮暗點保固視廠商保固條款而定〉
-22900	807		｛BenQ J55-770 55型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝
-24800	808		BenQ J55-770 55型 + 固定式壁掛支架 含安裝
-26500	809		BenQ J55-770 55型 + 延伸式壁掛支架 含安裝
-32900	810		｛BenQ J65-770 65型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝
-35200	811		BenQ J65-770 65型 + 固定式壁掛支架 含安裝
-36800	812		BenQ J65-770 65型 + 延伸式壁掛支架 含安裝
-44900	813		｛BenQ J75-770 75型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝
-49700	814		BenQ J75-770 75型 + 固定式壁掛支架 含安裝
-56800	815		BenQ J75-770 75型 + 延伸式壁掛支架 含安裝
-44900	816		｛BenQ S65-960 65型 量子點遊戲Google TV｝〈重低音+天空聲道〉含基本安裝
-47200	817		BenQ S65-960 65型 + 固定式壁掛支架 含安裝
-48800	818		BenQ S65-960 65型 + 延伸式壁掛支架 含安裝
-74900	819		｛BenQ S85-960 85型 量子點遊戲Google TV｝〈重低音+天空聲道〉含基本安裝
-79700	820		BenQ S85-960 85型 + 固定式壁掛支架 含安裝
-82000	821		BenQ S85-960 85型 + 延伸式壁掛支架 含安裝
+22900	805		｛BenQ J55-770 55型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝
+24800	806		BenQ J55-770 55型 + 固定式壁掛支架 含安裝
+26500	807		BenQ J55-770 55型 + 延伸式壁掛支架 含安裝
+32900	808		｛BenQ J65-770 65型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝
+35200	809		BenQ J65-770 65型 + 固定式壁掛支架 含安裝
+36800	810		BenQ J65-770 65型 + 延伸式壁掛支架 含安裝
+44900	811		｛BenQ J75-770 75型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝
+49700	812		BenQ J75-770 75型 + 固定式壁掛支架 含安裝
+56800	813		BenQ J75-770 75型 + 延伸式壁掛支架 含安裝
+44900	814		｛BenQ S65-960 65型 量子點遊戲Google TV｝〈重低音+天空聲道〉含基本安裝
+47200	815		BenQ S65-960 65型 + 固定式壁掛支架 含安裝
+48800	816		BenQ S65-960 65型 + 延伸式壁掛支架 含安裝
+74900	817		｛BenQ S85-960 85型 量子點遊戲Google TV｝〈重低音+天空聲道〉含基本安裝
+79700	818		BenQ S85-960 85型 + 固定式壁掛支架 含安裝
+82000	819		BenQ S85-960 85型 + 延伸式壁掛支架 含安裝
 
 ## 投影機
 
 ## ACER 宏碁投影機
-33900(原34500)	824	價格異動 下殺	｛ACER PL3510ATV｝雷射LED/1080P/5000 ANSI Im/家庭劇院投影機
+33900(原34500)	822	價格異動 下殺	｛ACER PL3510ATV｝雷射LED/1080P/5000 ANSI Im/家庭劇院投影機
 
 ## BenQ 投影機
-19900	826		｛BenQ GV32｝1080P/500 ANSI 智慧微型行動投影機 *隨貨送專用收納包
-24900	827		｛BenQ GV50｝雷射/1080P/500 ANSI 智慧微型投影機 *送專用收納包
-14500	828		｛BenQ MX560C｝XGA/4000流明/會議投影機
-19900	829		｛BenQ MH560｝1080P/3800流明/商用投影機
-49500	831		｛BenQ TK710｝4K/3200 ANSI 雷射遊戲投影機
-42900(原44900)	832	價格異動 下殺	｛BenQ TK705I｝4K/3000 ANSI 智慧調光投影機 *隨貨附專用收納包
-45900(原47900)	834	價格異動 下殺	｛BenQ TK705STI｝4K/3000 ANSI 短焦智慧調光投影機 *隨貨附專用收納包
+19900	824		｛BenQ GV32｝1080P/500 ANSI 智慧微型行動投影機 *隨貨送專用收納包
+24900	825		｛BenQ GV50｝雷射/1080P/500 ANSI 智慧微型投影機 *送專用收納包
+14500	826		｛BenQ MX560C｝XGA/4000流明/會議投影機
+19900	827		｛BenQ MH560｝1080P/3800流明/商用投影機
+49500	829		｛BenQ TK710｝4K/3200 ANSI 雷射遊戲投影機
+42900(原44900)	830	價格異動 下殺	｛BenQ TK705I｝4K/3000 ANSI 智慧調光投影機 *隨貨附專用收納包
+45900(原47900)	832	價格異動 下殺	｛BenQ TK705STI｝4K/3000 ANSI 短焦智慧調光投影機 *隨貨附專用收納包
 
 ## 無線投影
 
 ## BenQ 無線投影設備
-24900	838		｛BenQ InstaShow WDC15｝ 4K 無線簡報系統
-45900	839		｛BenQ InstaShow WDC25｝ 4K 無線多人簡報系統
-64900	840		｛BenQ InstaShow VS25｝ 4K 無線多人會議系統
+24900	836		｛BenQ InstaShow WDC15｝ 4K 無線簡報系統
+45900	837		｛BenQ InstaShow WDC25｝ 4K 無線多人簡報系統
+64900	838		｛BenQ InstaShow VS25｝ 4K 無線多人會議系統
 
 ## 螢幕掛燈
-3290	842		｛BenQ ScreenBar｝〈非對稱光型/環境光感應器/一鍵自動調光〉
-4290	843		｛BenQ ScreenBar Pro｝〈非對稱光型/入席偵測自動開關燈/AA級均勻照明/黑色〉
-4290	844		｛BenQ ScreenBar Pro｝〈非對稱光型/入席偵測自動開關燈/AA級均勻照明/銀色〉
-9490	845		｛BenQ ScreenBar MAX 雙螢幕燈｝〈非對稱光型/夾桌式/入座即亮/全自動護眼〉
-990	846		｛BenQ ScreenBar Max 專屬桌用底座｝〈 適用多元空間 / 簡易安裝 〉
-2650	847		｛PHILIPS PAS351｝〈舒視光/手勢感應開關燈/AA級均勻照明/55cm超廣燈體〉
-4588	848		｛華碩 ROG Aura ALB01｝〈非對稱照明/專利夾具和磁性扣設計/Aura Sync同步技術〉
+3290	840		｛BenQ ScreenBar｝〈非對稱光型/環境光感應器/一鍵自動調光〉
+4290	841		｛BenQ ScreenBar Pro｝〈非對稱光型/入席偵測自動開關燈/AA級均勻照明/黑色〉
+4290	842		｛BenQ ScreenBar Pro｝〈非對稱光型/入席偵測自動開關燈/AA級均勻照明/銀色〉
+9490	843		｛BenQ ScreenBar MAX 雙螢幕燈｝〈非對稱光型/夾桌式/入座即亮/全自動護眼〉
+990	844		｛BenQ ScreenBar Max 專屬桌用底座｝〈 適用多元空間 / 簡易安裝 〉
+2650	845		｛PHILIPS PAS351｝〈舒視光/手勢感應開關燈/AA級均勻照明/55cm超廣燈體〉
+4588	846		｛華碩 ROG Aura ALB01｝〈非對稱照明/專利夾具和磁性扣設計/Aura Sync同步技術〉
 
 ## 投影機支撐架
-1290	850		｛Raymii LMC-6-A｝落地式 可升降投影機支架 最大承重6KG
-1290	851		｛Raymii LMC-6-B｝落地式 可升降投影機支架 最大承重6KG
+1290	848		｛Raymii LMC-6-A｝落地式 可升降投影機支架 最大承重6KG
+1290	849		｛Raymii LMC-6-B｝落地式 可升降投影機支架 最大承重6KG
 
 ## 桌上型筆電支架/增高架
-699	853		｛銀欣 MR03｝螢幕增高架(可拆式手機架、耳機架、收納托盤/承重 20 公斤/黑色)
-699	854		｛銀欣 MR03｝螢幕增高架(可拆式手機架、耳機架、收納托盤/承重 20 公斤/白色)
-449	855		｛Raymii R17｝六段式隨身折疊鋁合金筆電架/通用於17吋以下筆電/折疊式設計/黑色
-449	856		｛Raymii R17｝六段式隨身折疊鋁合金筆電架/通用於17吋以下筆電/折疊式設計/銀色
-599	857		｛Raymii R64｝六段式 鋁合金筆電折疊增高支架/適用15.6吋以下筆電、平板/銀色
-599	858		｛Raymii R64｝六段式 鋁合金筆電折疊增高支架/適用15.6吋以下筆電、平板/灰色
+699	851		｛銀欣 MR03｝螢幕增高架(可拆式手機架、耳機架、收納托盤/承重 20 公斤/黑色)
+699	852		｛銀欣 MR03｝螢幕增高架(可拆式手機架、耳機架、收納托盤/承重 20 公斤/白色)
+449	853		｛Raymii R17｝六段式隨身折疊鋁合金筆電架/通用於17吋以下筆電/折疊式設計/黑色
+449	854		｛Raymii R17｝六段式隨身折疊鋁合金筆電架/通用於17吋以下筆電/折疊式設計/銀色
+599	855		｛Raymii R64｝六段式 鋁合金筆電折疊增高支架/適用15.6吋以下筆電、平板/銀色
+599	856		｛Raymii R64｝六段式 鋁合金筆電折疊增高支架/適用15.6吋以下筆電、平板/灰色
 
 ## 周邊支架
-699	860		｛Raymii LGR-8｝夾桌式旋轉洞洞板 (收納架/耳機＆遊戲手把掛架/杯架)【紅黑色】
-699	861		｛Raymii LGR-8｝夾桌式旋轉洞洞板 (收納架/耳機＆遊戲手把掛架/杯架)【全黑色】
+699	858		｛Raymii LGR-8｝夾桌式旋轉洞洞板 (收納架/耳機＆遊戲手把掛架/杯架)【紅黑色】
+699	859		｛Raymii LGR-8｝夾桌式旋轉洞洞板 (收納架/耳機＆遊戲手把掛架/杯架)【全黑色】
 
 ## 螢幕支撐架 (單螢幕專區)
-2290	867		｛BenQ ERGO ARM BSL01 黑色｝單螢幕/穿夾兩用/承載11KG/三年保
-3490	868		｛BenQ ERGO ARM BSH01 黑色｝單螢幕/穿夾兩用/內附底座加固板/承載20KG/三年保
-3090	869		｛BenQ ERGO ARM BSH02 白色｝單螢幕/穿夾兩用/內附底座加固板/承載20KG/三年保
-5888	870		｛華碩 ROG Ergo AAS01｝單螢幕/夾桌/機械彈簧/承載11.5KG/支援最大39吋
-5990	871		｛華碩 ROG Ergo AAS01R｝單螢幕/夾桌/機械彈簧/承載13.5KG/支援最大49吋
-4590	872		微星｛MPG MT201RG｝單螢幕/穿夾兩用/氣壓彈簧/RGB/承載20KG/支援最大49吋
-2480(原3280)	874	價格異動 下殺	｛威世波 WST-MNT001｝電競Style 鋁合金支架 夾桌式/承載9.5KG/17-35吋【暗夜黑】
-2480(原3280)	875	價格異動 下殺	｛威世波 WST-MNT002｝電競Style 鋁合金支架 夾桌式/承載9.5KG/17-35吋【冰川銀】
-2480(原3280)	876	價格異動 下殺	｛威世波 WST-MNT003｝電競Style 鋁合金支架 夾桌式/承載9.5KG/17-35吋【冰雪白】
-719	877		｛Raymii LS-73-A-W｝鋁合金螢幕壁掛支架 (單螢幕/壁掛式/13-42吋/承載15KG)
-949	878		｛Raymii MH2｝單螢幕/屏風懸掛式/關節式 承載8KG/13-34吋/適合辦公室螢幕支架
-995	879		｛Raymii MH1｝單螢幕/桌上型/關節式 承載8KG/15-32吋/360度環繞旋轉，方便橫看，豎看
-890	880		｛Raymii LS10｝黑 單螢幕/穿夾兩用/氣壓式/承載9KG / 17-32吋
-999	881		｛Raymii LS10 PLUS｝黑 單螢幕/穿夾兩用/氣壓式/可調式傾仰阻尼/承載9KG / 15-32吋
-999	882	熱賣	驚喜價｛Raymii LS10｝白 單螢幕/穿夾兩用/氣壓式/承載9KG / 17-32吋 有色差
-1090	884		｛Raymii LSU4｝單螢幕/穿夾兩用/機械彈簧 承載9KG/15-32吋/USB3.0/銀色
-1200	885		｛Raymii L-U9-1M｝單螢幕/穿夾兩用/機械彈簧 承載10KG/17-32吋/USB3.0/TYPE C
-1349	886	熱賣	｛Raymii KORE LS-137-U1｝黑 單螢幕/穿夾兩用/彈簧式/17-40吋/承載12KG/usb3.0/ TYPE C
-1349	887	熱賣	｛Raymii KORE LS-137-U1｝白 單螢幕/穿夾兩用/彈簧式/17-40吋/承載12KG/usb3.0/ TYPE C
-1599	888		｛Raymii VS1｝單螢幕/鎖牆面/氣壓式/雙延伸臂 承載8KG/15-32吋
-1399	889		｛Raymii BEAR VS-91-M1 ｝黑 單螢幕/氣壓式/單向軸承/承載12KG/最大42吋
-1499	891		｛Raymii LS5U｝黑 單螢幕/穿夾兩用/高負重氣壓/USB3.0*2/17-43吋/承載18KG
-1599	892		｛Raymii VS59｝黑 單螢幕/穿夾兩用/氣壓式/承載12KG/13-36吋/鋁合金支架
-1599	893		｛Raymii VS59｝白 單螢幕/穿夾兩用/氣壓式/承載12KG/13-36吋/鋁合金支架
-1999	894		｛Raymii BEAR VS-90-M1 ｝黑 單螢幕/氣壓式/單向軸承/承載18KG/最大49吋
-1999	896		｛Raymii BEAR VS-90-W1｝黑 單螢幕/壁掛氣壓式/單向軸承/承載18KG/最大49吋
-1999	898		｛Raymii BEAR VS-90-P1｝黑 單螢幕/立柱型氣壓式/單向軸承/承載18KG最大45吋
-1999	900		｛Raymii HALO-1M1 ｝黑 單螢幕/穿夾兩用/氣壓式/承載20KG/15-42吋/ USB3.0*2
-1999	901		｛Raymii HALO-1M1 ｝白 單螢幕/穿夾兩用/氣壓式/承載20KG/15-42吋/ USB3.0*2
-1999	902		｛Raymii VS59 V2｝黑 單螢幕/穿夾兩用/氣壓式/單向軸承/承載15KG/最大49吋
-2499	903		｛Raymii LS-96-M1｝白色 單螢幕/穿夾兩用/氣壓式/承載20KG/17-49吋/USB3.0＆TYPE C
-2799	904	酷幣500	｛Raymii HALO-MAX2-1M｝白色 單螢幕/穿夾兩用/氣壓式承載27KG/15-57吋/USB3.0*2)
-2799	905	酷幣500	｛Raymii HALO-MAX2-1M｝黑色 單螢幕/穿夾兩用/氣壓式承載27KG/15-57吋/USB3.0*2
-2890	906	熱賣	｛Raymii LS8-PRO｝單螢幕/穿夾兩用/氣壓式)承載15KG/17-35吋/PD快充/TYPE-C/USB-A
-1999(原2399)	907	價格異動 下殺	｛Raymii LS-140-M1 RGB｝黑色 單螢幕/氣壓式 承載12KG/17-35吋/可與主板同步燈效
-2699	908		｛Raymii VADER LS61-OB｝單螢幕/穿夾兩用/氣壓式 承載20KG/17-49吋 支援G9
-1699	909	熱賣	｛Raymii VADER LS61-OB｝單螢幕/穿夾兩用/氣壓式 承載20KG/17-49吋 外箱微擠壓
-2099(原2650)	910	價格異動 下殺	｛Raymii VADER LS61-M1｝RGB 白色 單螢幕/穿夾兩用/氣壓式 承載20KG/17-49吋
-2999	911		｛Raymii LS-116-M1｝黑灰色 單螢幕/穿夾兩用/氣壓式/承載30KG/24-57吋 高承重電競款
-2999	912		｛Raymii LS-116-M1｝白藍色 單螢幕/穿夾兩用/氣壓式/承載30KG/24-57吋 高承重電競款
-2464	913		｛Raymii VS30-NB｝單螢幕+筆電托盤/穿夾兩用/氣壓式 每隻承載8KG/15-32吋/筆電19吋
-1990	914	酷幣1000	｛銀欣 SST-ARM13｝單螢幕/機械彈簧設計/穿夾兩用/最大32吋 or 9公斤
-2990	915	酷幣1200	｛銀欣 SST-ARM14 白色｝單螢幕/氣壓彈簧設計/穿夾兩用/最大49吋 or 20KG
-2699	916		｛銀欣 SST-ARM15 黑色｝單螢幕 / 氣壓彈簧設計 / 穿夾兩用 / 最大57吋 or 27KG
-3290	917		｛irocks MS01 銀色｝ (單螢幕/夾桌式/中柱設計高低好調整/承載9KG/17-32吋 ) 客訂指送
+2290	865		｛BenQ ERGO ARM BSL01 黑色｝單螢幕/穿夾兩用/承載11KG/三年保
+3490	866		｛BenQ ERGO ARM BSH01 黑色｝單螢幕/穿夾兩用/內附底座加固板/承載20KG/三年保
+3090	867		｛BenQ ERGO ARM BSH02 白色｝單螢幕/穿夾兩用/內附底座加固板/承載20KG/三年保
+5888	868		｛華碩 ROG Ergo AAS01｝單螢幕/夾桌/機械彈簧/承載11.5KG/支援最大39吋
+5990	869		｛華碩 ROG Ergo AAS01R｝單螢幕/夾桌/機械彈簧/承載13.5KG/支援最大49吋
+4590	870		微星｛MPG MT201RG｝單螢幕/穿夾兩用/氣壓彈簧/RGB/承載20KG/支援最大49吋
+2480(原3280)	872	價格異動 下殺	｛威世波 WST-MNT001｝電競Style 鋁合金支架 夾桌式/承載9.5KG/17-35吋【暗夜黑】
+2480(原3280)	873	價格異動 下殺	｛威世波 WST-MNT002｝電競Style 鋁合金支架 夾桌式/承載9.5KG/17-35吋【冰川銀】
+2480(原3280)	874	價格異動 下殺	｛威世波 WST-MNT003｝電競Style 鋁合金支架 夾桌式/承載9.5KG/17-35吋【冰雪白】
+719	875		｛Raymii LS-73-A-W｝鋁合金螢幕壁掛支架 (單螢幕/壁掛式/13-42吋/承載15KG)
+949	876		｛Raymii MH2｝單螢幕/屏風懸掛式/關節式 承載8KG/13-34吋/適合辦公室螢幕支架
+995	877		｛Raymii MH1｝單螢幕/桌上型/關節式 承載8KG/15-32吋/360度環繞旋轉，方便橫看，豎看
+890	878		｛Raymii LS10｝黑 單螢幕/穿夾兩用/氣壓式/承載9KG / 17-32吋
+999	879		｛Raymii LS10 PLUS｝黑 單螢幕/穿夾兩用/氣壓式/可調式傾仰阻尼/承載9KG / 15-32吋
+999	880	熱賣	驚喜價｛Raymii LS10｝白 單螢幕/穿夾兩用/氣壓式/承載9KG / 17-32吋 有色差
+1090	882		｛Raymii LSU4｝單螢幕/穿夾兩用/機械彈簧 承載9KG/15-32吋/USB3.0/銀色
+1200	883		｛Raymii L-U9-1M｝單螢幕/穿夾兩用/機械彈簧 承載10KG/17-32吋/USB3.0/TYPE C
+1349	884	熱賣	｛Raymii KORE LS-137-U1｝黑 單螢幕/穿夾兩用/彈簧式/17-40吋/承載12KG/usb3.0/ TYPE C
+1349	885	熱賣	｛Raymii KORE LS-137-U1｝白 單螢幕/穿夾兩用/彈簧式/17-40吋/承載12KG/usb3.0/ TYPE C
+1599	886		｛Raymii VS1｝單螢幕/鎖牆面/氣壓式/雙延伸臂 承載8KG/15-32吋
+1399	887		｛Raymii BEAR VS-91-M1 ｝黑 單螢幕/氣壓式/單向軸承/承載12KG/最大42吋
+1499	889		｛Raymii LS5U｝黑 單螢幕/穿夾兩用/高負重氣壓/USB3.0*2/17-43吋/承載18KG
+1599	890		｛Raymii VS59｝黑 單螢幕/穿夾兩用/氣壓式/承載12KG/13-36吋/鋁合金支架
+1599	891		｛Raymii VS59｝白 單螢幕/穿夾兩用/氣壓式/承載12KG/13-36吋/鋁合金支架
+1999	892		｛Raymii BEAR VS-90-M1 ｝黑 單螢幕/氣壓式/單向軸承/承載18KG/最大49吋
+1999	894		｛Raymii BEAR VS-90-W1｝黑 單螢幕/壁掛氣壓式/單向軸承/承載18KG/最大49吋
+1999	896		｛Raymii BEAR VS-90-P1｝黑 單螢幕/立柱型氣壓式/單向軸承/承載18KG最大45吋
+1999	898		｛Raymii HALO-1M1 ｝黑 單螢幕/穿夾兩用/氣壓式/承載20KG/15-42吋/ USB3.0*2
+1999	899		｛Raymii HALO-1M1 ｝白 單螢幕/穿夾兩用/氣壓式/承載20KG/15-42吋/ USB3.0*2
+1999	900		｛Raymii VS59 V2｝黑 單螢幕/穿夾兩用/氣壓式/單向軸承/承載15KG/最大49吋
+2499	901		｛Raymii LS-96-M1｝白色 單螢幕/穿夾兩用/氣壓式/承載20KG/17-49吋/USB3.0＆TYPE C
+2799	902	酷幣500	｛Raymii HALO-MAX2-1M｝白色 單螢幕/穿夾兩用/氣壓式承載27KG/15-57吋/USB3.0*2)
+2799	903	酷幣500	｛Raymii HALO-MAX2-1M｝黑色 單螢幕/穿夾兩用/氣壓式承載27KG/15-57吋/USB3.0*2
+2890	904	熱賣	｛Raymii LS8-PRO｝單螢幕/穿夾兩用/氣壓式)承載15KG/17-35吋/PD快充/TYPE-C/USB-A
+1999(原2399)	905	價格異動 下殺	｛Raymii LS-140-M1 RGB｝黑色 單螢幕/氣壓式 承載12KG/17-35吋/可與主板同步燈效
+2699	906		｛Raymii VADER LS61-OB｝單螢幕/穿夾兩用/氣壓式 承載20KG/17-49吋 支援G9
+1699	907	熱賣	｛Raymii VADER LS61-OB｝單螢幕/穿夾兩用/氣壓式 承載20KG/17-49吋 外箱微擠壓
+2099(原2650)	908	價格異動 下殺	｛Raymii VADER LS61-M1｝RGB 白色 單螢幕/穿夾兩用/氣壓式 承載20KG/17-49吋
+2999	909		｛Raymii LS-116-M1｝黑灰色 單螢幕/穿夾兩用/氣壓式/承載30KG/24-57吋 高承重電競款
+2999	910		｛Raymii LS-116-M1｝白藍色 單螢幕/穿夾兩用/氣壓式/承載30KG/24-57吋 高承重電競款
+2464	911		｛Raymii VS30-NB｝單螢幕+筆電托盤/穿夾兩用/氣壓式 每隻承載8KG/15-32吋/筆電19吋
+1990	912	酷幣1000	｛銀欣 SST-ARM13｝單螢幕/機械彈簧設計/穿夾兩用/最大32吋 or 9公斤
+2990	913	酷幣1200	｛銀欣 SST-ARM14 白色｝單螢幕/氣壓彈簧設計/穿夾兩用/最大49吋 or 20KG
+2699	914		｛銀欣 SST-ARM15 黑色｝單螢幕 / 氣壓彈簧設計 / 穿夾兩用 / 最大57吋 or 27KG
+3290	915		｛irocks MS01 銀色｝ (單螢幕/夾桌式/中柱設計高低好調整/承載9KG/17-32吋 ) 客訂指送
 
 ## 螢幕支撐架 (雙螢幕專區)
-7990	919		微星｛MPG MT201DRG｝雙螢幕/穿夾兩用/氣壓彈簧/RGB/承載20KG/支援最大49吋
-1599	920		｛Raymii LS57-2M｝銀 雙螢幕/鋁合金懸臂/中柱設計高低好調整/承載8KG/17-32吋
-1899	921		｛Raymii LS11 PLUS｝黑 雙螢幕/穿夾兩用/氣壓式/可調式傾仰阻尼/承載9KG / 15-32吋
-2249	922	熱賣	｛Raymii KORE LS-137-U2｝雙螢幕/穿夾兩用/彈簧式/17-35吋/承載12KG/usb3.0/ TYPE C
-2299	923		｛Raymii VS31｝雙螢幕/穿夾兩用/氣壓式 每隻承載8KG/15-32吋
-3399	924		｛Raymii BEAR VS-90-M2｝黑 雙螢幕/氣壓式/單向軸承/承載18KG/最大45吋
-3399	926		｛Raymii BEAR VS-90-M2｝白 雙螢幕/氣壓式/單向軸承/承載18KG/最大45吋
-3399	928		｛Raymii BEAR VS-90-P2｝黑 雙螢幕/立柱型氣壓式/單向軸承/承載18KG/最大45吋
-3399	930		｛Raymii BEAR VS-90-P2｝白 雙螢幕/立柱型氣壓式/單向軸承/承載18KG/最大45吋
-3500	932		｛Raymii VS60｝白色 雙螢幕/穿夾兩用/氣壓式 單隻承載9KG/13-32吋/鋁合金支架
-2999(原3899)	933	價格異動 下殺	｛Raymii LS-140-M2 RGB｝黑 雙螢幕/氣壓式 承載12KG/17-35吋/可與主板同步燈效
-3990	934		｛Raymii HALO-1M2-PRO｝黑 雙螢幕/穿夾兩用/氣壓式 承載20KG/15-42吋/USB3.0*2
-3990	935		｛Raymii HALO-1M2-PRO｝白 雙螢幕/穿夾兩用/氣壓式 承載20KG/15-42吋/USB3.0*2
-2499(原4590)	936	價格異動 下殺	｛Raymii VADER LS61-M2 RGB｝黑色 雙螢幕/穿夾兩用/氣壓式 承載20KG/17-35吋
-2499(原4590)	937	價格異動 下殺	｛Raymii VADER LS61-M2 RGB｝白色 雙螢幕/穿夾兩用/氣壓式 承載20KG/17-35吋
-5299	938		｛Raymii LS-116-M2｝黑灰色 雙螢幕/中柱設計高低好調整/氣壓式/承載27KG/24-57吋
-5299	939		｛Raymii LS-116-M2｝白藍色 雙螢幕/中柱設計高低好調整/氣壓式/承載27KG/24-57吋
-3290	940	酷幣300	｛銀欣 SST-ARM25｝雙螢幕/機械彈簧設計/穿夾兩用/最大支援32吋 or 9KG
-4190	941		｛銀欣 SST-ARM22SC｝雙螢幕桌上型懸掛架/可調扭力式懸臂/銀/台製
-5990	942		｛irocks MD01 銀色｝ (雙螢幕/夾桌式/中柱設計高低好調整/承載9KG/17-32吋 ) 客訂指送
+7990	917		微星｛MPG MT201DRG｝雙螢幕/穿夾兩用/氣壓彈簧/RGB/承載20KG/支援最大49吋
+1599	918		｛Raymii LS57-2M｝銀 雙螢幕/鋁合金懸臂/中柱設計高低好調整/承載8KG/17-32吋
+1899	919		｛Raymii LS11 PLUS｝黑 雙螢幕/穿夾兩用/氣壓式/可調式傾仰阻尼/承載9KG / 15-32吋
+2249	920	熱賣	｛Raymii KORE LS-137-U2｝雙螢幕/穿夾兩用/彈簧式/17-35吋/承載12KG/usb3.0/ TYPE C
+2299	921		｛Raymii VS31｝雙螢幕/穿夾兩用/氣壓式 每隻承載8KG/15-32吋
+3399	922		｛Raymii BEAR VS-90-M2｝黑 雙螢幕/氣壓式/單向軸承/承載18KG/最大45吋
+3399	924		｛Raymii BEAR VS-90-M2｝白 雙螢幕/氣壓式/單向軸承/承載18KG/最大45吋
+3399	926		｛Raymii BEAR VS-90-P2｝黑 雙螢幕/立柱型氣壓式/單向軸承/承載18KG/最大45吋
+3399	928		｛Raymii BEAR VS-90-P2｝白 雙螢幕/立柱型氣壓式/單向軸承/承載18KG/最大45吋
+3500	930		｛Raymii VS60｝白色 雙螢幕/穿夾兩用/氣壓式 單隻承載9KG/13-32吋/鋁合金支架
+2999(原3899)	931	價格異動 下殺	｛Raymii LS-140-M2 RGB｝黑 雙螢幕/氣壓式 承載12KG/17-35吋/可與主板同步燈效
+3990	932		｛Raymii HALO-1M2-PRO｝黑 雙螢幕/穿夾兩用/氣壓式 承載20KG/15-42吋/USB3.0*2
+3990	933		｛Raymii HALO-1M2-PRO｝白 雙螢幕/穿夾兩用/氣壓式 承載20KG/15-42吋/USB3.0*2
+2499(原4590)	934	價格異動 下殺	｛Raymii VADER LS61-M2 RGB｝黑色 雙螢幕/穿夾兩用/氣壓式 承載20KG/17-35吋
+2499(原4590)	935	價格異動 下殺	｛Raymii VADER LS61-M2 RGB｝白色 雙螢幕/穿夾兩用/氣壓式 承載20KG/17-35吋
+5299	936		｛Raymii LS-116-M2｝黑灰色 雙螢幕/中柱設計高低好調整/氣壓式/承載27KG/24-57吋
+5299	937		｛Raymii LS-116-M2｝白藍色 雙螢幕/中柱設計高低好調整/氣壓式/承載27KG/24-57吋
+3290	938	酷幣300	｛銀欣 SST-ARM25｝雙螢幕/機械彈簧設計/穿夾兩用/最大支援32吋 or 9KG
+4190	939		｛銀欣 SST-ARM22SC｝雙螢幕桌上型懸掛架/可調扭力式懸臂/銀/台製
+5990	940		｛irocks MD01 銀色｝ (雙螢幕/夾桌式/中柱設計高低好調整/承載9KG/17-32吋 ) 客訂指送
 
 ## 螢幕支撐架 (三螢幕專區) 廠商直送
-1999	944		｛Raymii VS40｝黑色 三螢幕/穿夾兩用/中柱設計/承載8KG/13-27吋 客訂指送
+1999	942		｛Raymii VS40｝黑色 三螢幕/穿夾兩用/中柱設計/承載8KG/13-27吋 客訂指送
 
 ## 螢幕支撐架 (六螢幕專區) 廠商直送
-3999	946		｛Raymii VS41｝黑色 六螢幕/穿夾兩用/中柱設計/承載8KG/15-27吋 客訂指送
+3999	944		｛Raymii VS41｝黑色 六螢幕/穿夾兩用/中柱設計/承載8KG/15-27吋 客訂指送
