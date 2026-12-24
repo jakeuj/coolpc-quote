@@ -1,4 +1,4 @@
-# 14 CASE 機殼(+電源)  (報價日期 2026/12/24 10:58)
+# 14 CASE 機殼(+電源)  (報價日期 2026/12/24 17:58)
 # price	id	flags	name
 
 ## 特價 or 活動專區
@@ -340,23 +340,23 @@
 1490	331		｛1st Player SP7 白｝顯卡長40/CPU高18.5/分艙設計/聲波律動燈條/玻璃透側/ATX
 
 ## 安鈦克 Antec 機殼
-1390	333		｛Antec CX200M 定光RGB 黑｝顯卡長33/CPU高16.4/風扇*5/全景玻璃透側/M-ATX
-1690	334		｛Antec CX500M ARGB 黑｝顯卡長41.5/CPU高16.5/全景玻璃透側/M-ATX
-1690	335		｛Antec CX500M ARGB 白｝顯卡長41.5/CPU高16.5/全景玻璃透側/M-ATX
-1890	336		｛Antec CX700 定光RGB ELITE 黑｝顯卡長41/CPU高16/風扇*6/全景玻璃透側/ATX
-1890	337		｛Antec CX700 定光RGB ELITE 白｝顯卡長41/CPU高16/風扇*6/全景玻璃透側/ATX
-1690	338		｛Antec CX700 ARGB 黑｝顯卡長41/CPU高16/ARGB風扇*3/全景玻璃透側/ATX
-1590	339	熱賣	｛Antec DP505 白｝顯卡37.5/U高17/玻璃透側/E-ATX 送darkFlash DM12 Pro(白)風扇*1
-1690	340		｛Antec FLUX M｝顯卡長40.5/CPU高17.5/風扇*6/玻璃透側/分艙設計/M-ATX
-2590	341		｛Antec FLUX REAR｝顯卡長40/CPU高18/實木飾條/玻璃透側/支援背插/ATX
-2890	342		｛Antec FLUX SE｝顯卡長40.8/CPU高18/胡桃木混搭面板/金屬側板/支援背插/E-ATX
-2890	343		｛Antec FLUX 黑｝顯卡長40.8/CPU高18/胡桃木混搭面板/玻璃透側/支援背插/E-ATX
-3090	344		｛Antec FLUX 白｝顯卡長40.8/CPU高18/樺木混搭面板/玻璃透側/支援背插/E-ATX
-4990	345		｛Antec FLUX PRO 黑｝顯卡長45.5/U高19/溫度顯示/胡桃木混搭面板/玻璃透側/E-ATX
-4990	346		｛Antec FLUX PRO 白｝顯卡長45.5/U高19/溫度顯示/樺木混搭面板/玻璃透側/E-ATX
-12999	347	熱賣	｛Antec Flux Pro Noctua Edition｝卡45.5/U高19/貓頭鷹風扇*6/溫度顯示/玻璃透側/E-ATX
-1590	348		｛Antec C2M ARGB 黑｝顯卡長41.5/CPU高16.5/全景玻璃透側/M-ATX
-1690	349		｛Antec C2M ARGB 白｝顯卡長41.5/CPU高16.5/全景玻璃透側/M-ATX
+1590	333	熱賣	｛Antec DP505 白｝顯卡37.5/U高17/玻璃透側/E-ATX 送darkFlash DM12 Pro(白)風扇*1
+1390	334		｛Antec CX200M 定光RGB 黑｝顯卡長33/CPU高16.4/風扇*5/全景玻璃透側/M-ATX
+1690	335		｛Antec CX500M ARGB 黑｝顯卡長41.5/CPU高16.5/全景玻璃透側/M-ATX
+1690	336		｛Antec CX500M ARGB 白｝顯卡長41.5/CPU高16.5/全景玻璃透側/M-ATX
+1890	337		｛Antec CX700 定光RGB ELITE 黑｝顯卡長41/CPU高16/風扇*6/全景玻璃透側/ATX
+1890	338		｛Antec CX700 定光RGB ELITE 白｝顯卡長41/CPU高16/風扇*6/全景玻璃透側/ATX
+1690	339		｛Antec CX700 ARGB 黑｝顯卡長41/CPU高16/ARGB風扇*3/全景玻璃透側/ATX
+1590	340		｛Antec C2M ARGB 黑｝顯卡長41.5/CPU高16.5/全景玻璃透側/M-ATX
+1690	341		｛Antec C2M ARGB 白｝顯卡長41.5/CPU高16.5/全景玻璃透側/M-ATX
+1690	342		｛Antec FLUX M｝顯卡長40.5/CPU高17.5/風扇*6/玻璃透側/分艙設計/M-ATX
+2590	343		｛Antec FLUX REAR｝顯卡長40/CPU高18/實木飾條/玻璃透側/支援背插/ATX
+2890	344		｛Antec FLUX SE｝顯卡長40.8/CPU高18/胡桃木混搭面板/金屬側板/支援背插/E-ATX
+2890	345		｛Antec FLUX 黑｝顯卡長40.8/CPU高18/胡桃木混搭面板/玻璃透側/支援背插/E-ATX
+3090	346		｛Antec FLUX 白｝顯卡長40.8/CPU高18/樺木混搭面板/玻璃透側/支援背插/E-ATX
+4990	347		｛Antec FLUX PRO 黑｝顯卡長45.5/U高19/溫度顯示/胡桃木飾板/玻璃透側/E-ATX
+4990	348		｛Antec FLUX PRO 白｝顯卡長45.5/U高19/溫度顯示/樺木飾板/玻璃透側/E-ATX
+12999	349	熱賣	｛Antec Flux Pro Noctua Edition｝卡45.5/U高19/貓頭鷹風扇*6/溫度顯示/玻璃透側/E-ATX
 1690	350		｛Antec C3 ARGB 黑｝顯卡長41.5/CPU高16/全景玻璃透側/ATX
 1790	351		｛Antec C3 ARGB 白｝顯卡長41.5/CPU高16/全景玻璃透側/ATX
 2990	352		｛Antec C5 Curve ARGB 黑｝顯卡41/U高16/4風扇+燈條/全景曲面玻璃/分艙/背插/ATX

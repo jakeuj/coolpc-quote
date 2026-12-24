@@ -1,4 +1,4 @@
-# 12 顯示卡VGA  (報價日期 2026/12/24 10:58)
+# 12 顯示卡VGA  (報價日期 2026/12/24 17:58)
 # price	id	flags	name
 
 ## NVIDIA / AMD 顯示卡周邊配件
@@ -75,8 +75,8 @@
 17990	68	任搭折500	｛技嘉 RTX5060 EAGLE OC 8G｝2550MHz/21cm/雙風扇/註冊五年 *尾盤
 17990	69	任搭折190	｛技嘉 RTX5060 EAGLE MAX OC 8G｝2550MHZ/28cm/三風扇/註五年/Hawk 風扇
 17990	70	搭板專案 任搭折1000	｛技嘉 RTX5060 EAGLE OC ICE 8G 白｝2550MHz/21cm/雙風扇/註五年/銀白 *任搭優惠中
-18490	71	任搭折500	｛技嘉 RTX5060 GAMING OC V2 8G｝2602MHz/28cm/三風扇/註冊五年
-18990	72	熱賣 任搭折190	｛技嘉 RTX5060 AERO OC 8G｝2595MHz/28cm/三風扇/註冊五年/銀白
+17490(原18490)	71	價格異動 下殺 任搭折500	｛技嘉 RTX5060 GAMING OC V2 8G｝2602MHz/28cm/三風扇/註冊五年
+17490	72	熱賣 任搭折190	｛技嘉 RTX5060 AERO OC 8G｝2595MHz/28cm/三風扇/註冊五年/銀白 *活動到12/31
 19990	73	搭板專案 任搭折500	｛技嘉 AORUS RTX5060 ELITE 8G｝2722MHz/33cm/三風扇/註冊五年 *任搭優惠中
 19990	74	任搭折190	｛技嘉 AORUS RTX5060 ARI 8G｝2722MHz/33cm/三風扇/註冊五年 [雕妹特別版]
 17590	75	熱賣	｛微星 RTX5060 8G CYCLONE OC｝2535MHz/16cm/免註冊五年保 [獨家-雪螳螂]
@@ -99,11 +99,11 @@
 ## NVIDIA RTX5060Ti-8GB(GDDR7)
 19990	93	任搭折190	｛技嘉 RTX5060Ti WINDFORCE 8G｝2572MHz/21cm/雙風扇/註冊四年保
 19990	94	任搭折190	｛技嘉 RTX5060Ti WINDFORCE OC 8G｝2587MHz/21cm/雙風扇/註四年保
-19990	95	熱賣 搭板專案 任搭折500	｛技嘉 RTX5060Ti WINDFORCE MAX OC 8G｝2587MHz/21cm/雙風扇/註四年*任搭優惠中
-20490	96	搭板專案 任搭折500	｛技嘉 RTX5060Ti EAGLE OC 8G｝2617MHz/22cm/雙風扇/註冊五年保*任搭優惠中
+19490	95	熱賣 搭板專案	｛技嘉 RTX5060Ti WINDFORCE MAX OC 8G｝2587MHz/21cm/雙風扇/註四年*任搭優惠中
+19990	96	搭板專案	｛技嘉 RTX5060Ti EAGLE OC 8G｝2617MHz/22cm/雙風扇/註冊五年保*任搭優惠中
 20490	97	任搭折190	｛技嘉 RTX5060Ti EAGLE MAX OC 8G｝2617MHz/28cm/三風扇/註冊五年保
 20490	98	任搭折190	｛技嘉 RTX5060Ti EAGLE OC ICE 8G｝2617MHz/22cm/雙風扇/註冊五年保/白
-21990	99	搭板專案 任搭折500	｛技嘉 RTX5060Ti GAMING OC 8G｝2647MHz/28cm/三風扇/註冊五年保*任搭優惠中
+20990	99	搭板專案	｛技嘉 RTX5060Ti GAMING OC 8G｝2647MHz/28cm/三風扇/註冊五年保*任搭優惠中
 22490	100	任搭折190	｛技嘉 RTX5060Ti AERO OC 8G｝2647MHz/28cm/三風扇/註冊五年保/白
 19900	101	熱賣 任搭折200	｛微星 RTX5060Ti 8G CYCLONE OC｝2617MHz/16cm/免註冊五年保 [獨家-雪螳螂]
 19900	102	熱賣 搭板專案 任搭折500	｛微星 RTX5060Ti 8G VENTUS 2X PLUS｝2587MHz/23cm/雙風扇/註四年 *任搭優惠中
@@ -167,8 +167,8 @@
 61990	160	限搭機	限搭機｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保
 63990	161	限搭機 任搭折190	限搭機｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保
 67990	162	限搭機 任搭折390	限搭機｛技嘉 AORUS RTX5080 INFINITY 16G｝2805MHz/33cm/渦流雙風扇/註五年
-61990	163	任搭折190	｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年
-63990	164	熱賣 任搭折190	｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm/三風扇/註冊五年保
+61990	163	限購 任搭折190	｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年*限購一張
+63990	164	熱賣 限購 任搭折190	｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm/三風扇/註冊五年保*限購一張
 64888	165	限搭機 任搭折1000	限搭機｛INNO3D RTX5080 iChill X3 V2｝2715MHz/34cm/ARGB三風扇/註冊五年
 
 ## NVIDIA RTX5090-32GB(GDDR7)
