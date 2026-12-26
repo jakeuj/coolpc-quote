@@ -1,6 +1,6 @@
 {
  "source": "evaluate.php",
- "quote_date": "2026/12/26 14:37",
+ "quote_date": "2026/12/26 19:27",
  "categories": [
   {
    "id": 1,
@@ -4069,15 +4069,6 @@
      "items": [
       {
        "id": 426,
-       "name": "微星 Crosshair A16 HX R9-8940HX/RTX5060/16G/1T/16吋 黑｛E8WFK-015TW｝",
-       "price": 53900,
-       "list_price": null,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
-       "id": 427,
        "name": "微星 Crosshair A16 HX R9-8940HX/RTX5070/16G/1T/16吋｛E8WGK-017TW｝",
        "price": 72900,
        "list_price": null,
@@ -4086,35 +4077,35 @@
        ]
       },
       {
-       "id": 428,
+       "id": 427,
        "name": "微星 Crosshair A16 HX MLG R9-8940HX/RTX5070/16G/1T/16吋 魔龍姬｛E8WGK-092TWY｝",
        "price": 79900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 429,
+       "id": 428,
        "name": "微星 Crosshair 16 HX i7-14650HX/RTX5060/16G/1T/16吋 黑｛E14WFK-013TW｝",
        "price": 69900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 430,
+       "id": 429,
        "name": "微星 Crosshair 16 HX i9-14900HX/RTX5060/16G/1T/16吋 黑｛E14WFK-014TW｝",
        "price": 64900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 431,
+       "id": 430,
        "name": "微星 Crosshair 16 HX i7-14650HX/RTX5070/16G/1T/16吋 黑｛E14WGK-002TW｝",
        "price": 67900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 432,
+       "id": 431,
        "name": "微星 Crosshair 16 MAX HX Ultra 9-290HX+/RTX5060/16G/512G/16吋 黑｛E2WFK-024TW｝",
        "price": 62900,
        "list_price": null,
@@ -4123,21 +4114,21 @@
        ]
       },
       {
-       "id": 433,
+       "id": 432,
        "name": "微星 Crosshair 16 MAX HX Ultra 9-290HX+/RTX5070/16G/1T/16吋 黑｛E2WGXK-016TW｝",
        "price": 84900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 434,
+       "id": 433,
        "name": "微星 Stealth 16 AI+ Ultra 9-386H/RTX5060/16G/1T/16吋 黑｛B3WF-005TW｝",
        "price": 89900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 435,
+       "id": 434,
        "name": "微星 Stealth 16 AI+ Ultra 9-386H/RTX5080/32G/1T/16吋 黑｛B3WI-006TW｝",
        "price": 129900,
        "list_price": null,
@@ -4146,7 +4137,7 @@
        ]
       },
       {
-       "id": 436,
+       "id": 435,
        "name": "微星 Raider 16 Ultra 9-275HX/RTX5080/16G/1T/16吋 黑｛B2WI-025TW｝▼下殺到 1/3 23:59",
        "price": 109999,
        "list_price": 119000,
@@ -4156,7 +4147,7 @@
        ]
       },
       {
-       "id": 437,
+       "id": 436,
        "name": "微星 Raider 16 MAX Ultra 9-290HX+/RTX5080/32G/2T/16吋 黑｛B2WI-028TW｝",
        "price": 144900,
        "list_price": null,
@@ -4170,21 +4161,21 @@
      "label": "17 吋 微星 - 巔峰效能系列 Katana / Cyborg / Crosshair",
      "items": [
       {
-       "id": 439,
+       "id": 438,
        "name": "微星 Cyborg 17 i7-13620H/RTX5050/16G/512G/17.3吋 黑｛B13WEKG-412TW｝",
        "price": 43900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 440,
+       "id": 439,
        "name": "微星 Cyborg 17 Core 7-240H/RTX5050/16G/512G/17.3吋 黑｛B2RWEKG-425TW｝",
        "price": 41900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 441,
+       "id": 440,
        "name": "微星 Crosshair 17 HX AI Ultra 7-255HX/RTX5060/16G/1T/17.3吋 黑｛D2XWFKG-010TW｝",
        "price": 64900,
        "list_price": null,
@@ -4196,21 +4187,21 @@
      "label": "18 吋 微星 - 極致炫彩系列 Vector/Crosshair/Stealth/Raider/Titan 電競霸主",
      "items": [
       {
-       "id": 443,
+       "id": 442,
        "name": "微星 Crosshair 18 HX AI Ultra 9-275HX/RTX5060/16G/1T/18吋 黑｛A2XWFKG-058TW｝",
        "price": 74900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 444,
+       "id": 443,
        "name": "微星 Crosshair 18 HX AI Ultra 9-275HX/RTX5070/32G/1T/18吋 黑｛A2XWGXKG-085TW｝",
        "price": 89900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 445,
+       "id": 444,
        "name": "微星 Titan 18 HX Ultra 9-290HX+/RTX5090/64G/2T/18吋 黑｛A2WJ-1041TW｝",
        "price": 199900,
        "list_price": null,
@@ -4228,7 +4219,7 @@
      "label": "16 吋 LG Gram Pro 最新的處理器，領航著速度的先驅",
      "items": [
       {
-       "id": 448,
+       "id": 447,
        "name": "LG Gram Pro Ultra 7-355/32G/1T/16吋 純淨白｛16Z90U-G.AU87C2｝",
        "price": 99600,
        "list_price": 100278,
@@ -4238,7 +4229,7 @@
        ]
       },
       {
-       "id": 449,
+       "id": 448,
        "name": "LG Gram Pro Ultra X7-358H/32G/1T/16吋 極光白｛16Z90U-K.AUB7C2｝",
        "price": 99200,
        "list_price": 110389,
@@ -4248,7 +4239,7 @@
        ]
       },
       {
-       "id": 450,
+       "id": 449,
        "name": "LG Gram Pro Ultra X7-358H/32G/1T/16吋 星曜黑｛16Z90U-K.AUB8C2｝",
        "price": 109678,
        "list_price": null,
@@ -4260,7 +4251,7 @@
      "label": "17 吋 LG Gram 高科技奈米碳鎂通過美國軍規測試",
      "items": [
       {
-       "id": 452,
+       "id": 451,
        "name": "LG Gram Pro Ultra 7-355/32G/1T/17吋 曜石黑｛17Z90U-G.AU88C2｝",
        "price": 99997,
        "list_price": 106500,
@@ -4279,7 +4270,7 @@
      "label": "14 吋 HP OmniBook 3",
      "items": [
       {
-       "id": 456,
+       "id": 455,
        "name": "HP OmniBook 3 U5-325/16G/512G/14吋 冰川銀｛14-hs0018TU｝",
        "price": 37900,
        "list_price": 39900,
@@ -4294,14 +4285,14 @@
      "label": "16 吋 HP OmniBook 3",
      "items": [
       {
-       "id": 459,
+       "id": 458,
        "name": "HP OmniBook 3 Core 5-120U/16G/512G/16吋 冰川銀｛16-bu0029TU｝",
        "price": 34900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 460,
+       "id": 459,
        "name": "HP OmniBook 3 Core 5-325/16G/512G/16吋/ 冰川銀｛16-bs0017TU｝",
        "price": 39900,
        "list_price": null,
@@ -4313,7 +4304,7 @@
      "label": "17 吋 HP OmniBook 3",
      "items": [
       {
-       "id": 463,
+       "id": 462,
        "name": "HP OmniBook 3 AI C5-315/16G/512G/17吋 冰川銀｛17-dg0005TU｝",
        "price": 31900,
        "list_price": 36900,
@@ -4328,7 +4319,7 @@
      "label": "14 吋 HP OmniBook 5 / OmniBook 5 Flip 翻轉觸控筆電",
      "items": [
       {
-       "id": 466,
+       "id": 465,
        "name": "HP OmniBook 5 Flip C5-120U/16G/512G/14吋/翻轉觸控 閨蜜粉｛14-fp0043TU｝",
        "price": 29999,
        "list_price": 32900,
@@ -4339,7 +4330,7 @@
        ]
       },
       {
-       "id": 467,
+       "id": 466,
        "name": "HP OmniBook 5 Flip C5-120U/16G/512G/14吋/翻轉觸控 冰川銀｛14-fp0044TU｝",
        "price": 29999,
        "list_price": 32900,
@@ -4350,7 +4341,7 @@
        ]
       },
       {
-       "id": 468,
+       "id": 467,
        "name": "HP OmniBook 5 Flip U5-322/16G/512G/14吋/翻轉觸控 閨蜜粉｛14-km0047TU｝",
        "price": 39999,
        "list_price": null,
@@ -4364,7 +4355,7 @@
      "label": "14 吋 HP OmniBook X FlipNGAI 翻轉觸控系列",
      "items": [
       {
-       "id": 471,
+       "id": 470,
        "name": "HP OmniBook X FlipNGAI U5-325/16G/1T/14吋/翻轉觸控 職人灰｛14-kb0077TU｝",
        "price": 49900,
        "list_price": 54900,
@@ -4379,7 +4370,7 @@
      "label": "14 吋 HP OmniBook UltraNGAI 觸控系列",
      "items": [
       {
-       "id": 474,
+       "id": 473,
        "name": "HP OmniBook Ultra AI U7-356H/32G/1T/14吋/觸控螢幕 流星金｛14-kd0024TU｝",
        "price": 69900,
        "list_price": 74900,
@@ -4394,7 +4385,7 @@
      "label": "16 吋 HP OmniBook UltraNGAI 觸控系列",
      "items": [
       {
-       "id": 476,
+       "id": 475,
        "name": "HP OmniBook UltraNGAI NVIDIA N1X/64G/1T/16吋/觸控螢幕 鈦墨灰｛16-bk0052NU｝",
        "price": 149900,
        "list_price": null,
@@ -4406,7 +4397,7 @@
      "label": "15吋 HP HyperX OMEN 潮競系列 /Victus 光影系列",
      "items": [
       {
-       "id": 478,
+       "id": 477,
        "name": "HP Victus Gaming i5-14450HX/RTX3050/16G/512G/15.6吋 黑｛15-fa2312TX｝",
        "price": 34999,
        "list_price": 37999,
@@ -4416,7 +4407,7 @@
        ]
       },
       {
-       "id": 479,
+       "id": 478,
        "name": "HP HyperX OMEN i7-14650HX/RTX5060/16G/1T/15.3吋 究極黑｛15-ga0008TX｝",
        "price": 61111,
        "list_price": 61888,
@@ -4426,7 +4417,7 @@
        ]
       },
       {
-       "id": 480,
+       "id": 479,
        "name": "HP HyperX OMEN i7-14650HX/RTX5060/16G/1T/15.3吋 究極黑｛15-ga0006TX｝",
        "price": 67900,
        "list_price": 72900,
@@ -4436,7 +4427,7 @@
        ]
       },
       {
-       "id": 482,
+       "id": 481,
        "name": "HP HyperX OMEN U9-386H/RTX5070/16G/1T/15.3吋 究極黑｛15-ga0166TX｝",
        "price": 79900,
        "list_price": null,
@@ -4448,14 +4439,14 @@
      "label": "16吋 HP HyperX OMEN 潮競系列",
      "items": [
       {
-       "id": 485,
+       "id": 484,
        "name": "HP HyperX OMEN Ryzen AI 7 450/RTX5070/16G/1T/16吋 究極黑｛16-ap1051AX｝",
        "price": 79900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 487,
+       "id": 486,
        "name": "HP HyperX OMEN i9-14900HX/RTX5070/16G/1T/16吋 究極黑｛16-am2090TX｝",
        "price": 79900,
        "list_price": 83900,
@@ -4465,7 +4456,7 @@
        ]
       },
       {
-       "id": 489,
+       "id": 488,
        "name": "HP HyperX OMEN MAX U9-290HX+/RTX5090/64G/1T/16吋 究極黑｛16-ah1040TX｝",
        "price": 189000,
        "list_price": null,
@@ -4481,14 +4472,14 @@
      "label": "14 吋 HP惠普 ZBook Firefly 14 系列〈創意行動達人〉",
      "items": [
       {
-       "id": 494,
+       "id": 493,
        "name": "HP ZBook Firefly G11A /R7-PRO 8840HS/8G/512G/14吋 灰｛A8NM6PT｝",
        "price": 35900,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 495,
+       "id": 494,
        "name": "【升級延保加價購】HP ZBook Firefly G11A 升級3年保",
        "price": 36899,
        "list_price": null,
@@ -4500,7 +4491,7 @@
      "label": "16 吋 HP惠普 ZBook 8 G1i/G1a 14 系列",
      "items": [
       {
-       "id": 498,
+       "id": 497,
        "name": "HP ZBook 8 G1i 16 特仕版 /Ultra 7-255U/16G+16G/512G/16吋 灰｛BR7K6PT｝~限量再送延保",
        "price": 57900,
        "list_price": null,
@@ -4512,7 +4503,7 @@
      "label": "筆電周邊",
      "items": [
       {
-       "id": 501,
+       "id": 500,
        "name": "3C Pig 第二顆硬碟托架轉接盒+ USB 筆電光碟機(12.7mm)外接盒",
        "price": 320,
        "list_price": 390,
@@ -4527,35 +4518,35 @@
      "label": "快速充電器",
      "items": [
       {
-       "id": 503,
+       "id": 502,
        "name": "｛ASUS ROG AC140-01｝140W GaN四孔充電器 1A3C + C to C 充電線",
        "price": 3390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 504,
+       "id": 503,
        "name": "Acer 原廠 140W 氮化鎵USB電源充電器/白色 (COT-966)",
        "price": 2190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 505,
+       "id": 504,
        "name": "台達 45W 筆電變壓器(ADP-45VD BB) / 基本5種筆電接頭 / 一年換新(保固)",
        "price": 299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 506,
+       "id": 505,
        "name": "｛台達 Innergie C6 Duo 63W 萬用充電器｝USB-C*2 / 摺疊版 / PD3.0 / QC3.0 / QC4.0",
        "price": 990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 509,
+       "id": 508,
        "name": "｛Gigastone PD-7451B｝45W GaN三孔充電器 USB(1A2C) / PD3.0 / QC4+ (黑)",
        "price": 449,
        "list_price": 549,
@@ -4565,14 +4556,14 @@
        ]
       },
       {
-       "id": 511,
+       "id": 510,
        "name": "｛Gigastone PD-7657B｝65W GaN三孔充電器 USB(1A2C) / PD3.0 / QC4+ (黑)",
        "price": 699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 512,
+       "id": 511,
        "name": "｛Gigastone PD-7650W｝65W GaN三孔充電器 USB(1A2C) / PD3.0 / QC3.0 (白)",
        "price": 799,
        "list_price": 899,
@@ -4582,7 +4573,7 @@
        ]
       },
       {
-       "id": 513,
+       "id": 512,
        "name": "｛Gigastone PD-7100B+CC-7800B｝100W GaN四孔充電器 1A3C / 含C-C 100W快充線",
        "price": 899,
        "list_price": 999,
@@ -4592,7 +4583,7 @@
        ]
       },
       {
-       "id": 514,
+       "id": 513,
        "name": "｛Gigastone PD-130B+CC-100B｝130W GaN四孔充電器 1A3C / 含C-C 100W快充線",
        "price": 1212,
        "list_price": 1699,
@@ -4602,7 +4593,7 @@
        ]
       },
       {
-       "id": 515,
+       "id": 514,
        "name": "｛Gigastone PD-140B+CC-8801B｝140W GaN四孔充電器 1A3C / 含C-C 240W快充線",
        "price": 1499,
        "list_price": 2499,
@@ -4612,7 +4603,7 @@
        ]
       },
       {
-       "id": 516,
+       "id": 515,
        "name": "｛Gigastone WP-9330G｝23W 三合一摺疊式磁吸無線充電座",
        "price": 1012,
        "list_price": 1299,
@@ -4622,14 +4613,14 @@
        ]
       },
       {
-       "id": 517,
+       "id": 516,
        "name": "【雙入優惠】｛Gigastone WP-9330G｝23W 三合一摺疊式磁吸無線充電座",
        "price": 1699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 518,
+       "id": 517,
        "name": "｛Gigastone WP-9340W｝20W 三合一摺疊式磁吸無線充電座",
        "price": 699,
        "list_price": 999,
@@ -4639,7 +4630,7 @@
        ]
       },
       {
-       "id": 519,
+       "id": 518,
        "name": "｛3C Pig GaN-65｝65W GaN三孔充電器 USB(1A2C) / 數位顯示 (黑)▼下殺到 12/31 20:00",
        "price": 399,
        "list_price": 599,
@@ -4654,7 +4645,7 @@
      "label": "行動電源",
      "items": [
       {
-       "id": 523,
+       "id": 522,
        "name": "｛Gigastone MP-5000ACB｝黑 / 最大15W / USB(2C) / 手錶【5000mAh】",
        "price": 499,
        "list_price": 599,
@@ -4664,7 +4655,7 @@
        ]
       },
       {
-       "id": 524,
+       "id": 523,
        "name": "｛Gigastone MP-5000ACM｝奶茶 / 最大15W / USB(2C) / 手錶【5000mAh】",
        "price": 499,
        "list_price": 599,
@@ -4674,21 +4665,21 @@
        ]
       },
       {
-       "id": 525,
+       "id": 524,
        "name": "【兩件優惠】｛Gigastone MP-5000ACM｝【顏色任選】",
        "price": 399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 526,
+       "id": 525,
        "name": "｛Gigastone PB-7113B｝黑 / 最大20W / USB(2A1C) / 三孔【10000mAh】",
        "price": 399,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 527,
+       "id": 526,
        "name": "｛Gigastone QP-10200B｝最大20W / USB(1A1C) / 無線 / 兩用【10000mAh】",
        "price": 599,
        "list_price": 659,
@@ -4698,7 +4689,7 @@
        ]
       },
       {
-       "id": 528,
+       "id": 527,
        "name": "｛Gigastone PD-7656W｝白 /【5000mAh】行動電源 + 65W 快充頭 + 60W磁吸快充線",
        "price": 799,
        "list_price": 1299,
@@ -7049,29 +7040,20 @@
       },
       {
        "id": 133,
-       "name": "｛華擎 B860M Steel Legend WiFi｝M-ATX/2.5G+無線/註五年/12+1+1+1相",
-       "price": 5490,
-       "list_price": null,
-       "flags": [
-        "任搭折90"
-       ]
-      },
-      {
-       "id": 134,
        "name": "｛華擎 B860 Rock WiFi 7｝/ATX/2.5G+Wi-Fi7/註五年/8+1+1+1+1相",
        "price": 4390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 135,
+       "id": 134,
        "name": "｛華擎 B860 Challenger WiFi｝/ATX/2.5G+Wi-Fi7/註五年/10+1+1+1+1相",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 136,
+       "id": 135,
        "name": "｛華擎 B860 Steel Legend WiFi｝/ATX/2.5G+無線/註五年/14+1+1+1相",
        "price": 8290,
        "list_price": null,
@@ -7085,21 +7067,21 @@
      "label": "Intel Z890 / 1851腳位(DDR5)",
      "items": [
       {
-       "id": 139,
+       "id": 138,
        "name": "｛華碩 Z890 MAX GAMING WIFI7｝/ATX/2.5G+Wi-Fi7/12+1+2+1相",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 140,
+       "id": 139,
        "name": "｛華碩 PRIME Z890-P WIFI-CSM｝/ATX/2.5G+Wi-Fi7/註四年/14+1+2相",
        "price": 7490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 141,
+       "id": 140,
        "name": "｛華碩 Z890 AYW GAMING WIFI W｝/ATX/2.5G+無線/註五年/白色/12+1+2相.獨家",
        "price": 8700,
        "list_price": 8990,
@@ -7110,14 +7092,14 @@
        ]
       },
       {
-       "id": 142,
+       "id": 141,
        "name": "｛華碩 TUF GAMING Z890-PRO WIFI｝/ATX/2.5G+Wi-Fi7/註五年/銀白版/16+1+2相",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 143,
+       "id": 142,
        "name": "｛華碩 ROG STRIX Z890-A GAMING WIFI｝/ATX/2.5G+Wi-Fi7/銀白版/16+1+2相",
        "price": 12990,
        "list_price": null,
@@ -7126,7 +7108,7 @@
        ]
       },
       {
-       "id": 144,
+       "id": 143,
        "name": "｛華碩 ROG STRIX Z890-F GAMING WIFI｝/ATX/2.5G+Wi-Fi7/16+1+2相",
        "price": 14990,
        "list_price": null,
@@ -7135,7 +7117,7 @@
        ]
       },
       {
-       "id": 145,
+       "id": 144,
        "name": "｛華碩 ProArt Z890-CREATOR WIFI｝/ATX/Marvell10G+2.5G+Wi-Fi7/16+1+2相",
        "price": 15990,
        "list_price": null,
@@ -7144,7 +7126,7 @@
        ]
       },
       {
-       "id": 146,
+       "id": 145,
        "name": "｛華碩 ROG MAXIMUS Z890 HERO｝/ATX/5G+2.5G+Wi-Fi7/22+1+2+2相",
        "price": 19700,
        "list_price": 20990,
@@ -7155,35 +7137,35 @@
        ]
       },
       {
-       "id": 147,
+       "id": 146,
        "name": "｛技嘉 Z890I AORUS ULTRA｝Mini-ITX/2.5G+Wi-Fi7+註五年/8+1+2相 *優惠至12/31",
        "price": 10990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 148,
+       "id": 147,
        "name": "｛技嘉 Z890M GAMING X｝M-ATX/2.5G/註五年/8+1+2相 *優惠至 12/31",
        "price": 5990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 149,
+       "id": 148,
        "name": "｛技嘉 Z890M FORCE DUO X WIFI7｝M-ATX/5G+Wi-Fi7/註五年/12+1+2相 *優惠至12/31",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 150,
+       "id": 149,
        "name": "[合購優惠] 技嘉 Z890M FORCE DUO X WIFI7+Ultra 5 250K Plus[18核]4.2G(↑5.3G) *優惠到12/26",
        "price": 12990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 151,
+       "id": 150,
        "name": "｛技嘉 Z890 EAGLE WIFI7 PLUS｝/ATX/2.5G+Wi-Fi7/註四年/14+1+2相*優惠至12/31",
        "price": 7290,
        "list_price": null,
@@ -7192,21 +7174,21 @@
        ]
       },
       {
-       "id": 152,
+       "id": 151,
        "name": "｛技嘉 Z890 GAMING X WIFI7｝/ATX/2.5G+Wi-Fi7/註五年/16+1+2相 *優惠至12/31",
        "price": 8290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 153,
+       "id": 152,
        "name": "｛技嘉 Z890 AORUS ELITE WIFI7 PLUS｝/ATX/5G+2.5G+Wi-Fi7/註五年/16+1+2相 *優惠至12/31",
        "price": 8990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 154,
+       "id": 153,
        "name": "｛技嘉 Z890 AORUS ELITE WIFI7 ICE｝冰魄白/ATX/2.5G+Wi-Fi7/16+1+2相-獨家 *優惠至12/31",
        "price": 8990,
        "list_price": null,
@@ -7215,35 +7197,35 @@
        ]
       },
       {
-       "id": 155,
+       "id": 154,
        "name": "｛技嘉 Z890 AORUS ELITE DUO X｝/ATX/5G+Wi-Fi7/註五年/2DIMM/16+1+2相 *優惠至12/31",
        "price": 10490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 156,
+       "id": 155,
        "name": "｛技嘉 Z890 AORUS PRO ICE｝冰魄白/ATX/5G+Wi-Fi7/註五年/16+1+2相 *優惠至12/31",
        "price": 11990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 157,
+       "id": 156,
        "name": "｛技嘉 Z890 AORUS MASTER｝/ATX/10G+Wi-Fi7/註五年/18+1+2相 *優惠至12/31",
        "price": 16990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 158,
+       "id": 157,
        "name": "｛技嘉 Z890 AORUS XTREME AI TOP(E-ATX/2*10G+Wi-Fi7/22+1+2相 *優惠至12/31",
        "price": 33990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 159,
+       "id": 158,
        "name": "｛微星 MPG Z890I EDGE TI WIFI｝Mini-ITX/Killer 5G+Wi-Fi7/註五年/10+1+1+1相",
        "price": 11590,
        "list_price": null,
@@ -7252,7 +7234,7 @@
        ]
       },
       {
-       "id": 160,
+       "id": 159,
        "name": "｛微星 PRO Z890-S WIFI6E｝/ATX/2.5G+無線/註四年/12+1+1+1相",
        "price": 7390,
        "list_price": null,
@@ -7261,7 +7243,7 @@
        ]
       },
       {
-       "id": 161,
+       "id": 160,
        "name": "｛微星 PRO Z890-S WIFI｝/ATX/2.5G+Wi-Fi7/註四年/12+1+1+1相",
        "price": 7490,
        "list_price": null,
@@ -7270,7 +7252,7 @@
        ]
       },
       {
-       "id": 162,
+       "id": 161,
        "name": "｛微星 PRO Z890-S WIFI WHITE｝/ATX/2.5G+Wi-Fi7/雪白版/12+1+1+1相",
        "price": 7490,
        "list_price": null,
@@ -7280,7 +7262,7 @@
        ]
       },
       {
-       "id": 163,
+       "id": 162,
        "name": "｛微星 PRO Z890-S WIFI PZ｝背插/ATX/2.5G+Wi-Fi7/銀/12+1+1+1相",
        "price": 7990,
        "list_price": null,
@@ -7289,7 +7271,7 @@
        ]
       },
       {
-       "id": 164,
+       "id": 163,
        "name": "｛微星 PRO Z890-P WIFI｝/ATX/5G+Wi-Fi7/註四年/14+1+1+1相",
        "price": 8490,
        "list_price": null,
@@ -7298,7 +7280,7 @@
        ]
       },
       {
-       "id": 165,
+       "id": 164,
        "name": "｛微星 PRO Z890-A WIFI｝/ATX/5G+Wi-Fi7/註四年/16+1+1+1相",
        "price": 8990,
        "list_price": null,
@@ -7307,7 +7289,7 @@
        ]
       },
       {
-       "id": 166,
+       "id": 165,
        "name": "｛微星 Z890 GAMING PLUS WIFI6E｝/ATX/Killer 5G+無線/註五年/14+1+1+1相",
        "price": 9990,
        "list_price": null,
@@ -7316,7 +7298,7 @@
        ]
       },
       {
-       "id": 167,
+       "id": 166,
        "name": "｛微星 Z890 GAMING PLUS WIFI｝/ATX/Killer 5G+Wi-Fi7/註五年/14+1+1+1相",
        "price": 9990,
        "list_price": null,
@@ -7325,7 +7307,7 @@
        ]
       },
       {
-       "id": 168,
+       "id": 167,
        "name": "｛微星 MAG Z890 TOMAHAWK WIFI｝/ATX/Killer 5G+Wi-Fi7/16+1+1+1相*獨家",
        "price": 9290,
        "list_price": 10990,
@@ -7336,7 +7318,7 @@
        ]
       },
       {
-       "id": 169,
+       "id": 168,
        "name": "｛微星 MPG Z890 EDGE TI WIFI｝/ATX/Killer 5G+Wi-Fi7/註五年/16+1+1+1相",
        "price": 13490,
        "list_price": null,
@@ -7345,7 +7327,7 @@
        ]
       },
       {
-       "id": 170,
+       "id": 169,
        "name": "｛微星 MPG Z890 CARBON WIFI｝/ATX/Killer5G+Intel2.5G+Wi-Fi7/註五年/20+1+1+1相",
        "price": 15990,
        "list_price": null,
@@ -7354,7 +7336,7 @@
        ]
       },
       {
-       "id": 171,
+       "id": 170,
        "name": "｛微星 MEG Z890 UNIFY-X｝/ATX/Killer5G+Wi-Fi7/註五年/20+2+1+1相",
        "price": 18990,
        "list_price": null,
@@ -7363,7 +7345,7 @@
        ]
       },
       {
-       "id": 172,
+       "id": 171,
        "name": "｛微星 MEG Z890 ACE｝/ATX/10G+Wi-Fi7/註五年/24+2+1+1相",
        "price": 19990,
        "list_price": null,
@@ -7372,7 +7354,7 @@
        ]
       },
       {
-       "id": 173,
+       "id": 172,
        "name": "｛微星 MEG Z890 GODLIKE｝E-ATX/10G+Killer 5G+Wi-Fi7/註五年/26+2+1相",
        "price": 35990,
        "list_price": null,
@@ -7381,7 +7363,7 @@
        ]
       },
       {
-       "id": 174,
+       "id": 173,
        "name": "｛華擎 Z890I Nova WiFi｝Mini-ITX/5G+Wi-Fi7/註五年/12+1+1+1+1相",
        "price": 11890,
        "list_price": null,
@@ -7390,7 +7372,7 @@
        ]
       },
       {
-       "id": 175,
+       "id": 174,
        "name": "｛華擎 Z890M Riptide WiFi｝M-ATX/Killer 2.5G+無線/註五年/16+1+1相",
        "price": 7990,
        "list_price": null,
@@ -7399,7 +7381,7 @@
        ]
       },
       {
-       "id": 176,
+       "id": 175,
        "name": "｛華擎 Z890 Nova WiFi｝/ATX/5G+Killer 2.5G+Wi-Fi7/註五年/20+1+2相 *尾盤",
        "price": 11990,
        "list_price": 12590,
@@ -7409,14 +7391,14 @@
        ]
       },
       {
-       "id": 177,
+       "id": 176,
        "name": "｛華擎 Z890 Taichi Lite｝/ATX/5G+Dragon 2.5G+Wi-Fi7/註五年/20+1+2相",
        "price": 13990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 178,
+       "id": 177,
        "name": "｛華擎 Z890 Taichi｝/ATX/5G+Dragon 2.5G+Wi-Fi7/註五年/20+1+2相",
        "price": 14990,
        "list_price": null,
@@ -7430,14 +7412,14 @@
      "label": "Intel H110 & H310 / 1151腳位(DDR4)",
      "items": [
       {
-       "id": 180,
+       "id": 179,
        "name": "｛華碩 H110M-K｝M-ATX/1A1D/U3/LAN 1G/全固/註四年/D-SUB+DVI輸出",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 181,
+       "id": 180,
        "name": "｛華碩 PRIME H310M-K｝M-ATX/1A1D/LAN 1G/註四年D-SUB+DVI輸出",
        "price": 2990,
        "list_price": null,
@@ -7449,7 +7431,7 @@
      "label": "Intel H510 / 1200 腳位(DDR4)支援10.11代",
      "items": [
       {
-       "id": 183,
+       "id": 182,
        "name": "｛華碩 PRIME H510M-K｝M-ATX/1A1H/Intel 1G/註四年/D-SUB+HDMI輸出",
        "price": 2990,
        "list_price": null,
@@ -7463,7 +7445,7 @@
      "label": "AMD A520 / AM4腳位(DDR4)",
      "items": [
       {
-       "id": 185,
+       "id": 184,
        "name": "｛華碩 PRIME A520M-K/CSM｝M-ATX/1A1H/LAN 1G/註四年/D-SUB+HDMI輸出/6相",
        "price": 2090,
        "list_price": null,
@@ -7473,28 +7455,28 @@
        ]
       },
       {
-       "id": 186,
+       "id": 185,
        "name": "｛技嘉 A520M K V2｝M-ATX/1A1H/LAN 1G/註四年/2DIMM/D-SUB+HDMI輸出/6+1相",
        "price": 2090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 187,
+       "id": 186,
        "name": "｛技嘉 A520M H ARGB｝M-ATX/LAN 1G/註四年/2DIMM/HDMI+Display輸出/6+1相",
        "price": 2090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 188,
+       "id": 187,
        "name": "｛微星 PRO A520M-S｝M-ATX/LAN 1G/註四年/2DIMM/6相",
        "price": 1990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 189,
+       "id": 188,
        "name": "｛微星 A520M-A PRO｝M-ATX/1D1H/LAN 1G/註四年/2DIMM/DVI+HDMI輸出/6相",
        "price": 2090,
        "list_price": null,
@@ -7503,14 +7485,14 @@
        ]
       },
       {
-       "id": 190,
+       "id": 189,
        "name": "｛華擎 A520M-ITX/ac｝Mini-ITX/1H1P/LAN 1G/ac+BT/註四年/HDMI+Display輸出/8相",
        "price": 3390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 191,
+       "id": 190,
        "name": "｛華擎 A520M-HVS｝M-ATX/1A1H/Realtek LAN/註四年/D-SUB+HDMI輸出/6相",
        "price": 1790,
        "list_price": null,
@@ -7522,14 +7504,14 @@
      "label": "AMD B550 / AM4腳位(DDR4)",
      "items": [
       {
-       "id": 193,
+       "id": 192,
        "name": "｛華碩 PRIME B550M-K ARGB-CSM｝M-ATX/LAN 1G/2DIMM/註四年/4+2相",
        "price": 2490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 194,
+       "id": 193,
        "name": "｛華碩 PRIME B550M-K WIFI｝M-ATX/LAN 1G+Wi-Fi 6/註四年/2DIMM/4+2相",
        "price": 2890,
        "list_price": null,
@@ -7538,14 +7520,14 @@
        ]
       },
       {
-       "id": 195,
+       "id": 194,
        "name": "[合購優惠] 華碩 PRIME B550M-K WIFI + AMD R5 5600X MPK【6核/12緒】12/31止",
        "price": 6590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 196,
+       "id": 195,
        "name": "｛華碩 TUF GAMING B550M-PLUS｝M-ATX/1H1P/2.5G/註五年/8+2相",
        "price": 3390,
        "list_price": null,
@@ -7554,7 +7536,7 @@
        ]
       },
       {
-       "id": 197,
+       "id": 196,
        "name": "｛華碩 TUF GAMING B550M-PLUS WIFI II｝M-ATX/R 2.5G+Wi-Fi 6/註五年/8+2相",
        "price": 3790,
        "list_price": null,
@@ -7563,7 +7545,7 @@
        ]
       },
       {
-       "id": 198,
+       "id": 197,
        "name": "｛技嘉 B550M H ARGB｝M-ATX/LAN 1G/註四年/2DIMM/4+2相",
        "price": 2490,
        "list_price": null,
@@ -7572,14 +7554,14 @@
        ]
       },
       {
-       "id": 199,
+       "id": 198,
        "name": "[合購優惠] 技嘉 B550M H ARGB + AMD R5 5600X MPK【6核/12緒】12/26止",
        "price": 6190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 200,
+       "id": 199,
        "name": "｛技嘉 B550M K｝M-ATX/1H1P/LAN 1G/註四年/4DIMM/4+2相",
        "price": 2690,
        "list_price": null,
@@ -7588,21 +7570,21 @@
        ]
       },
       {
-       "id": 201,
+       "id": 200,
        "name": "｛技嘉 B550M AORUS ELITE｝M-ATX/1D1H/LAN 1G/註五年/5+3相",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 202,
+       "id": 201,
        "name": "｛技嘉 B550M GAMING X WIFI6｝M-ATX/LAN 1G+無線/註五年/5+3相 *優惠至12/31",
        "price": 3300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 203,
+       "id": 202,
        "name": "｛微星 PRO B550M-B｝M-ATX/LAN 1G/註四年/2DIMM/4+2相",
        "price": 2690,
        "list_price": null,
@@ -7611,35 +7593,35 @@
        ]
       },
       {
-       "id": 204,
+       "id": 203,
        "name": "｛微星 PRO B550M-P｝M-ATX/LAN 1G/註四年/4DIMM/4+2+1相",
        "price": 2790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 205,
+       "id": 204,
        "name": "｛微星 PRO B550M-P WIFI6E｝M-ATX/LAN 1G+無線/註四年/4DIMM/4+2+1相",
        "price": 3090,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 206,
+       "id": 205,
        "name": "｛微星 B550M PRO-VDH WIFI｝M-ATX/Realtek LAN+ac/註四年/4+2+1相",
        "price": 3390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 207,
+       "id": 206,
        "name": "｛微星 B550M GAMING PLUS WIFI6E｝M-ATX/LAN 1G+無線/註五年/4+2+1相",
        "price": 3990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 208,
+       "id": 207,
        "name": "｛華擎 B550M-HDV｝M-ATX/1A1D1H/LAN 1G/註四年/6相",
        "price": 2890,
        "list_price": null,
@@ -7651,7 +7633,7 @@
      "label": "AMD A620 / AM5腳位(DDR5)",
      "items": [
       {
-       "id": 210,
+       "id": 209,
        "name": "｛華擎 A620AM-HVS｝M-ATX/LAN 1G/註四年/2DIMM/D-SUB+HDMI輸出/4+1+1相",
        "price": 2590,
        "list_price": null,
@@ -7663,7 +7645,7 @@
      "label": "AMD B650E & B650 / AM5腳位(DDR5)",
      "items": [
       {
-       "id": 212,
+       "id": 211,
        "name": "｛華碩 PRIME B650M-F-CSM｝M-ATX/LAN 1G/註四年/2DIMM/9相",
        "price": 2790,
        "list_price": null,
@@ -7672,7 +7654,7 @@
        ]
       },
       {
-       "id": 213,
+       "id": 212,
        "name": "｛華碩 PRIME B650M-R-CSM｝M-ATX/Realtek 2.5G/註四年/2DIMM/8+1相",
        "price": 2890,
        "list_price": 3090,
@@ -7682,21 +7664,21 @@
        ]
       },
       {
-       "id": 214,
+       "id": 213,
        "name": "｛華碩 B650M-AYW WIFI｝M-ATX/2.5G+無線/註五年/2DIMM/11相",
        "price": 3790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 215,
+       "id": 214,
        "name": "｛華碩 TUF GAMING B650M-E WIFI｝M-ATX/2.5G+無線/註五年/8+2+1相",
        "price": 4290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 216,
+       "id": 215,
        "name": "｛華碩 TUF GAMING B650M-PLUS｝M-ATX/2.5G/註五年/12+2+2相 獨家",
        "price": 4390,
        "list_price": null,
@@ -7705,42 +7687,42 @@
        ]
       },
       {
-       "id": 217,
+       "id": 216,
        "name": "｛華碩 TUF GAMING B650M-PLUS WIFI｝M-ATX/2.5G+無線/註五年/12+2+2相",
        "price": 4690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 218,
+       "id": 217,
        "name": "｛華碩 TUF GAMING B650-E WIFI｝/ATX/2.5G+無線/註五年/8+2+2相",
        "price": 4690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 219,
+       "id": 218,
        "name": "｛華碩 TUF GAMING B650-PLUS WIFI｝/ATX/2.5G+無線/12+2相",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 220,
+       "id": 219,
        "name": "｛華碩 ROG STRIX B650-A GAMING WIFI｝/ATX/Intel2.5G+無線/12+2+1相",
        "price": 5490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 221,
+       "id": 220,
        "name": "｛技嘉 B650M H｝M-ATX/LAN 1G/註四年/2DIMM/5+2+2相",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 222,
+       "id": 221,
        "name": "｛技嘉 B650EM FORCE WIFI6E｝M-ATX/2.5G+無線/註五年/8+2+2相 *優惠至12/31",
        "price": 4190,
        "list_price": null,
@@ -7749,7 +7731,7 @@
        ]
       },
       {
-       "id": 223,
+       "id": 222,
        "name": "｛技嘉 B650E EAGLE WIFI6E｝/ATX/2.5G+無線/註四年/8+2+2相",
        "price": 4990,
        "list_price": null,
@@ -7758,7 +7740,7 @@
        ]
       },
       {
-       "id": 224,
+       "id": 223,
        "name": "｛微星 PRO B650M-B｝M-ATX/2.5G/註四年/2DIMM/6+2+1相",
        "price": 2590,
        "list_price": 2690,
@@ -7768,56 +7750,56 @@
        ]
       },
       {
-       "id": 225,
+       "id": 224,
        "name": "｛微星 B650M BOMBER WIFI｝M-ATX/R2.5G+無線/註五年/2DIMM/6+2+1相",
        "price": 3690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 226,
+       "id": 225,
        "name": "｛微星 B650M GAMING WIFI｝M-ATX/R2.5G+無線/註五年/2DIMM/6+2+1相",
        "price": 3790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 227,
+       "id": 226,
        "name": "｛微星 B650M GAMING PLUS WIFI｝M-ATX/2.5G+無線/註五年/10+2+1相",
        "price": 4390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 228,
+       "id": 227,
        "name": "｛微星 PRO B650-S WIFI｝/ATX/LAN2.5G+AMD 無線/註五年)12+2+1相",
        "price": 4290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 229,
+       "id": 228,
        "name": "｛華擎 B650M-H/M.2+｝M-ATX/LAN 1G/註四年/2DIMM/6+1+1相",
        "price": 2790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 230,
+       "id": 229,
        "name": "｛華擎 B650M Pro RS｝M-ATX/2.5G/註四年保/8+2+1相",
        "price": 3390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 231,
+       "id": 230,
        "name": "｛華擎 B650M PG Lightning WiFi｝M-ATX/2.5G+無線/註四年/6+2+1相",
        "price": 3690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 232,
+       "id": 231,
        "name": "｛華擎 B650M Pro X3D WIFI｝M-ATX/2.5G+無線/註五年/8+2+1相",
        "price": 4290,
        "list_price": null,
@@ -7829,35 +7811,35 @@
      "label": "AMD B840 / AM5腳位(DDR5)",
      "items": [
       {
-       "id": 234,
+       "id": 233,
        "name": "｛華碩 PRIME B840M-A-CSM｝M-ATX/2.5G/註四年保/8+2+1相",
        "price": 2990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 235,
+       "id": 234,
        "name": "｛技嘉 B840M H｝M-ATX/LAN 1G/註四年/2DIMM/5+2+2相 *優惠至12/31",
        "price": 2690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 236,
+       "id": 235,
        "name": "｛微星 PRO B840-P WIFI｝/ATX/2.5G+Wi-Fi7/註四年/7+2+1相",
        "price": 4590,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 237,
+       "id": 236,
        "name": "｛微星 B840 GAMING PLUS WIFI｝/ATX/2.5G+Wi-Fi7/註五年/7+2+1相",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 238,
+       "id": 237,
        "name": "｛華擎 B840M-HVS｝M-ATX/LAN 1G/註四年保/2DIMM/4+1+1相",
        "price": 2690,
        "list_price": null,
@@ -7871,14 +7853,14 @@
      "label": "AMD B850 / AM5腳位(DDR5)",
      "items": [
       {
-       "id": 240,
+       "id": 239,
        "name": "｛華碩 ROG STRIX B850-I GAMING WIFI7 W｝ITX/2.5G+Wi-Fi7/註五年/白/10+2+1相",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 241,
+       "id": 240,
        "name": "｛華碩 PRIME B850M-K-CSM｝M-ATX/2.5G/註四年保/2DIMM/8+2+1相",
        "price": 3890,
        "list_price": null,
@@ -7887,7 +7869,7 @@
        ]
       },
       {
-       "id": 242,
+       "id": 241,
        "name": "｛華碩 B850M AYW GAMING WIFI｝M-ATX/2.5G+無線/註五年/8+2+1相",
        "price": 4590,
        "list_price": 4990,
@@ -7897,7 +7879,7 @@
        ]
       },
       {
-       "id": 243,
+       "id": 242,
        "name": "｛華碩 TUF GAMING B850M-PLUS II｝M-ATX/2.5G/註五年/14+2+1相",
        "price": 5790,
        "list_price": 6290,
@@ -7907,7 +7889,7 @@
        ]
       },
       {
-       "id": 244,
+       "id": 243,
        "name": "｛華碩 TUF GAMING B850M-PLUS WIFI7｝M-ATX/2.5G+Wi-Fi7/註五年/14+2+1相",
        "price": 6600,
        "list_price": 6990,
@@ -7917,7 +7899,7 @@
        ]
       },
       {
-       "id": 245,
+       "id": 244,
        "name": "｛華碩 TUF GAMING B850M-PLUS WIFI7 W｝M-ATX/2.5G+Wi-Fi7/14+2+1相/白",
        "price": 6390,
        "list_price": 7090,
@@ -7927,14 +7909,14 @@
        ]
       },
       {
-       "id": 246,
+       "id": 245,
        "name": "｛華碩 B850 MAX GAMING WIFI W｝/ATX/2.5G+無線/註五年/銀白.獨家/8+2+1相",
        "price": 5490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 247,
+       "id": 246,
        "name": "｛華碩 TUF GAMING B850-PLUS WIFI｝/ATX/2.5G+Wi-Fi7/註五年/14+2+1相",
        "price": 7090,
        "list_price": 7490,
@@ -7944,7 +7926,7 @@
        ]
       },
       {
-       "id": 248,
+       "id": 247,
        "name": "｛華碩 TUF GAMING B850-BTF WIFI W｝背插/ATX/2.5G+Wi-Fi7/註五年/14+2+1相/白",
        "price": 8290,
        "list_price": null,
@@ -7953,21 +7935,21 @@
        ]
       },
       {
-       "id": 249,
+       "id": 248,
        "name": "｛華碩 TUF GAMING B850-PRO WIFI7 W NEO｝/ATX/2.5G+Wi-Fi7/白/14+2+1相",
        "price": 8290,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 250,
+       "id": 249,
        "name": "｛華碩 ProArt B850-CREATOR WIFI NEO｝/ATX/雙5G+Wi-Fi7/註五年/14+2+1相",
        "price": 9490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 251,
+       "id": 250,
        "name": "｛華碩 ROG STRIX B850-G GAMING WIFI｝白 M-ATX/2.5G+Wi-Fi7/14+2+1相",
        "price": 7490,
        "list_price": 7990,
@@ -7977,21 +7959,21 @@
        ]
       },
       {
-       "id": 252,
+       "id": 251,
        "name": "｛華碩 ROG STRIX B850-A GAMING WIFI7 S NEO｝吹雪/ATX/5G+Wi-Fi7/14+2+2相",
        "price": 8490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 253,
+       "id": 252,
        "name": "｛華碩 ROG STRIX B850-F GAMING WIFI7 NEO｝/ATX/5G+Wi-Fi7/註五年/16+2+2相",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 254,
+       "id": 253,
        "name": "｛技嘉 B850M FORCE WIFI6E V2｝M-ATX/2.5G+無線/註五年/8+2+2相 *優惠至12/31",
        "price": 4690,
        "list_price": null,
@@ -8000,28 +7982,28 @@
        ]
       },
       {
-       "id": 255,
+       "id": 254,
        "name": "｛技嘉 B850M GAMING X WIFI6E｝M-ATX/2.5G+無線/註五年/10+2+2相 *優惠至12/31",
        "price": 6190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 256,
+       "id": 255,
        "name": "｛技嘉 B850M AORUS STEALTH ICE｝背插/M-ATX/5G+Wi-Fi7/註五年/8+2+2相/白 *優惠至12/31",
        "price": 5690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 257,
+       "id": 256,
        "name": "｛技嘉 B850M AORUS ELITE WIFI6E ICE｝白 M-ATX/2.5G+無線/12+2+2相 *優惠至12/31",
        "price": 6490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 258,
+       "id": 257,
        "name": "｛技嘉 B850M AORUS ELITE WIFI7 ICE-P｝雕妹 M-ATX/2.5G+Wi-Fi7/12+2+2相*獨家 *優惠至12/31",
        "price": 6690,
        "list_price": null,
@@ -8030,42 +8012,42 @@
        ]
       },
       {
-       "id": 259,
+       "id": 258,
        "name": "｛技嘉 B850 EAGLE WIFI6E｝/ATX/1G+無線/註四年/8+2+2相 *優惠至12/31",
        "price": 5990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 260,
+       "id": 259,
        "name": "｛技嘉 B850 GAMING X WIFI6E｝/ATX/2.5G+無線/註五年/12+2+2相 *優惠至12/31",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 261,
+       "id": 260,
        "name": "｛技嘉 B850 AORUS ELITE WIFI7｝/ATX/2.5G+Wi-Fi7/註五年/14+2+2相 *優惠至12/31",
        "price": 7490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 262,
+       "id": 261,
        "name": "｛技嘉 B850 AORUS ELITE WIFI7 ICE｝冰魄白 ATX/2.5G+Wi-Fi7/註五年/14+2+2相 *優惠至12/31",
        "price": 7490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 263,
+       "id": 262,
        "name": "｛技嘉 B850 AORUS STEALTH｝背插/ATX/5G+Wi-Fi7/註五年/14+2+2相 *優惠至12/31",
        "price": 7790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 264,
+       "id": 263,
        "name": "｛技嘉 B850 AORUS STEALTH ICE｝背插/ATX/5G+Wi-Fi7/白/註五年/14+2+2相 *優惠至12/31",
        "price": 7790,
        "list_price": null,
@@ -8074,21 +8056,21 @@
        ]
       },
       {
-       "id": 265,
+       "id": 264,
        "name": "｛技嘉 B850 AORUS ELITE-P ICE｝雕妹/ATX/5G+Wi-Fi7/16+2+2相 *優惠至12/31",
        "price": 7990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 266,
+       "id": 265,
        "name": "[合購優惠] 技嘉 B850 AORUS ELITE-P ICE+AMD R7 7700 MPK[8核/16緒]*優惠至12/26",
        "price": 14490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 267,
+       "id": 266,
        "name": "｛微星 MPG B850I EDGE TI WIFI｝Mini-ITX/5G+Wi-Fi7/註五年/8+2+1相*任搭優惠12/27止",
        "price": 8590,
        "list_price": null,
@@ -8097,14 +8079,14 @@
        ]
       },
       {
-       "id": 268,
+       "id": 267,
        "name": "｛微星 PRO B850M-G｝M-ATX/5G/註四年/2DIMM/7+2+1相",
        "price": 3790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 269,
+       "id": 268,
        "name": "｛微星 PRO B850M-P WIFI｝M-ATX/5G+Wi-Fi7/註四年/7+2+1相",
        "price": 4690,
        "list_price": null,
@@ -8113,7 +8095,7 @@
        ]
       },
       {
-       "id": 270,
+       "id": 269,
        "name": "｛微星 PRO B850M-A WIFI｝M-ATX/5G+Wi-Fi7/註四年/8+2+1相",
        "price": 5390,
        "list_price": null,
@@ -8122,7 +8104,7 @@
        ]
       },
       {
-       "id": 271,
+       "id": 270,
        "name": "｛微星 PRO B850M-A WIFI PZ｝背插/M-ATX/5G+Wi-Fi7/註四年/8+2+1相",
        "price": 5390,
        "list_price": null,
@@ -8131,7 +8113,7 @@
        ]
       },
       {
-       "id": 272,
+       "id": 271,
        "name": "｛微星 B850M GAMING WIFI6E｝M-ATX/2.5G+無線/註五年/7+2+1相",
        "price": 4490,
        "list_price": 4590,
@@ -8141,7 +8123,7 @@
        ]
       },
       {
-       "id": 273,
+       "id": 272,
        "name": "｛微星 B850M GAMING PLUS WIFI6E｝M-ATX/2.5G+無線/註五年/10+2+1相",
        "price": 5390,
        "list_price": null,
@@ -8150,7 +8132,7 @@
        ]
       },
       {
-       "id": 274,
+       "id": 273,
        "name": "｛微星 B850M GAMING PLUS WIFI｝M-ATX/5G+Wi-Fi7/註五年/8+2+1相",
        "price": 5590,
        "list_price": null,
@@ -8159,7 +8141,7 @@
        ]
       },
       {
-       "id": 275,
+       "id": 274,
        "name": "｛微星 MAG B850M MORTAR｝M-ATX/5G/註五年/12+2+1相 *送 AX210NGW WI-FI6E 網卡",
        "price": 6490,
        "list_price": null,
@@ -8168,14 +8150,14 @@
        ]
       },
       {
-       "id": 276,
+       "id": 275,
        "name": "｛微星 MAG B850M MORTAR WIFI｝M-ATX/5G+Wi-Fi7/註五年/12+2+1相",
        "price": 6790,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 277,
+       "id": 276,
        "name": "｛微星 B850MPOWER｝M-ATX/5G+Wi-Fi7/註五年/2DIMM/12+2+1相-超頻玩家設計",
        "price": 7690,
        "list_price": null,
@@ -8184,7 +8166,7 @@
        ]
       },
       {
-       "id": 278,
+       "id": 277,
        "name": "｛微星 MPG B850M EDGE TI MAX WIFI｝M-ATX/5G+Wi-Fi7/註五年/14+2+1相*任搭優惠12/27止",
        "price": 8350,
        "list_price": null,
@@ -8193,14 +8175,14 @@
        ]
       },
       {
-       "id": 279,
+       "id": 278,
        "name": "｛微星 PRO B850-S EVO WIFI｝/ATX/5G+Wi-Fi7/註四年/12+2+1相",
        "price": 5390,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 280,
+       "id": 279,
        "name": "｛微星 PRO B850-P WIFI｝/ATX/5G+Wi-Fi7/註四年/12+2+1相",
        "price": 5990,
        "list_price": null,
@@ -8209,7 +8191,7 @@
        ]
       },
       {
-       "id": 281,
+       "id": 280,
        "name": "｛微星 B850 GAMING PLUS WIFI｝/ATX/5G+Wi-Fi7/註五年/12+2+1相",
        "price": 5990,
        "list_price": null,
@@ -8218,7 +8200,7 @@
        ]
       },
       {
-       "id": 282,
+       "id": 281,
        "name": "｛微星 B850 GAMING PLUS WIFI PZ｝背插/ATX/5G+Wi-Fi7/註五年/12+2+1相/白",
        "price": 7590,
        "list_price": null,
@@ -8227,14 +8209,14 @@
        ]
       },
       {
-       "id": 283,
+       "id": 282,
        "name": "｛微星 MAG B850 GAMING PLUS MAX WIFI｝/ATX/5G+Wi-Fi7/註五年/12+2+1相",
        "price": 6490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 284,
+       "id": 283,
        "name": "｛微星 MPG B850 EDGE TI WIFI｝/ATX/5G+Wi-Fi7/雪白版/14+2+1相*任搭優惠12/27止",
        "price": 8350,
        "list_price": null,
@@ -8243,14 +8225,14 @@
        ]
       },
       {
-       "id": 286,
+       "id": 285,
        "name": "｛華擎 B850M-X｝M-ATX/2.5G/註五年/2DIMM/6+1+1相",
        "price": 3490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 287,
+       "id": 286,
        "name": "｛華擎 B850M-X WIFI｝M-ATX/2.5G+無線/註五年/2DIMM/6+1+1相",
        "price": 3790,
        "list_price": null,
@@ -8259,7 +8241,7 @@
        ]
       },
       {
-       "id": 288,
+       "id": 287,
        "name": "｛華擎 B850M Pro-A｝M-ATX/2.5G/註四年/8+2+1相",
        "price": 3990,
        "list_price": null,
@@ -8268,7 +8250,7 @@
        ]
       },
       {
-       "id": 289,
+       "id": 288,
        "name": "｛華擎 B850M Pro-A WiFi｝M-ATX/2.5G+無線/註四年/8+2+1相",
        "price": 4190,
        "list_price": null,
@@ -8277,7 +8259,7 @@
        ]
       },
       {
-       "id": 290,
+       "id": 289,
        "name": "｛華擎 B850M Pro RS｝M-ATX/2.5G/註五年/8+2+1相",
        "price": 4590,
        "list_price": null,
@@ -8286,7 +8268,7 @@
        ]
       },
       {
-       "id": 291,
+       "id": 290,
        "name": "｛華擎 B850M Pro RS WiFi White｝M-ATX/2.5G+無線/註五年/8+2+1相/白",
        "price": 4990,
        "list_price": null,
@@ -8295,7 +8277,7 @@
        ]
       },
       {
-       "id": 292,
+       "id": 291,
        "name": "｛華擎 B850M Challenger WiFi｝M-ATX/2.5G+Wi-Fi7/註五年/8+1+1相",
        "price": 4990,
        "list_price": null,
@@ -8304,7 +8286,7 @@
        ]
       },
       {
-       "id": 293,
+       "id": 292,
        "name": "｛華擎 B850M Challenger WiFi White｝M-ATX/2.5G+Wi-Fi7/註五年/8+1+1相/白",
        "price": 4990,
        "list_price": null,
@@ -8313,21 +8295,21 @@
        ]
       },
       {
-       "id": 294,
+       "id": 293,
        "name": "｛華擎 B850M Riptide WiFi｝M-ATX/2.5G+Wi-Fi7/註五年/12+2+1相",
        "price": 5690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 295,
+       "id": 294,
        "name": "｛華擎 B850 Rock WiFi 7｝/ATX/2.5G+Wi-Fi7/註五年/9+2+1相",
        "price": 4990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 296,
+       "id": 295,
        "name": "｛華擎 B850 Challenger WiFi｝/ATX/2.5G+Wi-Fi7/註五年/12+2+1相",
        "price": 5790,
        "list_price": null,
@@ -8336,7 +8318,7 @@
        ]
       },
       {
-       "id": 297,
+       "id": 296,
        "name": "｛華擎 B850 Challenger WiFi White｝/ATX/2.5G+Wi-Fi7/註五年/12+2+1相/白",
        "price": 5790,
        "list_price": null,
@@ -8345,7 +8327,7 @@
        ]
       },
       {
-       "id": 298,
+       "id": 297,
        "name": "｛華擎 B850 Pro-A｝/ATX/2.5G/註五年/14+2+1相",
        "price": 5990,
        "list_price": null,
@@ -8354,7 +8336,7 @@
        ]
       },
       {
-       "id": 299,
+       "id": 298,
        "name": "｛華擎 B850 Pro RS｝/ATX/2.5G/註五年/14+2+1相",
        "price": 6490,
        "list_price": null,
@@ -8366,14 +8348,14 @@
      "label": "AMD X870E & X870 / AM5腳位(DDR5)",
      "items": [
       {
-       "id": 301,
+       "id": 300,
        "name": "｛華碩 ROG STRIX X870-I GAMING WIFI｝Mini-ITX/2.5G+Wi-Fi7/註五年/10+2+1相",
        "price": 13990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 302,
+       "id": 301,
        "name": "｛華碩 PRIME X870-P WIFI-CSM｝/ATX/2.5G+Wi-Fi7/註四年/14+2+1相",
        "price": 7290,
        "list_price": 7590,
@@ -8383,7 +8365,7 @@
        ]
       },
       {
-       "id": 303,
+       "id": 302,
        "name": "｛華碩 X870 AYW GAMING WIFI W｝/ATX/2.5G+無線/註五年/12+2+1相/白",
        "price": 7490,
        "list_price": null,
@@ -8392,7 +8374,7 @@
        ]
       },
       {
-       "id": 304,
+       "id": 303,
        "name": "｛華碩 X870 MAX GAMING WIFI7 W｝/ATX/2.5G+Wi-Fi7/註五年/12+2+1相/白",
        "price": 7990,
        "list_price": 8490,
@@ -8402,14 +8384,14 @@
        ]
       },
       {
-       "id": 305,
+       "id": 304,
        "name": "｛華碩 TUF GAMING X870-PLUS WIFI｝/ATX/2.5G+Wi-Fi7/註五年/16+2+1相",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 306,
+       "id": 305,
        "name": "｛華碩 TUF GAMING X870-PRO WIFI7 W NEO｝/ATX/5G+Wi-Fi7/16+2+1相/白",
        "price": 10490,
        "list_price": 10990,
@@ -8419,21 +8401,21 @@
        ]
       },
       {
-       "id": 307,
+       "id": 306,
        "name": "｛華碩 ProArt X870E-CREATOR WIFI｝/ATX/10G+2.5G+Wi-Fi7/16+2+2相",
        "price": 17990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 308,
+       "id": 307,
        "name": "｛華碩 ROG STRIX X870E-A GAMING WIFI7 NEO｝/ATX/5G+Wi-Fi7/註五年/白/16+2+2相",
        "price": 14990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 309,
+       "id": 308,
        "name": "｛華碩 ROG STRIX X870E-E GAMING WIFI7 NEO｝/ATX/5G+Wi-Fi7/註五年/18+2+2相",
        "price": 17700,
        "list_price": 17990,
@@ -8443,7 +8425,7 @@
        ]
       },
       {
-       "id": 310,
+       "id": 309,
        "name": "｛華碩 ROG CROSSHAIR X870E HERO｝/ATX/5G+2.5G+Wi-Fi7/18+2+2相",
        "price": 19700,
        "list_price": 20990,
@@ -8453,56 +8435,56 @@
        ]
       },
       {
-       "id": 311,
+       "id": 310,
        "name": "｛華碩 ROG CROSSHAIR X870E HERO BTF｝背插/ATX/5G+2.5G+Wi-Fi7/18+2+2相",
        "price": 20990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 312,
+       "id": 311,
        "name": "｛華碩 ROG CROSSHAIR X870E DARK HERO｝/ATX/10G+5G+Wi-Fi7/20+2+2相",
        "price": 23990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 313,
+       "id": 312,
        "name": "｛華碩 ROG CROSSHAIR X870E APEX｝/ATX/5G+Wi-Fi7/註五年/2DIMM/18+2+2相",
        "price": 23990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 315,
+       "id": 314,
        "name": "｛技嘉 X870I AORUS PRO ICE｝Mini-ITX/2.5G+Wi-Fi7/8+2+1相 *優惠至12/31",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 316,
+       "id": 315,
        "name": "｛技嘉 X870 EAGLE WIFI7｝/ATX/2.5G+Wi-Fi7/註四年/14+2+2相 *優惠至12/31",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 317,
+       "id": 316,
        "name": "｛技嘉 X870 GAMING X WIFI7｝/ATX/2.5G+Wi-Fi7/註五年/16+2+2相 *優惠至12/31",
        "price": 8990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 318,
+       "id": 317,
        "name": "｛技嘉 X870 AORUS ELITE WIFI7｝/ATX/2.5G+Wi-Fi7/16+2+2相 *優惠至12/31",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 319,
+       "id": 318,
        "name": "｛技嘉 X870 AORUS ELITE WIFI7 ICE｝/ATX/2.5G+Wi-Fi 7/獨家-冰魄白/16+2+2相*優惠至12/31",
        "price": 9990,
        "list_price": null,
@@ -8511,56 +8493,56 @@
        ]
       },
       {
-       "id": 320,
+       "id": 319,
        "name": "｛技嘉 X870 AORUS STEALTH｝背插/ATX/5G+Wi-Fi7/註五年/16+2+2相 *優惠至12/31",
        "price": 10990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 321,
+       "id": 320,
        "name": "｛技嘉 X870 AORUS STEALTH ICE｝背插/ATX/5G+Wi-Fi7/註五年/16+2+2相 *優惠至12/31",
        "price": 10990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 322,
+       "id": 321,
        "name": "｛技嘉 X870E AERO X3D WOOD｝木質/ATX/雙5G+Wi-Fi7/註五年/16+2+2相/白*優惠至12/31",
        "price": 12990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 323,
+       "id": 322,
        "name": "[合購優惠] 技嘉 X870E AERO X3D WOOD+AMD R7 9800X3D[8核/16緒]*優惠至12/26",
        "price": 25990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 324,
+       "id": 323,
        "name": "｛技嘉 X870E AERO X3D DARK WOOD｝木質/ATX/雙5G+Wi-Fi7/註五年/16+2+2相 *優惠至12/31",
        "price": 12990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 325,
+       "id": 324,
        "name": "[合購優惠] 技嘉 X870E AERO X3D DARK WOOD+AMD R7 9800X3D[8核/16緒]*優惠至12/26",
        "price": 25990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 326,
+       "id": 325,
        "name": "｛技嘉 X870E AORUS PRO X3D ICE｝冰魄白/ATX/5G+Wi-Fi7/註五年/18+2+2相*優惠至12/31",
        "price": 12990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 327,
+       "id": 326,
        "name": "｛技嘉 X870E AORUS MASTER｝/ATX/5G+Wi-Fi7/註五年/16+2+2相 *優惠至12/31",
        "price": 19490,
        "list_price": null,
@@ -8569,21 +8551,21 @@
        ]
       },
       {
-       "id": 328,
+       "id": 327,
        "name": "｛技嘉 X870 AORUS TACHYON ICE｝E-ATX/5G+Wi-Fi7/註五年/18+2+2相 *優惠至12/31",
        "price": 19990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 329,
+       "id": 328,
        "name": "｛技嘉 X870E AORUS MASTER X3D ICE｝/ATX/5G+10G+Wi-Fi7/18+2+2相*優惠至12/31",
        "price": 19990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 330,
+       "id": 329,
        "name": "｛技嘉 X870 AORUS INFINITY｝E-ATX/5G+Wi-Fi7/註五年/18+2+2相",
        "price": 24990,
        "list_price": null,
@@ -8592,7 +8574,7 @@
        ]
       },
       {
-       "id": 331,
+       "id": 330,
        "name": "｛微星 MPG X870I EDGE TI EVO WIFI｝Mini-ITX/5G+Wi-Fi7/註五年/8+2+1相*任搭到12/27止",
        "price": 12600,
        "list_price": null,
@@ -8601,7 +8583,7 @@
        ]
       },
       {
-       "id": 332,
+       "id": 331,
        "name": "｛微星 PRO X870-P WIFI｝/ATX/5G+Wi-Fi7/註四年/14+2+1相 *尾盤",
        "price": 6990,
        "list_price": null,
@@ -8610,7 +8592,7 @@
        ]
       },
       {
-       "id": 333,
+       "id": 332,
        "name": "｛微星 PRO X870E-S EVO WIFI｝/ATX/5G+Wi-Fi7/註四年/12+2+1相",
        "price": 8190,
        "list_price": null,
@@ -8619,7 +8601,7 @@
        ]
       },
       {
-       "id": 334,
+       "id": 333,
        "name": "｛微星 PRO X870E-P WIFI｝/ATX/5G+Wi-Fi7/註四年/14+2+1相",
        "price": 8690,
        "list_price": null,
@@ -8628,14 +8610,14 @@
        ]
       },
       {
-       "id": 335,
+       "id": 334,
        "name": "｛微星 X870 GAMING PLUS WIFI｝/ATX/5G+Wi-Fi7/註五年/14+2+1相",
        "price": 8690,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 336,
+       "id": 335,
        "name": "｛微星 MAG X870E GAMING MAX WIFI｝/ATX/5G+Wi-Fi7/註五年/12+2+1相",
        "price": 9590,
        "list_price": null,
@@ -8644,7 +8626,7 @@
        ]
       },
       {
-       "id": 337,
+       "id": 336,
        "name": "｛微星 X870E GAMING PLUS WIFI｝/ATX/5G+Wi-Fi7/註五年/14+2+1相",
        "price": 9290,
        "list_price": null,
@@ -8653,7 +8635,7 @@
        ]
       },
       {
-       "id": 338,
+       "id": 337,
        "name": "｛微星 MAG X870E TOMAHAWK WIFI｝/ATX/5G+Wi-Fi7/14+2+1相",
        "price": 11600,
        "list_price": 11990,
@@ -8663,7 +8645,7 @@
        ]
       },
       {
-       "id": 339,
+       "id": 338,
        "name": "｛微星 MAG X870E TOMAHAWK MAX WIFI PZ｝背插/ATX/5G+Wi-Fi7/14+2+1相",
        "price": 12490,
        "list_price": null,
@@ -8672,7 +8654,7 @@
        ]
       },
       {
-       "id": 340,
+       "id": 339,
        "name": "｛微星 MPG X870E EDGE TI WIFI｝/ATX/5G+Wi-Fi7/註五年/14+2+1相/銀白*任搭到12/27止",
        "price": 12150,
        "list_price": null,
@@ -8681,7 +8663,7 @@
        ]
       },
       {
-       "id": 341,
+       "id": 340,
        "name": "｛微星 MPG X870E CARBON WIFI｝/ATX/5G+2.5G+Wi-Fi7/18+2+1相*任搭到12/27止",
        "price": 14350,
        "list_price": null,
@@ -8690,7 +8672,7 @@
        ]
       },
       {
-       "id": 342,
+       "id": 341,
        "name": "｛微星 MEG X870E UNIFY-X MAX｝/ATX/5G+Wi-Fi7/註五年/18+2+1相",
        "price": 19990,
        "list_price": null,
@@ -8699,7 +8681,7 @@
        ]
       },
       {
-       "id": 343,
+       "id": 342,
        "name": "｛微星 MEG X870E ACE MAX｝/ATX/10G+5G+Wi-Fi7/註五年/18+2+1相",
        "price": 22990,
        "list_price": null,
@@ -8708,7 +8690,7 @@
        ]
       },
       {
-       "id": 344,
+       "id": 343,
        "name": "｛微星 MEG X870E GODLIKE MAX｝E-ATX/10G+5G+Wi-Fi7/註五年/24+2+1相",
        "price": 36990,
        "list_price": null,
@@ -8717,49 +8699,49 @@
        ]
       },
       {
-       "id": 345,
+       "id": 344,
        "name": "｛華擎 X870 Steel Legend WiFi｝/ATX/2.5G+Wi-Fi7/註五年/14+2+1相*送拉鍊收納包",
        "price": 6990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 346,
+       "id": 345,
        "name": "｛華擎 X870 Challenger WiFi｝/ATX/ 2.5G+Wi-Fi7/註五年/16+2+1相*送收納包",
        "price": 7190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 347,
+       "id": 346,
        "name": "｛華擎 X870 Challenger WiFi White｝白/ATX/2.5G+Wi-Fi7/註五年/16+2+1相*送收納包",
        "price": 7190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 348,
+       "id": 347,
        "name": "｛華擎 X870E Challenger WiFi｝/ATX/5G+Wi-Fi7/註五年/20+2+1相*送拉鍊收納包",
        "price": 9490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 349,
+       "id": 348,
        "name": "｛華擎 X870E Challenger WiFi White｝白/ATX/5G+Wi-Fi7/註五年/20+2+1相*送收納包",
        "price": 9490,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 350,
+       "id": 349,
        "name": "｛華擎 X870 Nova WiFi｝/ATX/5G+Wi-Fi7/註五年/20+2+1相*送拉鍊收納包",
        "price": 9990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 351,
+       "id": 350,
        "name": "｛華擎 X870 Taichi Creator｝/ATX/10G+5G+Wi-Fi7/註五年/18+2+1相 *送拉鍊收納包",
        "price": 11990,
        "list_price": null,
@@ -8768,7 +8750,7 @@
        ]
       },
       {
-       "id": 352,
+       "id": 351,
        "name": "｛華擎 X870E Taichi｝EATX/5G+Wi-Fi7/註五年/24+2+1相 *送拉鍊收納包",
        "price": 14990,
        "list_price": null,
@@ -8777,7 +8759,7 @@
        ]
       },
       {
-       "id": 353,
+       "id": 352,
        "name": "｛華擎 X870E Taichi OCF｝/ATX/5G+Wi-Fi7/註五年/22+2+1相 *送拉鍊收納包",
        "price": 18990,
        "list_price": null,
@@ -8789,7 +8771,7 @@
      "label": "AMD B850 工作站級 (AM5腳位/DDR5)",
      "items": [
       {
-       "id": 355,
+       "id": 354,
        "name": "｛華碩 PRO WS B850M-ACE SE｝M-ATX/Realtek10G+2.5G/註四年/8+2+1相",
        "price": 13990,
        "list_price": null,
@@ -8798,7 +8780,7 @@
        ]
       },
       {
-       "id": 356,
+       "id": 355,
        "name": "｛技嘉 B850 AI TOP｝/ATX/2*10GE+Wi-Fi7/註五年/16+2+2相 *優惠至12/31",
        "price": 12490,
        "list_price": null,
@@ -8810,7 +8792,7 @@
      "label": "AMD TRX50 / Socket sTR5",
      "items": [
       {
-       "id": 358,
+       "id": 357,
        "name": "｛華碩 PRO WS TRX50-SAGE WIFI A｝CEB/10G+2.5G+Wi-Fi7/註四年",
        "price": 28900,
        "list_price": null,
@@ -8819,7 +8801,7 @@
        ]
       },
       {
-       "id": 359,
+       "id": 358,
        "name": "｛華碩 PRO WS TRX50-SAGE WIFI｝CEB/10G+2.5G+Wi-Fi7/註四年 36相",
        "price": 31990,
        "list_price": null,
@@ -8828,7 +8810,7 @@
        ]
       },
       {
-       "id": 360,
+       "id": 359,
        "name": "｛技嘉 TRX50 AI TOP-2B｝E-ATX/雙10G+Wi-Fi7/註五年/16+8+4相",
        "price": 29990,
        "list_price": null,
@@ -8842,7 +8824,7 @@
      "label": "AMD WRX90 / Socket sTR5",
      "items": [
       {
-       "id": 363,
+       "id": 362,
        "name": "｛華碩 PRO WS WRX90E-SAGE SE｝EEB/2*Intel 10G+LAN 1G/註四年/8DIMM/(16*2)+3+3+3",
        "price": 44990,
        "list_price": null,
@@ -9826,13 +9808,6 @@
       },
       {
        "id": 125,
-       "name": "美光｛Micron Crucial NB 16GB DDR5 5600｝/CL46",
-       "price": 6999,
-       "list_price": null,
-       "flags": []
-      },
-      {
-       "id": 126,
        "name": "美光｛Micron Crucial NB 64GB DDR5 5600｝/CL46",
        "price": 28888,
        "list_price": null,
@@ -9844,7 +9819,7 @@
      "label": "筆記型記憶體 DDR5 雙通道",
      "items": [
       {
-       "id": 128,
+       "id": 127,
        "name": "美光｛Micron Crucial NB 雙通16G*2 DDR5 5600｝/CL46",
        "price": 15999,
        "list_price": null,
@@ -9856,7 +9831,7 @@
      "label": "桌上型記憶體 DDR4",
      "items": [
       {
-       "id": 130,
+       "id": 129,
        "name": "｛UMAX 8GB DDR4-2666｝(1024*8)CL19",
        "price": 2100,
        "list_price": 2150,
@@ -9866,14 +9841,14 @@
        ]
       },
       {
-       "id": 131,
+       "id": 130,
        "name": "｛UMAX 8GB DDR4-3200｝(1024*8)超頻CL16",
        "price": 2190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 132,
+       "id": 131,
        "name": "｛UMAX 16GB DDR4-2666｝(1024*8)CL19",
        "price": 3590,
        "list_price": 3750,
@@ -9883,7 +9858,7 @@
        ]
       },
       {
-       "id": 133,
+       "id": 132,
        "name": "｛UMAX 16GB DDR4-3200｝(1024*8)超頻CL16",
        "price": 4100,
        "list_price": 4250,
@@ -9893,7 +9868,7 @@
        ]
       },
       {
-       "id": 134,
+       "id": 133,
        "name": "｛UMAX 16GB DDR4-3200｝(1024*8)CL22",
        "price": 3888,
        "list_price": 3950,
@@ -9903,7 +9878,7 @@
        ]
       },
       {
-       "id": 135,
+       "id": 134,
        "name": "｛UMAX 16GB DDR4-3200｝(1024*8)CL22~組裝價~",
        "price": 3388,
        "list_price": null,
@@ -9912,7 +9887,7 @@
        ]
       },
       {
-       "id": 136,
+       "id": 135,
        "name": "｛UMAX 32GB DDR4-3200｝(2048*8)CL22",
        "price": 8800,
        "list_price": 8888,
@@ -9922,7 +9897,7 @@
        ]
       },
       {
-       "id": 137,
+       "id": 136,
        "name": "｛UMAX 32GB DDR4-3200｝(2048*8)CL22~組裝價~",
        "price": 8300,
        "list_price": null,
@@ -9931,28 +9906,28 @@
        ]
       },
       {
-       "id": 138,
+       "id": 137,
        "name": "｛UMAX 32GB DDR4-3200｝(2048*8)超頻CL16",
        "price": 8888,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 139,
+       "id": 138,
        "name": "威剛 8GB DDR4-3200｛AD4U320038G22-SGN｝(1024*8)",
        "price": 2299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 140,
+       "id": 139,
        "name": "威剛 16GB DDR4-3200｛AD4U3200316G22-SGN｝(1024*8)",
        "price": 4599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 141,
+       "id": 140,
        "name": "威剛 32GB DDR4-3200｛AD4U3200732G22-SGN｝(2048*8)",
        "price": 9999,
        "list_price": null,
@@ -9961,7 +9936,7 @@
        ]
       },
       {
-       "id": 142,
+       "id": 141,
        "name": "｛十銓ELITE 16GB DDR4-3200｝(2048*8)CL22",
        "price": 3699,
        "list_price": 4499,
@@ -9971,21 +9946,21 @@
        ]
       },
       {
-       "id": 143,
+       "id": 142,
        "name": "金士頓 8GB DDR4-3200 FURY Beast(獸獵者)｛KF432C16BB/8｝(1024*8)",
        "price": 3450,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 144,
+       "id": 143,
        "name": "金士頓 32GB DDR4-3200｛KVR32N22D8/32｝(2048*8)",
        "price": 15000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 145,
+       "id": 144,
        "name": "金士頓 32GB DDR4-3200 FURY Beast(獸獵者)｛KF432C16BB/32｝(2048*8)",
        "price": 15500,
        "list_price": null,
@@ -9997,7 +9972,7 @@
      "label": "桌上型記憶體 DDR4 雙通道",
      "items": [
       {
-       "id": 147,
+       "id": 146,
        "name": "｛UMAX 16GB(雙通8GB*2) DDR4-3200｝超頻CL16含散熱片(1024*8)",
        "price": 3388,
        "list_price": null,
@@ -10006,7 +9981,7 @@
        ]
       },
       {
-       "id": 148,
+       "id": 147,
        "name": "｛UMAX 32GB(雙通16GB*2) DDR4-2666｝含散熱片(1024*8)CL19",
        "price": 7300,
        "list_price": 7800,
@@ -10016,7 +9991,7 @@
        ]
       },
       {
-       "id": 149,
+       "id": 148,
        "name": "｛UMAX 32GB(雙通16GB*2) DDR4-3200｝超頻CL16含散熱片(1024*8)CL16",
        "price": 8250,
        "list_price": 8600,
@@ -10027,7 +10002,7 @@
        ]
       },
       {
-       "id": 150,
+       "id": 149,
        "name": "｛UMAX 32GB(雙通16GB*2) DDR4-3200｝超頻CL16含散熱片(2048*8)CL16",
        "price": 8350,
        "list_price": 8800,
@@ -10037,7 +10012,7 @@
        ]
       },
       {
-       "id": 151,
+       "id": 150,
        "name": "威剛 32GB(雙通16G*2) D4-3200/CL16 D10超頻 黑｛AX4U3200316G16A-DB10｝(1024*8)",
        "price": 7700,
        "list_price": null,
@@ -10046,21 +10021,21 @@
        ]
       },
       {
-       "id": 152,
+       "id": 151,
        "name": "威剛 32GB(雙通16G*2) D4-3200/CL16 D10超頻 黑｛AX4U3200716G16A-DB10｝(2048*8)",
        "price": 8299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 153,
+       "id": 152,
        "name": "威剛 32GB(雙通16G*2) D4-3200/CL16 D50 RGB 灰｛AX4U3200716G16A-DT50｝(2048*8)",
        "price": 7299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 154,
+       "id": 153,
        "name": "芝奇 G.SKILL Ripjaws V 32GB(雙通16GB*2) D4-3600 CL18 黑｛F4-3600C18D-32GVK｝",
        "price": 8888,
        "list_price": 9200,
@@ -10070,7 +10045,7 @@
        ]
       },
       {
-       "id": 155,
+       "id": 154,
        "name": "芝奇 G.SKILL 幻光戟 16GB(雙通8GB*2) D4-3200 CL16 黑銀｛F4-3200C16D-16GTZR｝",
        "price": 5100,
        "list_price": 5150,
@@ -10080,7 +10055,7 @@
        ]
       },
       {
-       "id": 156,
+       "id": 155,
        "name": "芝奇 G.SKILL 幻光戟 32GB(雙通16GB*2) D4-3200 CL16 黑銀｛F4-3200C16D-32GTZR｝",
        "price": 9500,
        "list_price": 9800,
@@ -10090,7 +10065,7 @@
        ]
       },
       {
-       "id": 157,
+       "id": 156,
        "name": "芝奇 G.SKILL 幻光戟 32GB(雙通16GB*2) D4-3600 CL16 黑銀｛F4-3600C16D-32GTZRC｝",
        "price": 10300,
        "list_price": 10500,
@@ -10100,14 +10075,14 @@
        ]
       },
       {
-       "id": 158,
+       "id": 157,
        "name": "芝奇 G.SKILL 焰光戟 32GB(雙通16GB*2) D4-3200｛F4-3200C16D-32GTZN｝[For AMD]",
        "price": 9999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 159,
+       "id": 158,
        "name": "芝奇 G.SKILL 焰光戟 32GB(雙通16GB*2) D4-3600｛F4-3600C16D-32GTZNC｝[For AMD]",
        "price": 10150,
        "list_price": null,
@@ -10119,14 +10094,14 @@
      "label": "筆記型記憶體 DDR4",
      "items": [
       {
-       "id": 161,
+       "id": 160,
        "name": "｛UMAX NB 8GB DDR4-2400｝(1024*8)",
        "price": 2088,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 162,
+       "id": 161,
        "name": "｛UMAX NB 8GB DDR4-2666｝(1024*8)",
        "price": 2100,
        "list_price": 2150,
@@ -10136,7 +10111,7 @@
        ]
       },
       {
-       "id": 163,
+       "id": 162,
        "name": "｛UMAX NB 8GB DDR4-3200｝(1024*8)",
        "price": 2190,
        "list_price": null,
@@ -10145,7 +10120,7 @@
        ]
       },
       {
-       "id": 164,
+       "id": 163,
        "name": "｛UMAX NB 16GB DDR4-2666｝(1024*8)",
        "price": 3600,
        "list_price": 3950,
@@ -10155,7 +10130,7 @@
        ]
       },
       {
-       "id": 165,
+       "id": 164,
        "name": "｛UMAX NB 16GB DDR4-3200｝(1024*8)",
        "price": 4200,
        "list_price": 4250,
@@ -10166,7 +10141,7 @@
        ]
       },
       {
-       "id": 166,
+       "id": 165,
        "name": "｛UMAX NB 32GB DDR4-3200｝(2048*8)",
        "price": 8800,
        "list_price": 8850,
@@ -10177,28 +10152,28 @@
        ]
       },
       {
-       "id": 167,
+       "id": 166,
        "name": "威剛 NB 8GB DDR4-3200｛AD4S320038G22-SGN｝(1024*8)",
        "price": 2299,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 168,
+       "id": 167,
        "name": "威剛 NB 16GB DDR4-3200｛AD4S3200316G22-SGN｝(1024*8)",
        "price": 4599,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 169,
+       "id": 168,
        "name": "金士頓 NB 8GB DDR4-3200｛KVR32S22S8/8｝(1024*8)",
        "price": 3300,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 170,
+       "id": 169,
        "name": "金士頓 NB 32GB DDR4-3200｛KVR32S22D8/32｝(2048*8)",
        "price": 14000,
        "list_price": null,
@@ -10210,14 +10185,14 @@
      "label": "桌上型記憶體 DDR3",
      "items": [
       {
-       "id": 172,
+       "id": 171,
        "name": "｛UMAX 8GB DDR3-1600｝(512*8)",
        "price": 780,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 173,
+       "id": 172,
        "name": "｛UMAX 16GB(雙通道8G*2)DDR3-1600｝含散熱片(512*8)",
        "price": 1650,
        "list_price": null,
@@ -10229,7 +10204,7 @@
      "label": "筆記型記憶體 DDR3",
      "items": [
       {
-       "id": 175,
+       "id": 174,
        "name": "｛UMAX NB 8GB DDR3L-1600｝低電壓(512*8)",
        "price": 780,
        "list_price": null,
@@ -10238,7 +10213,7 @@
        ]
       },
       {
-       "id": 176,
+       "id": 175,
        "name": "金士頓 NB 8GB DDR3L-1600 低電壓｛KVR16LS11/8｝(512*8)",
        "price": 1600,
        "list_price": null,
@@ -10250,7 +10225,7 @@
      "label": "伺服器專用記憶體 DDR5 ECC DIMM",
      "items": [
       {
-       "id": 178,
+       "id": 177,
        "name": "金士頓32GB 5600MT/s D5 ECC CL46 DIMM 2Rx8 Hynix A｛KSM56E46BD8KM/32HA｝",
        "price": 43800,
        "list_price": null,
@@ -10262,7 +10237,7 @@
      "label": "伺服器專用記憶體 DDR5 RDIMM",
      "items": [
       {
-       "id": 180,
+       "id": 179,
        "name": "金士頓16G 5600MT/s D5 ECC Reg CL46 DIMM 1R*8 Hynix A Rambus｛KSM56R46BS8/16HA｝",
        "price": 21300,
        "list_price": null,
@@ -10271,7 +10246,7 @@
        ]
       },
       {
-       "id": 181,
+       "id": 180,
        "name": "金士頓32G 5600MT/s D5 ECC Reg CL46 DIMM 2R*8 Hynix A Rambus｛KSM56R46BD8/32HA｝",
        "price": 44500,
        "list_price": null,
@@ -10280,21 +10255,21 @@
        ]
       },
       {
-       "id": 182,
+       "id": 181,
        "name": "金士頓64G 5600MT/s D5 ECC Reg CL46 DIMM 2R*4 Micron H｛KSM56R46BD4/64MH｝",
        "price": 91000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 183,
+       "id": 182,
        "name": "金士頓64G 6400MT/s D5 ECC Reg CL52 DIMM 2R*4 Micron H｛KSM64R52BD4/64MH｝",
        "price": 93000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 184,
+       "id": 183,
        "name": "金士頓64G 6400MT/s D5 ECC Reg CL52 DIMM 2R*4 Hynix A Rambus｛KSM64R52BD4/64HA｝",
        "price": 89800,
        "list_price": null,
@@ -10303,28 +10278,28 @@
        ]
       },
       {
-       "id": 185,
+       "id": 184,
        "name": "金士頓96G 6400MT/s D5 ECC Reg CL52 DIMM 2R*4 Micron C｛KSM64R52BD4/96MC｝",
        "price": 125000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 186,
+       "id": 185,
        "name": "芝奇G5 64G(64G*1) D5-5600 C46 ECC REG(F5-5600R4645A64GX1-G5)【客訂】",
        "price": 92200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 187,
+       "id": 186,
        "name": "芝奇G5 64G(64G*1) D5-6400 C52 ECC REG(F5-6400R5252A64GX1-G5)【客訂】",
        "price": 107500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 188,
+       "id": 187,
        "name": "芝奇G5 128G(32G*4) D5-5600 C28 ECC REG(F5-5600R2834F32GQ4-G5)XMP【客訂】",
        "price": 147500,
        "list_price": null,
@@ -10333,7 +10308,7 @@
        ]
       },
       {
-       "id": 189,
+       "id": 188,
        "name": "芝奇G5 128G(32G*4) D5-5600 C28 ECC REG(F5-5600R2834F32GQ4-G5N)EXPO【客訂】",
        "price": 147500,
        "list_price": null,
@@ -10342,7 +10317,7 @@
        ]
       },
       {
-       "id": 190,
+       "id": 189,
        "name": "芝奇G5 128G(32G*4) D5-6000 C30 ECC REG(F5-6000R3036G32GQ4-G5)XMP【客訂】",
        "price": 153000,
        "list_price": null,
@@ -10351,7 +10326,7 @@
        ]
       },
       {
-       "id": 191,
+       "id": 190,
        "name": "芝奇G5 128G(32G*4) D5-6000 C30 ECC REG(F5-6000R3036G32GQ4-G5N)EXPO【客訂】",
        "price": 153000,
        "list_price": null,
@@ -10365,7 +10340,7 @@
      "label": "伺服器專用記憶體 DDR4 RDIMM",
      "items": [
       {
-       "id": 193,
+       "id": 192,
        "name": "金士頓32GB 3200MHz D4 ECC Reg CL22 DIMM 2R*8 Hynix C Rambus｛KSM32RD8/32HD｝",
        "price": 19200,
        "list_price": null,
@@ -11343,34 +11318,27 @@
       },
       {
        "id": 129,
-       "name": "｛金士頓 KC3000 2TB｝/Gen4 PCIe 4.0/讀7000/寫7000/TLC【五年保】",
-       "price": 11000,
-       "list_price": null,
-       "flags": []
-      },
-      {
-       "id": 130,
        "name": "美光 Micron｛E100 2TB｝/Gen4 PCIe 4.0/讀5000/寫4500/QLC【五年保】",
        "price": 8190,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 131,
+       "id": 130,
        "name": "美光 Micron Crucial｛T500 4TB｝含散熱片/Gen4/讀7000/寫6900/3D TLC【五年保】",
        "price": 20400,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 132,
+       "id": 131,
        "name": "美光 Micron Crucial｛P310 2TB｝/Gen4 PCIe 4.0/讀7100/寫6000/3D QLC【五年保】",
        "price": 8250,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 133,
+       "id": 132,
        "name": "美光 Micron Crucial｛P310 4TB｝/Gen4 PCIe 4.0/讀7100/寫6000/3D QLC【五年保】",
        "price": 14900,
        "list_price": 15800,
@@ -11380,42 +11348,42 @@
        ]
       },
       {
-       "id": 134,
+       "id": 133,
        "name": "美光 Micron Crucial｛P310 2TB｝含散熱片/Gen4/讀7100/寫6000/3D QLC【五年保】",
        "price": 8550,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 135,
+       "id": 134,
        "name": "美光 Micron Crucial｛P310 4TB｝含散熱片/Gen4/讀7100/寫6000/3D QLC【五年保】",
        "price": 15800,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 137,
+       "id": 136,
        "name": "三星 Samsung｛990 EVO Plus 1TB｝/PCIe 4.0 x4/讀7150/寫6300/TLC【五年保】",
        "price": 6666,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 138,
+       "id": 137,
        "name": "三星 Samsung｛990 EVO Plus 2TB｝/PCIe 4.0 x4/讀7250/寫6300/TLC【五年保】",
        "price": 11200,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 139,
+       "id": 138,
        "name": "三星 Samsung｛990 EVO Plus 4TB｝/PCIe 4.0 x4/讀7250/寫6300/TLC【五年保】",
        "price": 20999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 140,
+       "id": 139,
        "name": "三星 Samsung｛990 PRO 1TB｝/Gen4 PCIe 4.0/讀7450/寫6900/TLC【五年保】",
        "price": 8799,
        "list_price": null,
@@ -11424,35 +11392,35 @@
        ]
       },
       {
-       "id": 141,
+       "id": 140,
        "name": "三星 Samsung｛990 PRO 2TB｝/Gen4 PCIe 4.0/讀7450/寫6900/TLC【五年保】",
        "price": 16000,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 142,
+       "id": 141,
        "name": "三星 Samsung｛990 PRO 4TB｝/Gen4 PCIe 4.0/讀7450/寫6900/TLC【五年保】",
        "price": 30499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 143,
+       "id": 142,
        "name": "三星 Samsung｛990 PRO 1TB｝含散熱片/Gen4/讀7450/寫6900/TLC【五年保】",
        "price": 9499,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 144,
+       "id": 143,
        "name": "三星 Samsung｛990 PRO 2TB｝含散熱片/Gen4/讀7450/寫6900/TLC【五年保】",
        "price": 17699,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 145,
+       "id": 144,
        "name": "三星 Samsung｛990 PRO 4TB｝含散熱片/Gen4/讀7450/寫6900/TLC【五年保】",
        "price": 23999,
        "list_price": null,
@@ -11464,7 +11432,7 @@
      "label": "M.2 PCIe 3.0 (Gen3) SSD固態硬碟",
      "items": [
       {
-       "id": 147,
+       "id": 146,
        "name": "威剛｛ADATA LEGEND 710 512G｝/Gen3/讀2400/寫1000/QLC/贈散熱片【三年保】",
        "price": 2999,
        "list_price": null,
@@ -11473,7 +11441,7 @@
        ]
       },
       {
-       "id": 148,
+       "id": 147,
        "name": "Biwin 佰維｛NV3500 512G｝(石墨烯散熱片/Gen3/讀3500/寫2500/TLC【五年保】",
        "price": 2699,
        "list_price": null,
@@ -11482,7 +11450,7 @@
        ]
       },
       {
-       "id": 149,
+       "id": 148,
        "name": "Biwin 佰維｛NV3500 1TB｝(石墨烯散熱片/Gen3/讀3500/寫2500/TLC【五年保】",
        "price": 4699,
        "list_price": null,
@@ -11494,14 +11462,14 @@
      "label": "M.2 2230 PCIe 4.0 (Gen4) SSD固態硬碟",
      "items": [
       {
-       "id": 151,
+       "id": 150,
        "name": "｛金士頓 NV3SM 500G｝/Cen4 PCIe 4.0/ 讀5000/寫3000【五年保】/ M.2 2230",
        "price": 4500,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 152,
+       "id": 151,
        "name": "｛金士頓 NV3SM 1TB｝/Cen4 PCIe 4.0/ 讀:6000/寫:4000【五年保】/ M.2 2230",
        "price": 6800,
        "list_price": 6888,
@@ -11511,21 +11479,21 @@
        ]
       },
       {
-       "id": 153,
+       "id": 152,
        "name": "｛金士頓 NV3SM 2TB｝/Cen4 PCIe 4.0/ 讀6000/寫:5000【五年保】/ M.2 2230",
        "price": 9999,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 154,
+       "id": 153,
        "name": "｛海盜船 Corsair MP600 MINI 1TB｝Gen4/讀7000/寫6200【五年保】/ M.2 2230",
        "price": 7990,
        "list_price": null,
        "flags": []
       },
       {
-       "id": 155,
+       "id": 154,
        "name": "｛海盜船 Corsair MP600 MINI 2TB｝Gen4/讀7000/寫6200【五年保】/ M.2 2230",
        "price": 13990,
        "list_price": null,
@@ -11537,7 +11505,7 @@
      "label": "M.2 2242 PCIe 4.0 (Gen4) SSD固態硬碟",
      "items": [
       {
-       "id": 157,
+       "id": 156,
        "name": "｛海盜船 Corsair MP600 MICRO 1TB｝Gen4/讀7000/寫6200【五年保】/ M.2 2242",
        "price": 9990,
        "list_price": null,
