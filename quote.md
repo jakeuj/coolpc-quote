@@ -1,8 +1,8 @@
-# 原價屋估價單 (報價日期 2026/12/26 19:27)
+# 原價屋估價單 (報價日期 2026/12/28 19:31)
 
-| | 入門遊戲 · AMD — R5 9600X／32G／RTX5050，1080p 大部分 3D 遊戲<br>**27,808** | 主流遊戲 · AMD — R7 9700X／32G／RTX5060，1080p～2K 大作<br>**32,518** | 高階 · AMD — R9 9950X3D／64G／RTX5070Ti，2K～4K 特效全開<br>**96,108** | 入門遊戲 · Intel — U5-245KF／32G／RTX5050，1080p 大部分 3D 遊戲<br>**20,558** | 主流遊戲 · Intel — U7-265K／32G／RTX5060，1080p～2K 大作<br>**22,668** | 高階 · Intel — U9-285K／64G／RTX5070Ti，2K～4K 特效全開<br>**93,868** | 文書 · Intel — U5-225／32G／內顯，文書、2D 遊戲、4K 影片<br>**19,568** |
+| | 入門遊戲 · AMD — R5 9600X／32G／RTX5050，1080p 大部分 3D 遊戲<br>**27,808** | 主流遊戲 · AMD — R7 9700X／32G／RTX5060，1080p～2K 大作<br>**32,518** | 高階 · AMD — R9 9950X3D／64G／RTX5070Ti，2K～4K 特效全開<br>**72,158** | 入門遊戲 · Intel — U5-245KF／32G／RTX5050，1080p 大部分 3D 遊戲<br>**20,558** | 主流遊戲 · Intel — U7-265K／32G／RTX5060，1080p～2K 大作<br>**22,668** | 高階 · Intel — U9-285K／64G／RTX5070Ti，2K～4K 特效全開<br>**93,868** | 文書 · Intel — U5-225／32G／內顯，文書、2D 遊戲、4K 影片<br>**19,568** |
 |---|---|---|---|---|---|---|---|
-| CPU | AMD R5 9600X 7,250 | AMD R7 9700X 10,350 | AMD R9 9950X3D 23,950 | （已下架）Intel Core Ultra 5 245KF | （已下架）Intel Core Ultra 7 265K | Intel Core Ultra 9 285K 21,500 | （已下架）Intel Core Ultra 5 225 |
+| CPU | AMD R5 9600X 7,250 | AMD R7 9700X 10,350 | （已下架）AMD R9 9950X3D | （已下架）Intel Core Ultra 5 245KF | （已下架）Intel Core Ultra 7 265K | Intel Core Ultra 9 285K 21,500 | （已下架）Intel Core Ultra 5 225 |
 | MB | 華碩 B850M AYW GAMING WIFI 4,590 | 微星 B850 GAMING PLUS WIFI 5,990 | 華碩 TUF GAMING B850-PLUS WIFI 7,090 | 華碩 B860M AYW GAMING WIFI 4,590 | 微星 B860 GAMING PLUS WIFI 6,590 | 微星 PRO Z890-S WIFI 7,490 | 華碩 B860M AYW GAMING WIFI 4,590 |
 | RAM | （已下架）Micron Crucial PRO 超頻 32GB(雙通16GB*2) DDR | （已下架）Micron Crucial PRO 超頻 32GB(雙通16GB*2) DDR | （已下架）Micron Crucial 64GB(雙通32GB*2) DDR5 5600 | （已下架）Micron Crucial PRO 超頻 32GB(雙通16GB*2) DDR | （已下架）Micron Crucial PRO 超頻 32GB(雙通16GB*2) DDR | （已下架）Micron Crucial 64GB(雙通32GB*2) DDR5 5600 | （已下架）Micron Crucial PRO 超頻 32GB(雙通16GB*2) DDR |
 | SSD | 致態 ZhiTai TiPlus7100s 1TB 10,798 ×2 | 致態 ZhiTai TiPlus7100s 1TB 10,798 ×2 | 致態 ZhiTai TiPlus7100s 1TB 10,798 ×2 | 致態 ZhiTai TiPlus7100s 1TB 10,798 ×2 | 致態 ZhiTai TiPlus7100s 1TB 10,798 ×2 | 致態 ZhiTai TiPlus7100s 1TB 10,798 ×2 | 致態 ZhiTai TiPlus7100s 1TB 10,798 ×2 |
@@ -47,7 +47,7 @@
 
 | 項目 | 品名 | 單價 | 數量 | 小計 | 備註 |
 |---|---|---:|---:|---:|---|
-| CPU | ｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /帶內顯 | 23,950 | 1 | 23,950 |  |
+| CPU | （已下架）｛AMD R9 9950X3D｝ | – | 1 | – | 不計入總計 |
 | MB | ｛華碩 TUF GAMING B850-PLUS WIFI｝/ATX/2.5G+Wi-Fi7/註五年/14+2+1相 | 7,090 | 1 | 7,090 | 價格異動 下殺 (原價7490) |
 | RAM | （已下架）｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝ | – | 1 | – | 不計入總計 |
 | SSD | ｛致態 ZhiTai TiPlus7100s 1TB｝/Gen4/PCIe 4.0/讀7400/寫6900/TLC【五年保】~送疾風暴力吹塵器~ | 5,399 | 2 | 10,798 | 熱賣 |
@@ -55,8 +55,8 @@
 | PSU | ｛保銳 CyberG II 850W｝雙8/金牌/直出扁線/ATX3.1(PCIe 5.1)/全日系/7年 | 2,390 | 1 | 2,390 |  |
 | CASE | ｛Antec P10C 靜音機殼｝顯卡長40.5/CPU高17.5/前置Type-C/內建風速切換/ATX | 2,690 | 1 | 2,690 |  |
 | COOLER | ｛利民 Phantom Spirit 120｝7導管(6mm)/雙塔雙扇/高15.7cm/陽極黑上蓋【WXZ】 | 1,490 | 1 | 1,490 |  |
-| **總計** | | | | **96,398** | |
-| 任搭折扣 (估價頁未扣, 結帳時再減) | | | | -290 | 實付約 96,108 |
+| **總計** | | | | **72,448** | |
+| 任搭折扣 (估價頁未扣, 結帳時再減) | | | | -290 | 實付約 72,158 |
 
 ## 入門遊戲 · Intel — U5-245KF／32G／RTX5050，1080p 大部分 3D 遊戲
 > 依歐飛 2026/10〈每月組裝說明〉「U5/R5 遊戲機」：菜單寫 U5-235，原價屋沒賣，改用同文列為主流遊戲首選的 U5-245K 系列（KF 無內顯，有獨顯不影響）。不附風扇，配單塔散熱。
